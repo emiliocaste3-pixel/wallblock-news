@@ -85,7 +85,7 @@ function orgChip(x){var o=x&&x.org&&orgOf(x.org);if(!o)return"";return '<span cl
 var _catsO=cats;cats=function(){var c=_catsO.apply(this,arguments),i=c.indexOf("Videos");c.splice(i<0?c.length:i+1,0,"Official");return c};
 function ofOpen(id){OFS=id||"All";KW=null;cat="Official";tabs();list();try{navOn()}catch(e){}var f=document.getElementById("feed");if(f)f.scrollIntoView({behavior:"smooth",block:"start"})}
 function ofNext(){var cal=(typeof S!=="undefined"&&S&&S.cal)||[],t=isoToday(),re=/FOMC|Federal Reserve|\bFed\b|Beige|minutes|\bSEC\b|CFTC|Commitments of Traders/i;
- return cal.filter(function(e){return e&&e.date>=t&&re.test((e.title||"")+" "+(e.text||""))}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0}).slice(0,5)}
+ return cal.filter(function(e){return e&&e.date>=t&&re.test(e.title||"")}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0}).slice(0,5)}
 function isoToday(){var d=new Date(),m=d.getMonth()+1,k=d.getDate();return d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(k<10?"0":"")+k}
 var _listO=list;list=function(){
  if(cat!=="Official")return _listO.apply(this,arguments);

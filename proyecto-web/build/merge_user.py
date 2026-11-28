@@ -58,5 +58,8 @@ import importlib, refresh_data
 importlib.reload(refresh_data)
 refresh_data.apply_liquidity(base)
 print('news added:',refresh_data.apply_news(base))
+import official_data
+importlib.reload(official_data)
+print('official items/calendar added:',official_data.apply_official(base))
 json.dump(base,open(D+'site/content.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 print('merged -> site/content.json | plans kept as saved:',[(p['name'],p['price']) for p in base['plans']],'| news:',len(base['news']),'| markets:',len(base['liquidity']['markets']),'| bubbles:',len(base['bubbles']['coins']))

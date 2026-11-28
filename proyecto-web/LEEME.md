@@ -1,6 +1,6 @@
 # Proyecto web · WallBlock News
 
-Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 198 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
+Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 199 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
 
 ## Qué hay en la carpeta
 
