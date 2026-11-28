@@ -27,6 +27,8 @@ CSS='''
 .tsel{position:relative;display:inline-flex;align-items:center}
 .tsel .tsi{position:absolute;left:12px;margin:0;pointer-events:none;z-index:1}
 .ctl .tsel select#theme{padding-left:38px!important}
+/* same green outline as the language button */
+.ctl #plansbtn,.ctl #how,.ctl select#theme{border:2px solid var(--accent)!important;font-weight:700}
 '''
 rep('</style>\n<div class="bov" id="bov"',CSS+'</style>\n<div class="bov" id="bov"')
 open(D+'build/host_index_final.html','w',encoding='utf8').write(s)
