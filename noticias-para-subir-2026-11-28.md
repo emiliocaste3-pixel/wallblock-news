@@ -4,6 +4,8 @@ Mercados cerrados (última sesión: viernes 27 nov, cierre anticipado a la 1:00 
 
 Ordenadas de más a menos relevante para la semana que viene.
 
+> **Ya publicadas en la web (versión 192, 28 nov por la tarde):** estas 5 y 4 más de geopolítica (Kuwait e Irán, Rusia y Ucrania con alto el fuego en el mar Negro, cumbre de la UE, Arabia Saudí y los hutíes). Los mapas de liquidez de BTC (Binance y todas las bolsas) y ETH (Binance) están actualizados a las 13:20–14:58 UTC. No hace falta volver a pegarlas; si quieres quitar alguna, usa ✏️ Edit site → News.
+
 ---
 
 ## 1 · Macro — La semana que decide al Fed

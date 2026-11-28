@@ -15,7 +15,9 @@ Wallblock News is an AI-powered global financial news platform and mobile app de
 - **Registro por email** (*Signup* en el editor): gratis ahora (información y noticias de última hora por email); Premium (de pago, sin precio todavía) con noticias de última hora por Telegram, marcado como próximamente. La web no puede guardar datos de visitantes: el botón abre la página de registro de un servicio de email (Brevo, MailerLite, Buttondown…) que se pega en *Signup*. Con `{name}` y `{email}` en el enlace, las casillas de nombre y email se rellenan solas. Hasta que haya enlace, los visitantes no ven la sección.
 - **Logo nuevo** (círculo dorado con Bullish, Wallie y Bearish): cabecera de la web, iconos de la app, páginas de registro/pago/app/enlaces y el móvil del final del vídeo de Breaking News. Copias en `marca/`.
 - **Final del vídeo de Breaking News:** en lugar de las insignias de App Store y Google Play lleva un QR que abre la web gratis (móvil u ordenador).
-- **TikTok:** tarjeta con el QR y el enlace al perfil @wallblock.wallie al final de la home (no hay otro QR de la web en la página).
+- **QR y TikTok:** bajo *Meet the team* hay dos tarjetas: el QR de la web (en ordenador; en móvil un botón *Instalar en el móvil*) y el QR del perfil de TikTok @wallblock.wallie. Los QR de la web están en `marca/` (con logo, simple y SVG).
+- **Colores:** selector 🎨 de la cabecera. *Midnight navy* (azul marino con dorado, por defecto) y *Neon green & black* (verde fluorescente sobre negro); siguen los colores anteriores.
+- **Publicar en internet y dominio:** `guia-publicar-web.md` (redirección hoy, alojamiento propio después, QR y lista antes de anunciar).
 - **Wallie IA** (Ask Wallie y WallBlock Chat) es ahora una función de Premium; el propietario puede seguir probándolo.
 - **Parte alta de la home:** rótulo pequeño de Breaking News y debajo dos vídeos: el de Breaking News (contigo dentro) y la presentación de los avatares con voz (la versión en español). Los demás vídeos van en la estantería *Vídeos del día*.
 - **Pie de página:** lleva las noticias clave del día en los 7 idiomas. En el editor, pestaña *Footer*, hay una casilla por idioma.
@@ -25,4 +27,4 @@ Wallblock News is an AI-powered global financial news platform and mobile app de
 - Geopolítica: noticias del 27-28 nov (bloqueo de Irán y Ormuz, elecciones en Taiwán, Zelenski) en la sección *Geopolitics*.
 - Avatares oficiales: Wallie (blanco y dorado), Bullish y Bearish. No usar el Wallie antiguo (el del logo NYSE).
 - `wallie-nuevo.png`: foto de Wallie nuevo sobre el fondo de la sala. `wallie-fondo-sin-wallie.png`: el mismo fondo sin ningún Wallie.
-- `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 190). No es otra web; sirve para recuperarla.
+- `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 192). No es otra web; sirve para recuperarla.
