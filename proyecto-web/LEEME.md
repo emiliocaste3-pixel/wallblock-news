@@ -1,6 +1,6 @@
 # Proyecto web · WallBlock News
 
-Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 196 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
+Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 197 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
 
 ## Qué hay en la carpeta
 
@@ -26,7 +26,7 @@ Los QR se rehacen con `python3 -I build/make_qr.py <dirección>` y `python3 -I b
 
 ## Qué hace cada parche
 
-`make_host_data` → datos base · `lq_data` → mapas de liquidez · `add_geo` → geopolítica · `fix_plans` → planes · `patch_host` → página de Hostinger · `patch_lq` → mapa de liquidez · `patch_vid` → vídeos verticales · `patch_sub` → registro por email · `patch_art` → artículos y vídeos del día + herramientas del propietario · `patch_top` → franja Breaking News y vídeos de arriba · `patch_wallie` → Wallie IA en Premium · `patch_brand` → logo y tarjetas QR · `patch_theme` → colores (negro y verde por defecto) · `patch_feed` → portada con fotos · `patch_social` → símbolos de redes · `brand_assets` → copia logos y QR a `site/`.
+`make_host_data` → datos base · `lq_data` → mapas de liquidez · `add_geo` → geopolítica · `fix_plans` → planes · `patch_host` → página de Hostinger · `patch_lq` → mapa de liquidez · `patch_vid` → vídeos verticales · `patch_sub` → registro por email · `patch_art` → artículos y vídeos del día + herramientas del propietario · `patch_top` → franja Breaking News y vídeos de arriba · `patch_wallie` → Wallie IA en Premium · `patch_brand` → logo y tarjetas QR · `patch_theme` → colores (negro y verde por defecto) · `patch_feed` → portada con fotos · `patch_social` → símbolos de redes · `patch_zoom` → botón ⤢ para ampliar vídeos y fotos · `brand_assets` → copia logos y QR a `site/`.
 `merge_user.py` aplica sobre el contenido en vivo los cambios del día (`refresh_data.py` trae las noticias y los mapas de liquidez de la fecha).
 
 ## Reglas fijas (de Emilio)

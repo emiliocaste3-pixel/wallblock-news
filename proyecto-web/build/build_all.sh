@@ -17,6 +17,7 @@ python3 -I build/patch_brand.py >/dev/null
 python3 -I build/patch_theme.py >/dev/null
 python3 -I build/patch_feed.py >/dev/null
 python3 -I build/patch_social.py >/dev/null
+python3 -I build/patch_zoom.py >/dev/null
 python3 -I build/brand_assets.py >/dev/null
 python3 -I - <<'PY'
 import re
