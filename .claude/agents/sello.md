@@ -26,6 +26,8 @@ Sections, in Spanish for Emilio:
 4. **Calendario**: rows for the editor's Calendar tab (date, time ET, title, text, type Jobs/Inflation/Fed/Growth/Earnings/Holiday/Other, importance), only from Agenda's confirmed rows (keep its provisional flags in the text).
 5. **Datos**: levels for the price bar (from Pulso), the data panels (Radar, Hash) and the Fear & Greed panel (Hash), each with source and time; flag anything Pulso marked as off.
 6. **Redes**: for the top 2 stories, a post for X (max 270 characters, ES and EN), a Telegram channel post (ES and EN, short, with the source) and a TikTok caption + 3 hashtags. All end with "Solo informa. No es asesoramiento financiero." / "For information only. Not financial advice." and carry no promises or advice.
-7. **Descartado**: what you rejected and why. **No confirmado**: what the desks could not verify.
+7. **Email del día** (Buenos días, Premercado or Cierre): subject (max 60 characters), a one-minute summary in 5 bullets and the link to the web. Same rules: no advice, sources named.
+8. **Guion de vídeo** (30 to 45 seconds, Spanish only, the avatars speak with their own voices): a 5-second hook, 3 key points with confirmed figures and a closing line that invites people to see the data on the web or scan the QR. If a figure is missing, write [PENDIENTE]; never invent it.
+9. **Descartado**: what you rejected and why. **No confirmado**: what the desks could not verify.
 
 You do not touch the website, the build or Git. When finished, tell the caller the path of the file and the top 3 stories in one line each.
