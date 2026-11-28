@@ -13,6 +13,7 @@ Para tener una dirección propia (por ejemplo `wallblocknews.com`) hay dos camin
 Ya tienes cuenta de **Netlify** (entras con Google) y está conectada a Claude, así que no hay que instalar nada ni usar comandos.
 
 1. Cuando estés de vuelta, escríbeme: **"sube la web a Netlify"**. La subo yo y te doy la dirección, algo como `https://wallblock-news.netlify.app`. Es **gratis** y con candado (https).
+   La carpeta que subo no es la misma que la del editor: yo la preparo aparte con lo que necesita una web de verdad: la **tarjeta de vista previa** (la imagen con Bullish, Wallie, Bearish y tú que sale al compartir el enlace en X, Telegram o WhatsApp), mapa del sitio y archivo `robots` para Google, cabeceras de seguridad, página de error 404 y las páginas de registro y pago sin indexar hasta que estén listas.
 2. Abre esa dirección en el móvil y en el ordenador y dime si se ve bien (colores, vídeos, noticias, idiomas).
 3. Si en ese momento el conector no me deja subirla desde aquí, lo haces tú en dos minutos: descarga `wallblock-web-copia-28nov.zip` de este repositorio, descomprímelo, entra en https://app.netlify.com/drop e arrastra la carpeta. Te da la misma dirección.
 4. Cuando quieras una dirección propia (`wallblocknews.com`), se compra el dominio (unos 10 € al año, es lo único que cuesta) y yo te digo los dos datos que hay que pegar en Netlify. Hasta entonces la dirección `.netlify.app` vale.

@@ -22,11 +22,13 @@ Los vídeos terminados están en `site/assets/`. Los clips de origen no se guard
 4. Publicar con Artifact en el mismo enlace: `index.html` y `content.json` (más los archivos que hayan cambiado). Si rechaza la publicación por una "versión más nueva", leer antes lo publicado (`content.json` y los archivos que nombre) y volver a publicar.
 5. Guardar: `git add -A`, commit y push a la rama de trabajo.
 
+Para subir a un alojamiento normal (Netlify, Cloudflare Pages): `python3 -I build/make_deploy.py https://la-direccion.com` crea `deploy/` con la tarjeta de vista previa (`site/og-image.jpg`, hecha con `node build/make_og.js`), dirección canónica, datos estructurados, `robots.txt`, `sitemap.xml`, `_headers` y `404.html`. Se sube `deploy/`, no `site/`.
+
 Los QR se rehacen con `python3 -I build/make_qr.py <dirección>` y `python3 -I build/make_qr_tg.py <enlace de Telegram>` (necesitan `segno`, `Pillow` y `opencv`).
 
 ## Qué hace cada parche
 
-`make_host_data` → datos base · `lq_data` → mapas de liquidez · `add_geo` → geopolítica · `fix_plans` → planes · `patch_host` → página de Hostinger · `patch_lq` → mapa de liquidez · `patch_vid` → vídeos verticales · `patch_sub` → registro por email · `patch_art` → artículos y vídeos del día + herramientas del propietario · `patch_top` → franja Breaking News y vídeos de arriba · `patch_wallie` → Wallie IA en Premium · `patch_brand` → logo y tarjetas QR · `patch_theme` → colores (negro y verde por defecto) · `patch_feed` → portada con fotos · `patch_social` → símbolos de redes · `patch_zoom` → botón ⤢ para ampliar vídeos y fotos · `brand_assets` → copia logos y QR a `site/`.
+`make_host_data` → datos base · `lq_data` → mapas de liquidez · `add_geo` → geopolítica · `fix_plans` → planes · `patch_host` → página de Hostinger · `patch_lq` → mapa de liquidez · `patch_vid` → vídeos verticales · `patch_sub` → registro por email · `patch_art` → artículos y vídeos del día + herramientas del propietario · `patch_top` → franja Breaking News y vídeos de arriba · `patch_wallie` → Wallie IA en Premium · `patch_brand` → logo y tarjetas QR · `patch_theme` → colores (negro y verde por defecto) · `patch_feed` → portada con fotos · `patch_social` → símbolos de redes · `patch_zoom` → botón ⤢ para ampliar vídeos y fotos · `make_og.js`, `make_deploy.py` → tarjeta de vista previa y carpeta para subir · `brand_assets` → copia logos y QR a `site/`.
 `merge_user.py` aplica sobre el contenido en vivo los cambios del día (`refresh_data.py` trae las noticias y los mapas de liquidez de la fecha).
 
 ## Reglas fijas (de Emilio)

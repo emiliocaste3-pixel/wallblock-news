@@ -1,0 +1,214 @@
+{
+ "date": "2026-11-28",
+ "round": "tarde",
+ "stories": [
+  {
+   "cat": "Commodities",
+   "meta": "Nov 27–28, 2026 · Reuters, MarketWatch",
+   "title": "OPEC+ set to hold first-quarter 2027 output targets as capacity row lingers",
+   "text": "Three sources told Reuters OPEC+ has agreed in principle to keep first-quarter 2027 targets unchanged at Sunday's meetings, as Iraq and Kazakhstan dispute capacity estimates. Brent settled at $95.44 on Friday, down 1.2% on the day.",
+   "title_es": "La OPEP+ mantendría sin cambios sus objetivos del primer trimestre de 2027",
+   "text_es": "Tres fuentes dijeron a Reuters que la OPEP+ ha acordado en principio mantener sin cambios los objetivos del primer trimestre de 2027 en las reuniones del domingo, mientras Irak y Kazajistán discuten las estimaciones de capacidad. El Brent cerró el viernes en 95,44 $, un −1,2 % en el día."
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Nov 27, 2026 · Reuters",
+   "title": "US disables ship leaving Iran as Tehran says Hormuz stays shut",
+   "text": "US Central Command said aircraft disabled the propulsion of the Palau-flagged Pacific Archer in the Gulf of Oman on Thursday after it left Bandar Abbas; the crew was unharmed. An adviser to Iran's supreme leader said Hormuz will stay shut and vowed to break the blockade.",
+   "title_es": "EE. UU. inutiliza un barco que salía de Irán; Teherán dice que Ormuz seguirá cerrado",
+   "text_es": "El Mando Central de EE. UU. dijo que sus aviones inutilizaron la propulsión del Pacific Archer, con bandera de Palaos, el jueves en el golfo de Omán tras zarpar de Bandar Abbas; la tripulación resultó ilesa. Un asesor del líder supremo iraní afirmó que Ormuz seguirá cerrado y prometió romper el bloqueo."
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Nov 26–28, 2026 · The Block, CoinMarketCap, InvestingLive",
+   "title": "Strategy faces MSCI index removal Monday after record-low discount to its Bitcoin",
+   "text": "JPMorgan said Strategy's valuation fell to about 0.88 times its Bitcoin holdings on Nov. 25, a record low it read as capitulation. MSCI is set to drop the company from US indexes at Monday's close (Nov. 30), which can force index funds to sell.",
+   "title_es": "Strategy afronta su salida de los índices de MSCI el lunes tras un descuento récord sobre su bitcoin",
+   "text_es": "JPMorgan indicó que la valoración de Strategy cayó el 25 de noviembre a unas 0,88 veces su bitcoin en cartera, un mínimo histórico que interpreta como capitulación. MSCI la excluirá de sus índices estadounidenses al cierre del lunes 30 de noviembre, lo que puede obligar a vender a los fondos indexados."
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Nov 27–28, 2026 · Cointelegraph, CoinGlass, CoinGecko",
+   "title": "Friday's post-open plunge liquidates $228 million in an hour; Bitcoin near $59,500",
+   "text": "Bitcoin dropped from about $61,350 to a low of $58,700 right after Friday's Wall Street open, with $228 million liquidated in the hour to 15:00 UTC (CoinGlass). It traded at $59,461 at 16:46 UTC Saturday (CoinGecko); Ether was $1,649, down 1.9% in 24 hours.",
+   "title_es": "La caída tras la apertura de Wall Street liquida 228 millones en una hora; el bitcoin ronda los 59.500 $",
+   "text_es": "El bitcoin cayó de unos 61.350 $ a un mínimo de 58.700 $ nada más abrir Wall Street el viernes, con 228 millones de dólares liquidados en la hora hasta las 15:00 UTC (CoinGlass). Cotizaba a 59.461 $ a las 16:46 UTC del sábado (CoinGecko); el ether, a 1.649 $, un −1,9 % en 24 horas."
+  },
+  {
+   "cat": "Wall Street",
+   "meta": "Nov 27–28, 2026 · Reuters, AP, CNBC, T. Rowe Price",
+   "title": "S&P 500 jumps 5.6% in a week but still faces its worst November since 2008",
+   "text": "The S&P 500 gained 5.6% on the week to close at 7,297.49 on Friday, but Reuters says it is still headed for its worst November since 2008. The Nasdaq rose 6.68% on the week and the Dow 5.46%.",
+   "title_es": "El S&P 500 sube un 5,6 % en una semana, pero encara su peor noviembre desde 2008",
+   "text_es": "El S&P 500 ganó un 5,6 % en la semana y cerró el viernes en 7.297,49, pero Reuters indica que sigue en camino de su peor noviembre desde 2008. El Nasdaq subió un 6,68 % en la semana y el Dow, un 5,46 %."
+  },
+  {
+   "cat": "Companies",
+   "meta": "Nov 27–28, 2026 · Reuters, Marvell IR, Snowflake IR",
+   "title": "Marvell, Salesforce and Snowflake report Dec. 1–2 after a volatile week for AI stocks",
+   "text": "Marvell reports Tuesday after the close, with its call at 4:30 pm ET (22:30 in Spain); Salesforce and Snowflake follow on Wednesday. Marvell rose 7.3% on Friday, according to Reuters.",
+   "title_es": "Marvell, Salesforce y Snowflake presentan resultados el 1 y 2 de diciembre tras una semana volátil para la IA",
+   "text_es": "Marvell publica el martes tras el cierre (conferencia a las 22:30, hora de España); Salesforce y Snowflake, el miércoles. Marvell subió un 7,3 % el viernes, según Reuters."
+  },
+  {
+   "cat": "Asia",
+   "meta": "Nov 27, 2026 · Reuters, NHK, Bloomberg",
+   "title": "Tokyo core inflation hits 2.9%, a 16-month high, keeping a BOJ hike in view",
+   "text": "Tokyo core CPI, excluding fresh food, rose 2.9% in November from 2.6%, the fastest since July 2025. Excluding fresh food and energy it eased to 2.5%. Markets expect the Bank of Japan to raise rates on December 18, Reuters reported.",
+   "title_es": "La inflación subyacente de Tokio marca el 2,9 %, máximo en 16 meses",
+   "text_es": "El IPC subyacente de Tokio, sin alimentos frescos, subió un 2,9 % interanual en noviembre desde el 2,6 %, el mayor avance desde julio de 2025. Sin alimentos frescos ni energía moderó al 2,5 %. El mercado espera que el Banco de Japón suba tipos el 18 de diciembre, según Reuters."
+  },
+  {
+   "cat": "Asia",
+   "meta": "Nov 28, 2026 · CNA/AFP, Al Jazeera, Taiwan RTI, Taiwan MND",
+   "title": "KMT's Chiang Wan-an keeps Taipei in Taiwan's local elections",
+   "text": "Chiang Wan-an of the KMT was re-elected Taipei mayor with 53.7% of the vote against 45.7% for the DPP's Puma Shen. Official results for all races are due Dec. 4. Taiwan's defense ministry said 26 of 30 Chinese aircraft crossed the median line Friday.",
+   "title_es": "Chiang Wan-an, del KMT, conserva Taipéi en las elecciones locales de Taiwán",
+   "text_es": "Chiang Wan-an, del KMT, revalidó la alcaldía de Taipéi con el 53,7 % de los votos frente al 45,7 % de Puma Shen, del DPP. Los resultados oficiales de todas las contiendas se anunciarán el 4 de diciembre. Defensa de Taiwán dijo que 26 de 30 aviones chinos cruzaron la línea media el viernes."
+  },
+  {
+   "cat": "Commodities",
+   "meta": "Nov 27, 2026 · Interfax, Bloomberg, The Moscow Times",
+   "title": "Russia extends jet fuel export ban to March 2027 after refinery attacks",
+   "text": "Russia extended its jet fuel export ban from Dec. 1 to March 31, 2027, according to a government decree, Interfax and Bloomberg reported. Bloomberg ties the move to attacks on refineries.",
+   "title_es": "Rusia prorroga hasta marzo de 2027 la prohibición de exportar combustible de aviación tras los ataques a refinerías",
+   "text_es": "Rusia prorrogó del 1 de diciembre al 31 de marzo de 2027 la prohibición de exportar combustible de aviación, según un decreto del Gobierno, informaron Interfax y Bloomberg. Bloomberg vincula la medida a los ataques contra refinerías."
+  },
+  {
+   "cat": "Commodities",
+   "meta": "Nov 27, 2026 · Reuters, Al-Monitor",
+   "title": "US urged Venezuela and Iraq to consider leaving OPEC, Reuters reports",
+   "text": "Reuters, citing 10 sources, says the US encouraged Venezuela and Iraq to consider leaving OPEC and kept Venezuela from paying its dues. The US State Department says its Iraq talks centered on infrastructure, not OPEC.",
+   "title_es": "EE. UU. instó a Venezuela e Irak a plantearse salir de la OPEP, según Reuters",
+   "text_es": "Reuters, citando a 10 fuentes, afirma que EE. UU. animó a Venezuela e Irak a plantearse abandonar la OPEP y evitó que Venezuela pagara su cuota. El Departamento de Estado dice que sus conversaciones con Irak se centraron en infraestructura, no en la OPEP."
+  },
+  {
+   "cat": "Companies",
+   "meta": "Nov 27–28, 2026 · Reuters, FXStreet, Newsquawk",
+   "title": "Nvidia's Huang faces closed-door House interview Tuesday and Senate hearing Thursday",
+   "text": "Jensen Huang gives a closed-door interview to House committees on Tuesday and testifies publicly before the Senate Banking Committee on Thursday at 10 am ET (16:00 in Spain). Nvidia rose 0.8% Friday; the chip gauge climbed 4.7%, Reuters reported.",
+   "title_es": "Huang, de Nvidia, tiene una entrevista a puerta cerrada en la Cámara el martes y comparece en el Senado el jueves",
+   "text_es": "Jensen Huang tiene el martes una entrevista a puerta cerrada con comités de la Cámara de Representantes y comparece en público el jueves ante el Comité Bancario del Senado (10:00 ET, 16:00 en España). Nvidia subió un 0,8 % el viernes; el índice de chips avanzó un 4,7 %, según Reuters."
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Nov 28, 2026 · DefiLlama, Cointelegraph (Kaiko)",
+   "title": "Stablecoin supply falls to $279 billion, down 5.4% in a month",
+   "text": "Total stablecoin market cap stood at $279.27 billion on Nov. 28, down 5.4% over 30 days and 0.36% over seven days, per DefiLlama. USDT holds $173.7 billion and USDC $69.4 billion. Kaiko said nearly 90% of the 30-day decline to Nov. 13 came from Ethereum.",
+   "title_es": "La oferta de stablecoins cae a 279.000 millones de dólares, un 5,4 % en un mes",
+   "text_es": "La capitalización total de las stablecoins era de 279.270 millones de dólares el 28 de noviembre, un −5,4 % en 30 días y un −0,36 % en siete, según DefiLlama. USDT acumula 173.700 millones y USDC 69.400 millones. Según Kaiko, cerca del 90 % de la caída mensual hasta el 13 de noviembre procedió de Ethereum."
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-11-29",
+   "time": "8:00 ET",
+   "title": "OPEC+ ministerial meetings",
+   "text": "Four meetings on 2027 quotas and capacity estimates; the first, virtual, starts at 13:00 GMT (14:00 in Spain). Start time per Al-Monitor and Reuters, not yet confirmed by OPEC. Three Reuters sources expect first-quarter 2027 targets to stay unchanged.",
+   "type": "Other",
+   "imp": "high",
+   "title_es": "Reuniones ministeriales de la OPEP+",
+   "text_es": "Cuatro reuniones sobre las cuotas de 2027 y las estimaciones de capacidad; la primera, virtual, empieza a las 13:00 GMT (14:00 en España). Hora según Al-Monitor y Reuters, aún sin confirmar por la OPEP. Tres fuentes de Reuters esperan que los objetivos del primer trimestre de 2027 no cambien."
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:00 ET",
+   "title": "ISM Manufacturing PMI (November)",
+   "text": "Survey of factory activity. October: 55.5. Forecasts are around 55 (Bloomberg survey via Wells Fargo; Newsquawk 55.2).",
+   "type": "Growth",
+   "imp": "high",
+   "title_es": "PMI manufacturero ISM (noviembre)",
+   "text_es": "Encuesta de actividad industrial. Octubre: 55,5. Las previsiones rondan el 55 (encuesta de Bloomberg vía Wells Fargo; Newsquawk, 55,2)."
+  },
+  {
+   "date": "2026-12-01",
+   "time": "After close",
+   "title": "Marvell earnings",
+   "text": "Marvell reports its third quarter of fiscal 2027 after the close; the call is at 4:30 pm ET (22:30 in Spain).",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Marvell",
+   "text_es": "Marvell presenta su tercer trimestre del año fiscal 2027 tras el cierre; la conferencia es a las 16:30 ET (22:30 en España)."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "8:15 ET",
+   "title": "ADP private payrolls (November)",
+   "text": "Private-sector jobs report. Forecast +80,000, previous +86,000 (vendor calendars). Date and time provisional.",
+   "type": "Jobs",
+   "imp": "medium",
+   "title_es": "Empleo privado ADP (noviembre)",
+   "text_es": "Informe de empleo del sector privado. Previsión +80.000, anterior +86.000 (calendarios de proveedores). Fecha y hora provisionales."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "After close",
+   "title": "Salesforce and Snowflake earnings",
+   "text": "Both report after the close. Snowflake's call is at 2 pm PT (5 pm ET, 23:00 in Spain). Salesforce's date comes from secondary calendars: provisional.",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Salesforce y Snowflake",
+   "text_es": "Ambas publican tras el cierre. La conferencia de Snowflake es a las 14:00 PT (17:00 ET, 23:00 en España). La fecha de Salesforce procede de calendarios secundarios: provisional."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00 ET",
+   "title": "ISM Services PMI (November)",
+   "text": "Survey of services activity. October: 54.5. Forecast about 54.7 (Bloomberg survey via Wells Fargo); sources differ.",
+   "type": "Growth",
+   "imp": "high",
+   "title_es": "PMI de servicios ISM (noviembre)",
+   "text_es": "Encuesta de actividad de servicios. Octubre: 54,5. Previsión de unos 54,7 (encuesta de Bloomberg vía Wells Fargo); las fuentes difieren."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00 ET",
+   "title": "Nvidia's Huang testifies before the Senate Banking Committee",
+   "text": "Public hearing; the closed-door House interview is on Tuesday.",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Huang, de Nvidia, comparece ante el Comité Bancario del Senado",
+   "text_es": "Comparecencia pública; la entrevista a puerta cerrada en la Cámara es el martes."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "8:30 ET",
+   "title": "US initial jobless claims",
+   "text": "Weekly claims. Forecast 195,000, previous 189,000 (vendor calendar). Provisional.",
+   "type": "Jobs",
+   "imp": "low",
+   "title_es": "Peticiones semanales de subsidio de desempleo (EE. UU.)",
+   "text_es": "Peticiones semanales. Previsión 195.000, anterior 189.000 (calendario de proveedor). Provisional."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00 ET",
+   "title": "University of Michigan consumer sentiment (December, preliminary)",
+   "text": "Forecast 52.6, previous 51.5 (single vendor calendar). Provisional.",
+   "type": "Growth",
+   "imp": "medium",
+   "title_es": "Confianza del consumidor de Michigan (diciembre, preliminar)",
+   "text_es": "Previsión 52,6, anterior 51,5 (calendario de un solo proveedor). Provisional."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "8:30 ET",
+   "title": "US trade balance (October)",
+   "text": "Goods and services trade report from the BEA; no consensus published yet.",
+   "type": "Growth",
+   "imp": "low",
+   "title_es": "Balanza comercial de EE. UU. (octubre)",
+   "text_es": "Informe de comercio de bienes y servicios de la BEA; aún sin consenso publicado."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "All day",
+   "title": "Bank of Japan decision",
+   "text": "The BOJ meeting ends on December 18. Markets expect a hike from 1.25% to 1.5% (Reuters).",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Decisión del Banco de Japón",
+   "text_es": "La reunión del Banco de Japón termina el 18 de diciembre. El mercado espera una subida del 1,25 % al 1,5 % (Reuters)."
+  }
+ ]
+}
