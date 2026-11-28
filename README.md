@@ -13,7 +13,8 @@ Wallblock News is an AI-powered global financial news platform and mobile app de
 - **Mapa de liquidez** (BTC, ETH, SOL; estimación de niveles de liquidación, inspirado en CoinGlass): pestaña *Liquidity* del editor. Cada mercado = moneda + bolsa; pega los niveles (precio, tamaño en M$) y pulsa *Apply levels*. Son estimaciones de proveedores públicos, no consejo financiero.
 - **Vídeos del día** (estantería en la home, hasta 6; el vídeo vertical del equipo se ve entero) y **artículos** (pestaña *News* del editor: imagen, texto completo opcional y enlace a la fuente). El propietario ve en la web los botones *＋ Add a story* y *＋ Add a video of the day*.
 - **Registro por email** (*Signup* en el editor): gratis ahora (información y noticias de última hora por email); Premium (de pago, sin precio todavía) con noticias de última hora por Telegram, marcado como próximamente. La web no puede guardar datos de visitantes: el botón abre la página de registro de un servicio de email (Brevo, MailerLite, Buttondown…) que se pega en *Signup*. Con `{name}` y `{email}` en el enlace, las casillas de nombre y email se rellenan solas. Hasta que haya enlace, los visitantes no ven la sección.
+- **Guía del registro por email con Brevo:** `guia-registro-email.md` (pasos, textos de consentimiento y plantilla de política de privacidad).
 - Geopolítica: noticias del 27-28 nov (bloqueo de Irán y Ormuz, elecciones en Taiwán, Zelenski) en la sección *Geopolitics*.
 - Avatares oficiales: Wallie (blanco y dorado), Bullish y Bearish. No usar el Wallie antiguo (el del logo NYSE).
 - `wallie-nuevo.png`: foto de Wallie nuevo sobre el fondo de la sala. `wallie-fondo-sin-wallie.png`: el mismo fondo sin ningún Wallie.
-- `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 178). No es otra web; sirve para recuperarla.
+- `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 179). No es otra web; sirve para recuperarla.
