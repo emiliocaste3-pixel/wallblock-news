@@ -1079,6 +1079,14 @@ img.nimg{cursor:zoom-in}
 #bigbox video{min-width:min(96vw,640px)}
 #bigbox .bbx{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.6);color:#fff;font:700 20px/1 system-ui,sans-serif;cursor:pointer;display:grid;place-items:center}
 #bigbox .bbx:hover,#bigbox .bbx:focus-visible{background:var(--accent);color:var(--on)}
+
+/* ---- story labels ---- */
+.tg{display:inline-block;font:800 .6rem/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-radius:99px;padding:4px 9px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.tg-b{background:#d3172b;color:#fff}
+.tg-e{border:1px solid var(--accent);color:var(--accent)}
+.tg-a{border:1px solid #35c4c4;color:#35c4c4}
+.frx>.tg{align-self:flex-start;margin:0}
+.frx>.frk+.tg{margin-top:-2px}
 </style>
 <div class="bov" id="bov" role="dialog" aria-modal="true" aria-labelledby="bttl">
   <div class="bhd">
@@ -1305,7 +1313,7 @@ if(cat==="Videos"){videos(q);return}
 if(cat==="Plans"){plans();return}
 if(cat==="Ask Wallie"){if(wallieLeft()<=0)lockWallie();else chat("wallie");return}
 if(cat==="WallBlock Chat"){if(trialLeft()<=0)lockTrial();else chat("wb");return}
-S.news.forEach(function(x,i){var k=favKey(x),ok=cat==="All"||x.cat===cat||(cat==="Favorites"&&fav[k]);if(!ok)return;if(q&&(LG(x,"title")+LG(x,"text")).toLowerCase().indexOf(q)<0)return;n++;h+='<div class="card news" data-cat="'+esc(x.cat)+'">'+(x.image&&safeUrl(x.image)?'<img class="nimg" loading="lazy" decoding="async" src="'+esc(safeUrl(x.image))+'" alt="'+esc(x.image_alt||"")+'">'+(x.image_credit?'<small class="ncr">'+esc(x.image_credit)+'</small>':""):"")+'<div class="meta"><span><span class="badge">'+esc(x.cat)+'</span> · '+esc(x.meta)+'</span><button class="star'+(fav[k]?" on":"")+'" data-i="'+i+'" aria-label="Favorite">★</button></div><h2>'+esc(LG(x,"title"))+'</h2><p>'+esc(LG(x,"text"))+'</p>'+(x.body?'<details class="nbody"><summary>'+esc(nat("rd"))+'</summary><div class="nbt">'+String(LG(x,"body")).split(/\n{2,}/).map(function(t){return '<p>'+esc(t.trim())+'</p>'}).join("")+'</div></details>':"")+(safeUrl(x.url)&&/^https:/i.test(x.url)?'<a class="nsrc" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(nat("sr"))+' ↗</a>':"")+'</div>'});
+S.news.forEach(function(x,i){var k=favKey(x),ok=cat==="All"||x.cat===cat||(cat==="Favorites"&&fav[k]);if(!ok)return;if(q&&(LG(x,"title")+LG(x,"text")).toLowerCase().indexOf(q)<0)return;n++;h+='<div class="card news" data-cat="'+esc(x.cat)+'">'+(x.image&&safeUrl(x.image)?'<img class="nimg" loading="lazy" decoding="async" src="'+esc(safeUrl(x.image))+'" alt="'+esc(x.image_alt||"")+'">'+(x.image_credit?'<small class="ncr">'+esc(x.image_credit)+'</small>':""):"")+'<div class="meta"><span><span class="badge">'+esc(x.cat)+'</span>'+tagChip(x)+' · '+esc(x.meta)+'</span><button class="star'+(fav[k]?" on":"")+'" data-i="'+i+'" aria-label="Favorite">★</button></div><h2>'+esc(LG(x,"title"))+'</h2><p>'+esc(LG(x,"text"))+'</p>'+(x.body?'<details class="nbody"><summary>'+esc(nat("rd"))+'</summary><div class="nbt">'+String(LG(x,"body")).split(/\n{2,}/).map(function(t){return '<p>'+esc(t.trim())+'</p>'}).join("")+'</div></details>':"")+(safeUrl(x.url)&&/^https:/i.test(x.url)?'<a class="nsrc" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(nat("sr"))+' ↗</a>':"")+'</div>'});
  var el=$("list");el.innerHTML=n?h:'<div class="empty">No news to show.</div>';
 el.querySelectorAll(".star").forEach(function(b){b.onclick=function(){var k=favKey(S.news[+b.dataset.i]);if(fav[k])delete fav[k];else fav[k]=1;try{localStorage.setItem("fav",JSON.stringify(fav))}catch(e){}list()}})}
 var STEPS=[["📈","See the markets at a glance","The price bar shows US indices, chips, the Nikkei, bitcoin, ether, gold and oil. Tap any one to open its chart."],["🕐","Check the world clock","The clocks show the time in New York, London, Tokyo, Hong Kong and Sydney, and whether each market is open."],["🗂️","Pick a category","Tap Wall Street, US Politics, Asia, Crypto, ETFs, Macro, Commodities or Companies to see only those stories."],["🎬","Watch the videos","The Videos tab holds WallBlock’s market videos."],["🔎","Search what matters","Type a word like Trump, bitcoin or oil to see only the stories that mention it."],["⭐","Save your favorites","Tap the star on a story and find it later in the Favorites tab."],["🤖","Meet Wallie","Tap the robot in the corner and try Wallie with 4 free questions. Wallie answers out loud; tap 🎤 to ask with your voice."],["🔔","Get alerts","Pro members get email alerts; Premium members get instant alerts by Telegram or WhatsApp (coming soon)."],["📱","Use it as an app","On your phone, open the browser menu and choose Add to Home Screen."],["🗓️","Plan ahead","The Calendar tab is a month calendar of key data, Fed meetings, earnings and market holidays, in US and European time."],["💹","Pick a market","Use the market buttons (Indices, Crypto, Commodities…) to see just those prices and open the full list."]];
@@ -2164,7 +2172,7 @@ function newsExtra(i,x){var P="news."+i+".",img=safeUrl(x.image);
  return inp(P+"title_es","Title in Spanish (optional)",x.title_es||"")+inp(P+"text_es","Summary in Spanish (optional)",x.text_es||"","area")
   +inp(P+"url","Source link (optional, https://…)",x.url||"")
   +inp(P+"body","Full article (optional). Leave a blank line between paragraphs.",x.body||"","area")
-  +inp(P+"image","Image link (or upload one below)",x.image||"")+sel(P+"mood","Mascot when there is no photo",x.mood||"Auto",["Auto","Wallie","Bullish","Bearish"])
+  +inp(P+"image","Image link (or upload one below)",x.image||"")+sel(P+"mood","Mascot when there is no photo",x.mood||"Auto",["Auto","Wallie","Bullish","Bearish"])+sel(P+"tag","Label above the headline",x.tag||"None",["None","Breaking","Exclusive","Analysis"])
   +(CAP.assets?'<label>Upload an image</label><input type="file" accept="image/png,image/jpeg,image/webp" data-nimg="'+i+'" aria-label="Upload an image">':'<p class="hint" style="margin:4px 0 0">Uploading is not available in this view. You can still paste an image link.</p>')
   +(img?'<img class="thumb" src="'+esc(img)+'" alt="" style="max-width:220px;border-radius:10px;margin-top:8px">':'')
   +(x.image?inp(P+"image_alt","Image description (for screen readers)",x.image_alt||"")+inp(P+"image_credit","Image credit (e.g. photographer or agency)",x.image_credit||""):"")}
@@ -2285,7 +2293,7 @@ function frontRows(h){var ol=h.querySelector("ol");if(!ol||typeof S==="undefined
  var ow=typeof canEdit!=="undefined"&&canEdit,ca=ow&&typeof CAP!=="undefined"&&CAP.assets;
  var out=[].slice.call(ol.children).map(function(l,i){var x=S.news[i];if(!x)return"";var a=l.querySelector("a"),href=a?a.getAttribute("href"):"#",d=String(x.meta||"").split(" · ")[0],t=LG(x,"title"),sm=LG(x,"text"),feat=i===0;
   var tools=ow?'<div class="frc">'+(i>0?'<button type="button" class="tab" data-fe="top" data-i="'+i+'">⬆ Make first</button>':'')+(ca?'<label class="tab">🖼 Photo<input type="file" accept="image/png,image/jpeg,image/webp" data-nimg="'+i+'" aria-label="Upload a photo" hidden></label>':'')+'<button type="button" class="tab" data-fe="edit" data-i="'+i+'">✏️ Edit</button></div>':'';
-  return '<article class="fr'+(feat?' feat':'')+'" data-cat="'+esc(x.cat)+'"><a class="frl" href="'+esc(href)+'"><span class="frt">'+frThumb(x)+'</span><span class="frx">'+(feat?'<span class="frk">'+esc(frt("top"))+'</span>':'')+'<span class="frh">'+esc(t)+'</span>'+(feat&&sm?'<span class="frs">'+esc(sm)+'</span>':'')+'<span class="frm">'+esc(d)+' • <u>'+esc(x.cat)+'</u></span></span></a>'+tools+'</article>'}).join("");
+  return '<article class="fr'+(feat?' feat':'')+'" data-cat="'+esc(x.cat)+'"><a class="frl" href="'+esc(href)+'"><span class="frt">'+frThumb(x)+'</span><span class="frx">'+(feat?'<span class="frk">'+esc(frt("top"))+'</span>':'')+tagChip(x)+'<span class="frh">'+esc(t)+'</span>'+(feat&&sm?'<span class="frs">'+esc(sm)+'</span>':'')+'<span class="frm">'+esc(d)+' • <u>'+esc(x.cat)+'</u></span></span></a>'+tools+'</article>'}).join("");
  var box=document.createElement("div");box.className="fp";box.innerHTML=out;ol.replaceWith(box);
  box.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-fe]");if(!b)return;var i=+b.dataset.i;if(!S.news[i])return;
   if(b.dataset.fe==="top"){var it=S.news.splice(i,1)[0];S.news.unshift(it);setDirty(true);renderAll();toast("Now first on the front page. Press Save & publish to keep it.",5000)}
@@ -2321,5 +2329,10 @@ document.addEventListener("click",function(e){var x=e.target.closest&&e.target.c
  var im=e.target.closest&&e.target.closest("img.nimg");if(im&&im.getAttribute("src")){bigOpen("img",im.getAttribute("src"),null,0,im)}},true);
 document.addEventListener("keydown",function(e){if(e.key==="Escape")bigClose()});
 (function(){var tmr=0,mo=new MutationObserver(function(){clearTimeout(tmr);tmr=setTimeout(bigSync,120)});mo.observe(document.body,{childList:true,subtree:true});bigSync()})();
+</script>
+<script>
+/* ===== story labels ===== */
+var TGL={en:{b:"Breaking",e:"Exclusive",a:"Analysis"},es:{b:"Última hora",e:"Exclusiva",a:"Análisis"},fr:{b:"Dernière minute",e:"Exclusif",a:"Analyse"},it:{b:"Ultima ora",e:"Esclusiva",a:"Analisi"},pt:{b:"Última hora",e:"Exclusivo",a:"Análise"},zh:{b:"突发",e:"独家",a:"分析"},ko:{b:"속보",e:"단독",a:"분석"}};
+function tagChip(x){var t=String(x&&x.tag||"").toLowerCase(),k=t==="breaking"?"b":t==="exclusive"?"e":t==="analysis"?"a":"";if(!k)return"";var d=TGL[typeof LANG!=="undefined"?LANG:"en"]||TGL.en;return '<span class="tg tg-'+k+'" data-notr>'+esc(d[k])+'</span>'}
 </script>
 </body></html>
