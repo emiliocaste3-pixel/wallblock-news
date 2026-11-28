@@ -1,0 +1,22 @@
+const {chromium}=require('playwright');
+const OWNER=()=>{window.claude={use:async n=>{if(n==='user')return {canEdit:async()=>true,isOwner:()=>true,id:async()=>'u1'};if(n==='artifact')return {publish:async o=>{window.__pub=o}};return null}}};
+(async()=>{
+ const b=await chromium.launch();
+ const ctx=await b.newContext({viewport:{width:1280,height:900}});
+ const p=await ctx.newPage();
+ await p.addInitScript(OWNER);
+ await p.goto('http://localhost:8767/index.html',{waitUntil:'load'});
+ await p.waitForTimeout(2200);
+ await p.click('#edit');
+ await p.waitForTimeout(300);
+ await p.click('#edt [data-t="News"]');
+ await p.waitForTimeout(400);
+ const hs=await p.$$('#edb .dh2');
+ const b0=await hs[0].boundingBox();
+ const b2=await hs[2].boundingBox();
+ console.log('b0',JSON.stringify(b0),'b2',JSON.stringify(b2));
+ const at=async (bb)=>p.evaluate(({x,y})=>{const e=document.elementFromPoint(x,y);return e?e.outerHTML.slice(0,140):null},{x:bb.x+bb.width/2,y:bb.y+bb.height/2});
+ console.log('at b0:',await at(b0));
+ console.log('at b2:',await at(b2));
+ await b.close();
+})();

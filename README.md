@@ -30,4 +30,5 @@ Wallblock News is an AI-powered global financial news platform and mobile app de
 - Geopolítica: noticias del 27-28 nov (bloqueo de Irán y Ormuz, elecciones en Taiwán, Zelenski) en la sección *Geopolitics*.
 - Avatares oficiales: Wallie (blanco y dorado), Bullish y Bearish. No usar el Wallie antiguo (el del logo NYSE).
 - `wallie-nuevo.png`: foto de Wallie nuevo sobre el fondo de la sala. `wallie-fondo-sin-wallie.png`: el mismo fondo sin ningún Wallie.
+- **Proyecto completo para seguir trabajando:** `proyecto-web/` (la web publicada en `site/`, los scripts para reconstruirla, el diseño de Hostinger y los logos y QR originales). Empieza por `proyecto-web/LEEME.md`. Es la copia al día (versión 196); el zip de abajo es solo una instantánea.
 - `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 196). No es otra web; sirve para recuperarla.

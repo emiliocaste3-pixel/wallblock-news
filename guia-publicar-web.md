@@ -8,6 +8,21 @@ Para tener una dirección propia (por ejemplo `wallblocknews.com`) hay dos camin
 
 ---
 
+## La forma más fácil y gratis (esta tarde)
+
+Ya tienes cuenta de **Netlify** (entras con Google) y está conectada a Claude, así que no hay que instalar nada ni usar comandos.
+
+1. Cuando estés de vuelta, escríbeme: **"sube la web a Netlify"**. La subo yo y te doy la dirección, algo como `https://wallblock-news.netlify.app`. Es **gratis** y con candado (https).
+2. Abre esa dirección en el móvil y en el ordenador y dime si se ve bien (colores, vídeos, noticias, idiomas).
+3. Si en ese momento el conector no me deja subirla desde aquí, lo haces tú en dos minutos: descarga `wallblock-web-copia-28nov.zip` de este repositorio, descomprímelo, entra en https://app.netlify.com/drop e arrastra la carpeta. Te da la misma dirección.
+4. Cuando quieras una dirección propia (`wallblocknews.com`), se compra el dominio (unos 10 € al año, es lo único que cuesta) y yo te digo los dos datos que hay que pegar en Netlify. Hasta entonces la dirección `.netlify.app` vale.
+
+Dos cosas a saber antes de decidir cuál es la web oficial:
+- En Netlify **no funciona el botón ✏️ Edit site** (solo existe dentro de claude.ai). Para cambiar noticias, fotos o vídeos me lo dices y lo actualizo yo en un minuto. El enlace actual de claude.ai sigue funcionando para ti con el editor.
+- Cuando haya dirección nueva hay que rehacer el QR de la web y el del final del vídeo de Breaking News (te lo preparo yo).
+
+---
+
 ## Paso 0 · Comprar el dominio (necesario en los dos caminos)
 
 1. Compra un `.com` en **Cloudflare Registrar** (precio de coste, unos 10 $/año) o en **Namecheap**. Mira que el nombre esté libre y que se escriba fácil en un vídeo: `wallblocknews.com` es corto y claro.

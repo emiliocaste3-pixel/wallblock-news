@@ -1,0 +1,47 @@
+# Proyecto web · WallBlock News
+
+Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 196 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
+
+## Qué hay en la carpeta
+
+| Carpeta | Para qué |
+|---|---|
+| `site/` | La web tal cual está publicada (`index.html`, `content.json`, páginas de registro/pago/app/enlaces, iconos, vídeos, QR). Es lo que se sube. |
+| `build/` | Scripts que construyen la web (`build_all.sh` y los `patch_*.py`), datos de base y pruebas (`test_*.js`). |
+| `host-site/`, `work/` | Página original de Hostinger (el diseño que te gusta) sobre la que se aplican los parches. |
+| `brand/` | Logo, iconos y QR originales. |
+| `icons_dl/` | Símbolos oficiales de redes (simple-icons, dominio público). |
+
+Los vídeos terminados están en `site/assets/`. Los clips de origen no se guardan aquí.
+
+## Cómo reconstruir y publicar (en una sesión nueva)
+
+1. **Lee primero el `content.json` en vivo** (la web publicada). Lo edita el propietario con ✏️ Edit site, así que es la verdad. Cópialo sobre `build/user_content_v181.json` (el nombre es histórico: es la base del contenido).
+2. Desde esta carpeta: `bash build/build_all.sh && python3 -I build/merge_user.py`. Volver a fusionar el contenido en vivo no cambia nada que ya esté (se comprobó el 28 nov).
+3. Pruebas: servir `site/` con `python3 -m http.server 8767 --directory site` y ejecutar `node build/test_host_all.js` (hace falta Playwright).
+4. Publicar con Artifact en el mismo enlace: `index.html` y `content.json` (más los archivos que hayan cambiado). Si rechaza la publicación por una "versión más nueva", leer antes lo publicado (`content.json` y los archivos que nombre) y volver a publicar.
+5. Guardar: `git add -A`, commit y push a la rama de trabajo.
+
+Los QR se rehacen con `python3 -I build/make_qr.py <dirección>` y `python3 -I build/make_qr_tg.py <enlace de Telegram>` (necesitan `segno`, `Pillow` y `opencv`).
+
+## Qué hace cada parche
+
+`make_host_data` → datos base · `lq_data` → mapas de liquidez · `add_geo` → geopolítica · `fix_plans` → planes · `patch_host` → página de Hostinger · `patch_lq` → mapa de liquidez · `patch_vid` → vídeos verticales · `patch_sub` → registro por email · `patch_art` → artículos y vídeos del día + herramientas del propietario · `patch_top` → franja Breaking News y vídeos de arriba · `patch_wallie` → Wallie IA en Premium · `patch_brand` → logo y tarjetas QR · `patch_theme` → colores (negro y verde por defecto) · `patch_feed` → portada con fotos · `patch_social` → símbolos de redes · `brand_assets` → copia logos y QR a `site/`.
+`merge_user.py` aplica sobre el contenido en vivo los cambios del día (`refresh_data.py` trae las noticias y los mapas de liquidez de la fecha).
+
+## Reglas fijas (de Emilio)
+
+- Solo los avatares nuevos: Wallie (blanco y dorado), Bullish, Bearish. Nunca el Wallie antiguo del logo NYSE.
+- Nunca inventar cifras: todo dato lleva su fuente. Informar, no aconsejar. Frases parafraseadas.
+- Formato español: 7.405,2 y −0,82 %. La web está en 7 idiomas (en, es, fr, it, pt, zh, ko).
+- No pegar precios en Premium: los escribe él en el editor.
+- No se crea ningún pull request salvo que él lo pida. Rama de trabajo: `claude/zen-clarke-wqqg5p`.
+
+## Pendiente
+
+- Subir la web a internet con dominio propio (ver `../guia-publicar-web.md`). Netlify ya está conectado a su cuenta.
+- Enlace de registro de Brevo en ✏️ Edit site → Signup (hasta entonces el registro no se ve a los visitantes).
+- Canal público de Telegram: cuando exista, cambiar el botón y el QR del bot (`@emiwalliebot`).
+- Cambiar el usuario de X cuando pueda (`@CastellotPerez`) y actualizar el enlace.
+- Página de blog de referencia (la enviará él) y frase sobre Wallie que quedó cortada.
+- Preguntar si prepara noticias cada mañana y si borrar `gemini_generated_video_c712e177.mp4` de la raíz.

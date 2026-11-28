@@ -1,0 +1,23 @@
+const {chromium}=require('playwright');
+const OWNER=()=>{window.claude={use:async n=>{if(n==='user')return {canEdit:async()=>true,isOwner:()=>true,id:async()=>'u1'};if(n==='artifact')return {publish:async o=>{window.__pub=o}};if(n==='assets')return {upload:async f=>({url:'assets/avatar-wallie.webp'})};return null}}};
+(async()=>{
+ const b=await chromium.launch();const errs=[];
+ const ctx=await b.newContext({viewport:{width:1360,height:1000},deviceScaleFactor:1});
+ const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));
+ await p.addInitScript(OWNER);
+ await p.goto('http://localhost:8767/index.html',{waitUntil:'load'});await p.waitForTimeout(2500);
+ const tools=await p.$$eval('.frc',e=>e.length);const labels=await p.$$eval('.frc:nth-of-type(1) .tab, .fr:nth-child(2) .frc .tab',e=>e.map(x=>x.textContent.trim()));
+ console.log('owner tool rows:',tools,'second story buttons:',labels);
+ const t0=await p.$$eval('.fr .frh',e=>e.map(x=>x.textContent.slice(0,32)));console.log('before:',t0.slice(0,3));
+ await p.click('.fr:nth-child(3) [data-fe="top"]');await p.waitForTimeout(500);
+ const t1=await p.$$eval('.fr .frh',e=>e.map(x=>x.textContent.slice(0,32)));console.log('after make first:',t1.slice(0,3),'status:',await p.innerText('#stat'));
+ await p.click('.fr:nth-child(2) [data-fe="edit"]');await p.waitForTimeout(600);
+ console.log('editor open:',await p.$eval('#ed',e=>e.classList.contains('on')),'tab:',await p.evaluate(()=>edTab),'focused field:',await p.evaluate(()=>document.activeElement&&document.activeElement.getAttribute('data-k')));
+ console.log('mascot select present:',await p.$$eval('#ed select[data-k$=".mood"]',e=>e.length)>0);
+ await p.keyboard.press('Escape');
+ await p.setInputFiles('.fr:nth-child(1) input[data-nimg]',{name:'x.png',mimeType:'image/png',buffer:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==','base64')});await p.waitForTimeout(800);
+ console.log('image set on first story:',await p.evaluate(()=>S.news[0].image),'thumb is photo:',await p.$$eval('.fr:nth-child(1) .frt img:not(.fm img)',e=>e.length));
+ await p.evaluate(()=>window.scrollTo(0,300));await p.screenshot({path:'brand/feed_owner.png'});
+ console.log('errors',errs);
+ await b.close();
+})();

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#030605">
+<meta name="robots" content="noindex">
+<title>WallBlock Checkout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030605;--card:#0a110d;--text:#eafff1;--muted:#8db39d;--line:#15321f;--accent:#39ff14;--up:#2ee6a6;--on:#021004;--r:16px;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.5;
+ background:radial-gradient(900px 420px at 80% -10%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 60%),var(--bg);min-height:100vh}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{width:36px;height:36px;border-radius:50%;flex:0 0 auto}
+.top b{font-weight:800;letter-spacing:-.02em}.top small{display:block;color:var(--muted);font-size:.75rem}
+.back{margin-left:auto;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.85rem;background:var(--card);min-height:40px;display:inline-flex;align-items:center}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);letter-spacing:-.025em;margin:6px 0 6px;line-height:1.15}
+.lead{color:var(--muted);margin:0 0 14px;max-width:640px}
+.soon{display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.steps{display:flex;gap:8px;margin:16px 0 20px;flex-wrap:wrap}
+.steps span{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.steps i{font-style:normal;width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-size:.72rem;font-weight:700;background:var(--line);color:var(--text)}
+.steps .on{color:var(--text);border-color:var(--accent)}.steps .on i{background:var(--accent);color:var(--on)}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.card h2{font-size:1rem;margin:0 0 12px;letter-spacing:-.01em}
+.plans{display:grid;gap:12px;margin-bottom:20px}
+.plan{position:relative;display:block;border:2px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 52px;cursor:pointer;background:var(--card);transition:border-color .15s ease,transform .15s ease}
+.plan:hover{transform:translateY(-1px)}
+.plan input{position:absolute;left:18px;top:20px;width:20px;height:20px;accent-color:var(--accent)}
+.plan:has(input:checked){border-color:var(--accent);box-shadow:0 10px 30px -16px color-mix(in srgb,var(--accent) 45%,transparent)}
+.plan .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.plan b{font-size:1.08rem}.plan .price{font-size:1.35rem;font-weight:800;color:var(--accent);white-space:nowrap}.plan .price small{font-size:.75rem;color:var(--muted);font-weight:500}
+.plan ul{margin:8px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.88rem}.plan li{display:flex;gap:8px;margin:4px 0}.plan li::before{content:"✓";color:var(--up);font-weight:700}
+.tag{position:absolute;right:14px;top:-11px;background:var(--accent);color:var(--on);font-size:.68rem;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.03em}
+.pm{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pm button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-weight:600;cursor:not-allowed;opacity:.75;position:relative}
+.pm button.live{cursor:pointer;opacity:1;border-color:var(--accent)}.pm button.live em{display:none}
+.pm button em{position:absolute;top:-8px;right:8px;font-style:normal;font-size:.62rem;font-weight:700;background:var(--line);color:var(--text);border-radius:999px;padding:1px 7px}
+.note{font-size:.82rem;color:var(--muted);margin:12px 0 0}
+.sum .line{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.sum .line:last-of-type{border-bottom:0}
+.sum .tot{font-weight:800;font-size:1.05rem}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border-radius:12px;border:0;background:var(--accent);color:var(--on);font:inherit;font-weight:800;font-size:1rem;margin-top:14px;cursor:pointer;text-decoration:none}
+.cta.ghost{background:transparent;color:var(--text);border:1px solid var(--line);font-weight:600}
+.trust{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:14px;font-size:.78rem;color:var(--muted)}
+.faq details{border-top:1px solid var(--line);padding:12px 0}.faq summary{cursor:pointer;font-weight:600}.faq p{margin:8px 0 0;color:var(--muted);font-size:.9rem}
+footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:28px}
+.lang{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 10px;font:inherit;font-size:.85rem;min-height:40px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+@media (max-width:420px){.pm{grid-template-columns:1fr}.top small{display:none}}
+.back{white-space:nowrap}[hidden]{display:none!important}
+@media (max-width:520px){.top{gap:8px;padding:10px 12px}.top b{font-size:.92rem;white-space:nowrap}.lang{max-width:112px;padding:6px 8px}.back{font-size:0;padding:8px 12px}.back::before{content:"←";font-size:1rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.lw{position:relative;flex:0 0 auto}
+#lbtn{display:inline-flex;align-items:center;gap:7px;background:var(--card);color:var(--text);border:2px solid var(--accent);border-radius:999px;padding:7px 12px;font:inherit;font-weight:700;font-size:.85rem;min-height:40px;cursor:pointer}
+.fl{display:inline-block;width:20px;height:14px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.25);flex:0 0 auto;line-height:0}.fl svg{width:100%;height:100%;display:block}
+.lmenu{position:fixed;z-index:90;list-style:none;margin:0;padding:6px;min-width:190px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -12px rgba(0,0,0,.6)}
+.lmenu li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:.92rem;min-height:40px}
+.lmenu li:hover,.lmenu li:focus{background:color-mix(in srgb,var(--accent) 14%,transparent);outline:none}.lmenu li b{margin-left:auto;color:var(--accent)}
+@media (max-width:520px){#lbtn{padding:6px 10px}#lbtn .nm{max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+</style>
+</head>
+<body>
+<header class="top">
+ <img class="logo" src="assets/logo-wallblock.png" alt="WallBlock News" width="36" height="36">
+ <div><b>WallBlock News</b><small data-t="checkout">Checkout</small></div>
+ <select class="lang" id="lang" aria-label="Language"></select>
+ <a class="back" href="./" data-t="back">← Back to the news</a>
+</header>
+<main class="wrap">
+ <span class="soon">⏳ <span data-t="soon">Payments launch soon</span></span>
+ <h1 data-t="title">Upgrade to WallBlock Pro or Premium</h1>
+ <p class="lead" data-t="lead">Choose your plan now. Payments are not live yet, so nothing is charged today. When we launch you will pay securely here, in a few seconds.</p>
+ <div class="steps" aria-label="Steps"><span class="on"><i>1</i><b data-t="s1">Plan</b></span><span><i>2</i><b data-t="s2">Account</b></span><span><i>3</i><b data-t="s3">Payment</b></span></div>
+ <div class="grid">
+  <section>
+   <div class="plans" role="radiogroup" aria-label="Plan">
+    <label class="plan"><input type="radio" name="plan" value="pro"><div class="row"><b>Pro</b><span class="price"><span data-t="fnow">Free for now</span></span></div>
+     <ul><li data-t="p2">Information and breaking news by email</li></ul></label>
+    <label class="plan"><span class="tag" data-t="pop">MOST COMPLETE</span><input type="radio" name="plan" value="premium" checked><div class="row"><b>Premium</b><span class="price"><span data-t="tba">Price to be announced</span></span></div>
+     <ul><li data-t="q1">Everything in Pro</li><li data-t="q3">Breaking news on Telegram</li></ul></label>
+   </div>
+   <div class="card">
+    <h2 data-t="how">How you will pay</h2>
+    <div class="pm">
+     <button type="button" disabled data-m="stripe">💳 <span data-t="cardm">Card</span><em data-t="soonb">Soon</em></button>
+     <button type="button" disabled data-m="paypal">🅿️ PayPal<em data-t="soonb">Soon</em></button>
+     <button type="button" disabled data-m="stripe"> Apple Pay<em data-t="soonb">Soon</em></button>
+     <button type="button" disabled data-m="stripe">G Pay<em data-t="soonb">Soon</em></button>
+    </div>
+    <p class="note"><a href="registro.html" data-t="reg">📝 Sign up free first →</a></p><p class="note" data-t="nocard">This page never asks for card details. When payments go live, they will be handled by a certified payment provider (planned: Stripe and PayPal), and WallBlock will never see your full card number.</p>
+   </div>
+  </section>
+  <aside class="side">
+   <div class="card sum" aria-live="polite">
+    <h2 data-t="sum">Order summary</h2>
+    <div class="line"><span data-t="planl">Plan</span><span id="sPlan">Premium</span></div>
+    <div class="line"><span data-t="monthly">Monthly price at launch</span><span id="sPrice">Price to be announced</span></div>
+    <div class="line"><span data-t="cancel">Cancel anytime</span><span>✓</span></div>
+    <div class="line tot"><span data-t="today">Charged today</span><span>$0.00</span></div>
+    <a class="cta" id="notify" href="registro.html" data-t="notify">🔔 Tell me when it launches</a>
+    <a class="cta ghost" href="./" data-t="free">Keep using WallBlock free</a>
+    <div class="trust"><span data-t="t1">🔒 No card data on this page</span><span data-t="t2">↩️ One-click cancellation</span><span data-t="t3">🌍 USD or EUR</span></div>
+   </div>
+   <div class="card faq" style="margin-top:16px">
+    <h2 data-t="faqt">Questions</h2>
+    <details><summary data-t="f1q">When can I pay?</summary><p data-t="f1a">Very soon. Tap “Tell me when it launches” and Wallie will let you know on Telegram.</p></details>
+    <details><summary data-t="f2q">Can I cancel?</summary><p data-t="f2a">Yes, in one click from your account, with no penalty. You keep access until the end of the month you paid for.</p></details>
+    <details><summary data-t="f3q">Is this investment advice?</summary><p data-t="f3a">No. WallBlock News and Wallie only inform about the markets.</p></details>
+   </div>
+  </aside>
+ </div>
+ <footer data-t="foot">No payment is taken on this page. Prices may change before launch. WallBlock News is not financial advice.</footer>
+</main>
+<script>
+var T={
+es:{fnow:"Gratis por ahora",tba:"Precio por anunciar",reg:"📝 Regístrate gratis primero →",checkout:"Pago",back:"← Volver a las noticias",soon:"Los pagos llegan pronto",title:"Pásate a WallBlock Pro o Premium",lead:"Elige tu plan ahora. Los pagos aún no están activos, así que hoy no se cobra nada. Cuando lancemos podrás pagar aquí de forma segura en unos segundos.",s1:"Plan",s2:"Cuenta",s3:"Pago",mo:" /mes",p1:"WallBlock Chat ilimitado con respuestas más completas",p2:"Información y noticias de última hora por email",p3:"Lista de seguimiento personal y archivo de noticias",pop:"EL MÁS COMPLETO",q1:"Todo lo de Pro",q2:"Ask Wallie ilimitado, con voz",q3:"Noticias de última hora por Telegram",q4:"Información y vídeo de última hora al momento",how:"Cómo pagarás",cardm:"Tarjeta",soonb:"Pronto",nocard:"Esta página nunca pide datos de tarjeta. Cuando los pagos estén activos los gestionará un proveedor de pagos certificado (previsto: Stripe y PayPal) y WallBlock nunca verá tu número de tarjeta completo.",sum:"Resumen del pedido",planl:"Plan",monthly:"Precio mensual al lanzamiento",cancel:"Cancela cuando quieras",today:"Se cobra hoy",notify:"🔔 Avísame cuando se lance",free:"Seguir usando WallBlock gratis",t1:"🔒 Sin datos de tarjeta en esta página",t2:"↩️ Cancelación con un clic",t3:"🌍 USD o EUR",faqt:"Preguntas",f1q:"¿Cuándo podré pagar?",f1a:"Muy pronto. Toca «Avísame cuando se lance» y Wallie te avisará por Telegram.",f2q:"¿Puedo cancelar?",f2a:"Sí, con un clic desde tu cuenta y sin penalización. Mantienes el acceso hasta el final del mes pagado.",f3q:"¿Es asesoramiento de inversión?",f3a:"No. WallBlock News y Wallie solo informan sobre los mercados.",foot:"En esta página no se cobra nada. Los precios pueden cambiar antes del lanzamiento. WallBlock News no es asesoramiento financiero."},
+fr:{fnow:"Gratuit pour l’instant",tba:"Prix à annoncer",reg:"📝 Inscrivez-vous d’abord gratuitement →",checkout:"Paiement",back:"← Retour aux actualités",soon:"Les paiements arrivent bientôt",title:"Passez à WallBlock Pro ou Premium",lead:"Choisissez votre offre dès maintenant. Les paiements ne sont pas encore actifs : rien n’est facturé aujourd’hui. Au lancement, vous paierez ici en toute sécurité, en quelques secondes.",s1:"Offre",s2:"Compte",s3:"Paiement",mo:" /mois",p1:"WallBlock Chat illimité avec des réponses plus approfondies",p2:"Informations et actualités de dernière minute par e-mail",p3:"Liste de suivi personnelle et archives",pop:"LE PLUS COMPLET",q1:"Tout ce qu’offre Pro",q2:"Ask Wallie illimité, avec la voix",q3:"Actualités de dernière minute sur Telegram",q4:"Infos et vidéo des flashs en direct",how:"Comment vous paierez",cardm:"Carte",soonb:"Bientôt",nocard:"Cette page ne demande jamais de données de carte. Au lancement, les paiements seront gérés par un prestataire certifié (prévu : Stripe et PayPal) et WallBlock ne verra jamais votre numéro de carte complet.",sum:"Récapitulatif",planl:"Offre",monthly:"Prix mensuel au lancement",cancel:"Résiliable à tout moment",today:"Facturé aujourd’hui",notify:"🔔 Prévenez-moi au lancement",free:"Continuer gratuitement",t1:"🔒 Aucune donnée de carte ici",t2:"↩️ Résiliation en un clic",t3:"🌍 USD ou EUR",faqt:"Questions",f1q:"Quand pourrai-je payer ?",f1a:"Très bientôt. Touchez « Prévenez-moi au lancement » et Wallie vous préviendra sur Telegram.",f2q:"Puis-je résilier ?",f2a:"Oui, en un clic depuis votre compte, sans pénalité. Vous gardez l’accès jusqu’à la fin du mois payé.",f3q:"Est-ce un conseil en investissement ?",f3a:"Non. WallBlock News et Wallie informent uniquement sur les marchés.",foot:"Aucun paiement n’est pris sur cette page. Les prix peuvent changer avant le lancement. WallBlock News n’est pas un conseil financier."},
+it:{fnow:"Gratis per ora",tba:"Prezzo da annunciare",reg:"📝 Prima iscriviti gratis →",checkout:"Pagamento",back:"← Torna alle notizie",soon:"I pagamenti arrivano presto",title:"Passa a WallBlock Pro o Premium",lead:"Scegli ora il tuo piano. I pagamenti non sono ancora attivi, quindi oggi non viene addebitato nulla. Al lancio pagherai qui in sicurezza, in pochi secondi.",s1:"Piano",s2:"Account",s3:"Pagamento",mo:" /mese",p1:"WallBlock Chat illimitata con risposte più approfondite",p2:"Informazioni e notizie dell’ultima ora via email",p3:"Watchlist personale e archivio notizie",pop:"IL PIÙ COMPLETO",q1:"Tutto ciò che c’è in Pro",q2:"Ask Wallie illimitato, con la voce",q3:"Notizie dell’ultima ora su Telegram",q4:"Info e video delle ultime notizie in tempo reale",how:"Come pagherai",cardm:"Carta",soonb:"Presto",nocard:"Questa pagina non chiede mai dati della carta. Al lancio i pagamenti saranno gestiti da un fornitore certificato (previsto: Stripe e PayPal) e WallBlock non vedrà mai il numero completo della tua carta.",sum:"Riepilogo ordine",planl:"Piano",monthly:"Prezzo mensile al lancio",cancel:"Disdici quando vuoi",today:"Addebito oggi",notify:"🔔 Avvisami al lancio",free:"Continua a usare WallBlock gratis",t1:"🔒 Nessun dato della carta qui",t2:"↩️ Disdetta con un clic",t3:"🌍 USD o EUR",faqt:"Domande",f1q:"Quando potrò pagare?",f1a:"Molto presto. Tocca «Avvisami al lancio» e Wallie ti avviserà su Telegram.",f2q:"Posso disdire?",f2a:"Sì, con un clic dal tuo account, senza penali. Mantieni l’accesso fino alla fine del mese pagato.",f3q:"È una consulenza di investimento?",f3a:"No. WallBlock News e Wallie informano soltanto sui mercati.",foot:"Su questa pagina non si paga nulla. I prezzi possono cambiare prima del lancio. WallBlock News non è una consulenza finanziaria."},
+pt:{fnow:"Grátis por agora",tba:"Preço a anunciar",reg:"📝 Registe-se grátis primeiro →",checkout:"Pagamento",back:"← Voltar às notícias",soon:"Os pagamentos chegam em breve",title:"Passe para o WallBlock Pro ou Premium",lead:"Escolha já o seu plano. Os pagamentos ainda não estão ativos, por isso hoje nada é cobrado. No lançamento poderá pagar aqui com segurança, em segundos.",s1:"Plano",s2:"Conta",s3:"Pagamento",mo:" /mês",p1:"WallBlock Chat ilimitado com respostas mais profundas",p2:"Informação e notícias de última hora por email",p3:"Lista pessoal e arquivo de notícias",pop:"O MAIS COMPLETO",q1:"Tudo o que o Pro tem",q2:"Ask Wallie ilimitado, com voz",q3:"Notícias de última hora no Telegram",q4:"Informação e vídeo de última hora no momento",how:"Como vai pagar",cardm:"Cartão",soonb:"Em breve",nocard:"Esta página nunca pede dados do cartão. No lançamento os pagamentos serão tratados por um fornecedor certificado (previsto: Stripe e PayPal) e a WallBlock nunca verá o número completo do seu cartão.",sum:"Resumo do pedido",planl:"Plano",monthly:"Preço mensal no lançamento",cancel:"Cancele quando quiser",today:"Cobrado hoje",notify:"🔔 Avise-me no lançamento",free:"Continuar a usar grátis",t1:"🔒 Sem dados de cartão nesta página",t2:"↩️ Cancelamento com um clique",t3:"🌍 USD ou EUR",faqt:"Perguntas",f1q:"Quando poderei pagar?",f1a:"Muito em breve. Toque em «Avise-me no lançamento» e o Wallie avisa-o no Telegram.",f2q:"Posso cancelar?",f2a:"Sim, com um clique na sua conta e sem penalização. Mantém o acesso até ao fim do mês pago.",f3q:"É aconselhamento de investimento?",f3a:"Não. A WallBlock News e o Wallie apenas informam sobre os mercados.",foot:"Nesta página não se cobra nada. Os preços podem mudar antes do lançamento. A WallBlock News não é aconselhamento financeiro."},
+zh:{fnow:"目前免费",tba:"价格待公布",reg:"📝 先免费注册 →",checkout:"结账",back:"← 返回新闻",soon:"支付功能即将上线",title:"升级到 WallBlock Pro 或 Premium",lead:"现在就选择你的方案。支付功能尚未开放，今天不会收取任何费用。上线后，你可以在这里几秒钟内安全付款。",s1:"方案",s2:"账户",s3:"付款",mo:" /月",p1:"无限 WallBlock Chat，回答更深入",p2:"通过邮件获取资讯和突发新闻",p3:"个人自选列表和新闻存档",pop:"功能最全",q1:"包含 Pro 全部功能",q2:"无限 Ask Wallie，支持语音",q3:"通过 Telegram 获取突发新闻",q4:"突发新闻信息和视频第一时间送达",how:"付款方式",cardm:"银行卡",soonb:"即将",nocard:"本页面绝不会要求填写银行卡信息。上线后，付款将由经过认证的支付服务商处理（计划使用 Stripe 和 PayPal），WallBlock 永远不会看到你的完整卡号。",sum:"订单摘要",planl:"方案",monthly:"上线后月费",cancel:"随时取消",today:"今日收费",notify:"🔔 上线时通知我",free:"继续免费使用 WallBlock",t1:"🔒 本页不含银行卡信息",t2:"↩️ 一键取消",t3:"🌍 美元或欧元",faqt:"常见问题",f1q:"什么时候可以付款？",f1a:"很快。点击“上线时通知我”，Wallie 会在 Telegram 上通知你。",f2q:"可以取消吗？",f2a:"可以，在账户中一键取消，无违约金，并可使用至已付费月份结束。",f3q:"这是投资建议吗？",f3a:"不是。WallBlock News 和 Wallie 仅提供市场信息。",foot:"本页面不会收取任何费用。上线前价格可能变化。WallBlock News 不构成投资建议。"},
+ko:{fnow:"현재 무료",tba:"가격 추후 공지",reg:"📝 먼저 무료로 가입하기 →",checkout:"결제",back:"← 뉴스로 돌아가기",soon:"결제 곧 시작",title:"WallBlock Pro 또는 Premium으로 업그레이드",lead:"지금 요금제를 선택하세요. 아직 결제가 시작되지 않아 오늘은 아무것도 청구되지 않습니다. 출시되면 여기서 몇 초 만에 안전하게 결제할 수 있습니다.",s1:"요금제",s2:"계정",s3:"결제",mo:" /월",p1:"더 깊은 답변의 무제한 WallBlock Chat",p2:"이메일로 받는 정보와 속보",p3:"개인 관심 목록과 뉴스 아카이브",pop:"가장 완벽한 요금제",q1:"Pro의 모든 기능",q2:"음성으로 답하는 무제한 Ask Wallie",q3:"텔레그램으로 받는 속보",q4:"속보 정보와 영상을 실시간으로",how:"결제 방법",cardm:"카드",soonb:"곧",nocard:"이 페이지는 카드 정보를 절대 요구하지 않습니다. 결제가 시작되면 인증된 결제 대행사(Stripe와 PayPal 예정)가 처리하며, WallBlock은 전체 카드 번호를 볼 수 없습니다.",sum:"주문 요약",planl:"요금제",monthly:"출시 후 월 요금",cancel:"언제든 해지",today:"오늘 청구 금액",notify:"🔔 출시되면 알려주세요",free:"WallBlock 무료로 계속 사용",t1:"🔒 이 페이지에는 카드 정보가 없습니다",t2:"↩️ 클릭 한 번으로 해지",t3:"🌍 USD 또는 EUR",faqt:"자주 묻는 질문",f1q:"언제 결제할 수 있나요?",f1a:"곧 가능합니다. '출시되면 알려주세요'를 누르면 Wallie가 Telegram으로 알려드립니다.",f2q:"해지할 수 있나요?",f2a:"네. 계정에서 클릭 한 번으로 위약금 없이 해지할 수 있으며, 결제한 달이 끝날 때까지 이용할 수 있습니다.",f3q:"투자 조언인가요?",f3a:"아닙니다. WallBlock News와 Wallie는 시장 정보만 제공합니다.",foot:"이 페이지에서는 결제가 이루어지지 않습니다. 가격은 출시 전에 바뀔 수 있습니다. WallBlock News는 투자 조언이 아닙니다."}};
+var L=[["en","🇺🇸 English"],["es","🇪🇸 Español"],["fr","🇫🇷 Français"],["it","🇮🇹 Italiano"],["pt","🇵🇹 Português"],["zh","🇨🇳 中文"],["ko","🇰🇷 한국어"]];
+var lang="en";try{var s=localStorage.getItem("site_lang");if(T[s])lang=s}catch(e){}
+var q=new URLSearchParams(location.search);if(T[q.get("lang")])lang=q.get("lang");
+document.documentElement.lang=lang;
+var en={};document.querySelectorAll("[data-t]").forEach(function(el){en[el.dataset.t]=el.textContent});
+function apply(){var d=T[lang]||{};document.querySelectorAll("[data-t]").forEach(function(el){var k=el.dataset.t;el.textContent=lang==="en"?en[k]:(d[k]||en[k])})}
+var sel=document.getElementById("lang");sel.innerHTML=L.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===lang?" selected":"")+'>'+x[1]+'</option>'}).join("");
+sel.onchange=function(){lang=sel.value;try{localStorage.setItem("site_lang",lang)}catch(e){}document.documentElement.lang=lang;apply();upd()};
+var P={pro:["Pro","fnow","Free for now"],premium:["Premium","tba","Price to be announced"]};
+function upd(){var v=(document.querySelector('input[name=plan]:checked')||{}).value||"premium";document.getElementById("sPlan").textContent=P[v][0];document.getElementById("sPrice").textContent=((T[lang]&&T[lang][P[v][1]])||P[v][2])}
+var want=q.get("plan");if(P[want])document.querySelector('input[value="'+want+'"]').checked=true;
+document.querySelectorAll("input[name=plan]").forEach(function(r){r.onchange=upd});
+apply();upd();
+var PAY={};function payOn(){var v=(document.querySelector('input[name=plan]:checked')||{}).value||"premium";document.querySelectorAll(".pm button").forEach(function(b){var u=PAY[b.dataset.m+"_"+v];var ok=typeof u==="string"&&/^https:\/\/(buy\.stripe\.com|checkout\.stripe\.com|www\.paypal\.com|paypal\.me)\//.test(u);b.disabled=!ok;b.classList.toggle("live",ok);b.onclick=ok?function(){location.href=u}:null})}
+document.querySelectorAll("input[name=plan]").forEach(function(r){r.addEventListener("change",payOn)});
+fetch("content.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){PAY=(d&&d.payments)||{};try{((d&&d.plans)||[]).forEach(function(p){var k=String(p.name||"").toLowerCase();if(!P[k])return;var v=String(p.price||"").trim(),inp=document.querySelector('input[name=plan][value="'+k+'"]'),lb=inp&&inp.closest?inp.closest("label"):null,sp=lb?lb.querySelector(".price"):null,kk=/^free for now$/i.test(v)?"fnow":(v?"":"tba");P[k][1]=kk;P[k][2]=v||"Price to be announced";if(sp){if(kk)sp.innerHTML='<span data-t="'+kk+'">'+(kk==="fnow"?"Free for now":"Price to be announced")+'</span>';else sp.textContent=v}});apply();upd()}catch(e){}payOn()}).catch(function(){});
+var FLAG={en:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#b22234"/><g fill="#fff"><rect y="1.54" width="30" height="1.54"/><rect y="4.62" width="30" height="1.54"/><rect y="7.69" width="30" height="1.54"/><rect y="10.77" width="30" height="1.54"/><rect y="13.85" width="30" height="1.54"/><rect y="16.92" width="30" height="1.54"/></g><rect width="13" height="10.77" fill="#3c3b6e"/></svg>',
+es:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg>',
+fr:'<svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#0055a4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ef4135"/></svg>',
+it:'<svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ce2b37"/></svg>',
+pt:'<svg viewBox="0 0 30 20"><rect width="12" height="20" fill="#006600"/><rect x="12" width="18" height="20" fill="#ff0000"/><circle cx="12" cy="10" r="4" fill="#ffcc00"/><circle cx="12" cy="10" r="2.4" fill="#fff" stroke="#ff0000" stroke-width=".8"/></svg>',
+zh:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon fill="#ffde00" points="5,2.2 6.2,5.8 9.9,5.8 6.9,8 8,11.6 5,9.4 2,11.6 3.1,8 0.1,5.8 3.8,5.8"/><g fill="#ffde00"><circle cx="11" cy="2.5" r=".9"/><circle cx="13" cy="4.6" r=".9"/><circle cx="13" cy="7.5" r=".9"/><circle cx="11" cy="9.6" r=".9"/></g></svg>',
+ko:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5" fill="#cd2e3a"/><path d="M10 10a5 5 0 0 0 10 0a2.5 2.5 0 0 0-5 0a2.5 2.5 0 0 1-5 0z" fill="#0047a0"/><g fill="#000"><rect x="3" y="3" width="4" height=".9" transform="rotate(34 5 3.5)"/><rect x="23" y="3" width="4" height=".9" transform="rotate(-34 25 3.5)"/><rect x="3" y="16" width="4" height=".9" transform="rotate(-34 5 16.5)"/><rect x="23" y="16" width="4" height=".9" transform="rotate(34 25 16.5)"/></g></svg>'};
+(function(){var sel=document.getElementById("lang");if(!sel)return;var N={en:"English",es:"Español",fr:"Français",it:"Italiano",pt:"Português",zh:"中文",ko:"한국어"},O=["en","es","fr","it","pt","zh","ko"];
+var w=document.createElement("div");w.className="lw";sel.parentNode.insertBefore(w,sel);sel.hidden=true;sel.tabIndex=-1;sel.setAttribute("aria-hidden","true");
+function draw(){var c=sel.value;w.innerHTML='<button type="button" id="lbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: '+N[c]+'"><span class="fl">'+FLAG[c]+'</span><span class="nm">'+N[c]+'</span><span style="font-size:.7rem;opacity:.7">▾</span></button><ul class="lmenu" role="listbox" aria-label="Language" hidden>'+O.map(function(l){return '<li role="option" tabindex="-1" data-l="'+l+'" aria-selected="'+(l===c)+'"><span class="fl">'+FLAG[l]+'</span><span>'+N[l]+'</span>'+(l===c?'<b>✓</b>':'')+'</li>'}).join("")+'</ul>';
+ var b=w.querySelector("#lbtn"),m=w.querySelector(".lmenu"),it=[].slice.call(m.querySelectorAll("li"));
+ function open(o){m.hidden=!o;b.setAttribute("aria-expanded",o);if(o){var r=b.getBoundingClientRect();m.style.top=(r.bottom+6)+"px";m.style.left=Math.max(8,Math.min(r.left,innerWidth-m.offsetWidth-8))+"px";(it.filter(function(i){return i.dataset.l===c})[0]||it[0]).focus()}}
+ function pick(l){open(false);sel.value=l;sel.dispatchEvent(new Event("change"));draw()}
+ b.onclick=function(e){e.stopPropagation();open(m.hidden)};
+ it.forEach(function(i,k){i.onclick=function(){pick(i.dataset.l)};i.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(i.dataset.l)}else if(e.key==="ArrowDown"){e.preventDefault();(it[k+1]||it[0]).focus()}else if(e.key==="ArrowUp"){e.preventDefault();(it[k-1]||it[it.length-1]).focus()}else if(e.key==="Escape"){open(false);b.focus()}}});
+ document.addEventListener("click",function(e){if(!m.hidden&&!m.contains(e.target))open(false)})}
+draw()})();
+</script>
+</body>
+</html>

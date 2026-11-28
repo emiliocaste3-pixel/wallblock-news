@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+build/_c*.js
+build/_h*.js
+shots/
+brand/qr_out/

@@ -1,0 +1,83 @@
+const {chromium}=require('playwright');
+const PNG=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==','base64');
+const OWNER=()=>{window.claude={use:async n=>{if(n==='user')return {canEdit:async()=>true,isOwner:()=>true,id:async()=>'u1'};if(n==='artifact')return {publish:async o=>{window.__pub=o}};return null}}};
+(async()=>{
+ const browser=await chromium.launch();const errs=[];
+ const ctx=await browser.newContext({viewport:{width:1280,height:900},deviceScaleFactor:1});
+ const p=await ctx.newPage();
+ p.on('pageerror',e=>errs.push('pageerror: '+e.message));
+ p.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource/.test(m.text()))errs.push('console: '+m.text())});
+ await p.route('**/_blob/**',r=>r.fulfill({status:200,contentType:'image/png',body:PNG}));
+ await p.route('**/fonts.g**',r=>r.abort());
+ await p.addInitScript(OWNER);
+ await p.goto('http://localhost:8765/index.html',{waitUntil:'load'});await p.waitForTimeout(1200);
+ console.log('edit btn visible:',await p.isVisible('#edit'));
+ await p.click('#edit');await p.waitForTimeout(300);
+ console.log('tabs:',(await p.$$eval('#edt button',b=>b.map(x=>x.textContent))).join(' | '));
+ // NEWS: drag first row below third using the handle
+ await p.click('#edt [data-t="News"]');await p.waitForTimeout(300);
+ const before=await p.evaluate(()=>S.news.slice(0,4).map(n=>n.title.slice(0,30)));
+ const hs=await p.$$('#edb .dh');const b0=await hs[0].boundingBox();const b2=await hs[2].boundingBox();
+ await p.mouse.move(b0.x+b0.width/2,b0.y+b0.height/2);await p.mouse.down();
+ await p.mouse.move(b0.x+b0.width/2,b0.y+120,{steps:5});
+ await p.mouse.move(b0.x+b0.width/2,b2.y+b2.height/2+40,{steps:10});
+ await p.screenshot({path:'shots/editor_dragging.png'});
+ await p.mouse.up();await p.waitForTimeout(400);
+ const after=await p.evaluate(()=>S.news.slice(0,4).map(n=>n.title.slice(0,30)));
+ console.log('NEWS order before:',JSON.stringify(before));console.log('NEWS order after :',JSON.stringify(after));
+ console.log('status:',await p.textContent('#stat'));
+ await p.click('#edb [data-a="up"][data-i="2"]');await p.waitForTimeout(200);
+ console.log('after up-arrow on #3:',JSON.stringify(await p.evaluate(()=>S.news.slice(0,4).map(n=>n.title.slice(0,30)))));
+ // HEAT MAP tab
+ await p.click('#edt [data-t="Heat map"]');await p.waitForTimeout(300);
+ await p.screenshot({path:'shots/editor_heatmap.png'});
+ const ta=await p.$('#hm_stocks');let txt=await ta.inputValue();
+ console.log('stocks CSV first lines:',txt.split('\n').slice(0,3).join(' // '),'| rows',txt.split('\n').length);
+ txt=txt.replace(/^TSLA,Tesla,400,5\.22,1\.79$/m,'TSLA,Tesla,410.5,-3.1,1.79');await ta.fill(txt);
+ await p.click('[data-a="hmapply"][data-c="stocks"]');await p.waitForTimeout(300);
+ console.log('TSLA after apply:',JSON.stringify(await p.evaluate(()=>S.stocks.coins.find(c=>c.s==='TSLA'))));
+ console.log('toast:',await p.textContent('#toast'));
+ const tb=await p.$('#hm_bubbles');await tb.fill('symbol\tname\tprice\t24h\tmcap\nBTC\tBitcoin\t60.000,5\t-1,5\t1200000000000\nETH\tEthereum\t1700\t2.1\t200000000000');
+ await p.click('[data-a="hmapply"][data-c="bubbles"]');await p.waitForTimeout(300);
+ console.log('crypto after paste:',JSON.stringify(await p.evaluate(()=>S.bubbles.coins)));
+ await p.fill('[data-k="stocks.asof"]','Nov 28, 2026, test');
+ console.log('asof twins:',JSON.stringify(await p.evaluate(()=>[S.stocks.asof,S.stocks.asof_es,S.stocks.asof_ko])));
+ await p.fill('[data-k="metals.coins.0.p"]','3700.5');
+ console.log('metals gold price:',await p.evaluate(()=>typeof S.metals.coins[0].p+':'+S.metals.coins[0].p));
+ // LAYOUT
+ await p.click('#edt [data-t="Layout"]');await p.waitForTimeout(300);
+ await p.screenshot({path:'shots/editor_layout.png'});
+ await p.uncheck('[data-ly="team"]');
+ await p.selectOption('[data-lysel="top"]',{index:1});
+ console.log('team hidden:',await p.evaluate(()=>document.getElementById('team').classList.contains('lyhide')),'| video/head order:',await p.evaluate(()=>document.getElementById('herov').style.order+'/'+document.getElementById('head').style.order));
+ // Videos tab top video field
+ await p.click('#edt [data-t="Videos"]');await p.waitForTimeout(300);
+ console.log('top video input:',await p.inputValue('[data-k="heroVideo"]'));
+ // SAVE
+ await p.click('#save');await p.waitForTimeout(500);
+ const pub=await p.evaluate(()=>window.__pub&&Object.keys(window.__pub));
+ const saved=await p.evaluate(()=>{const j=JSON.parse(window.__pub['content.json'].content);return {layout:j.layout,newsFirst:j.news[0].title.slice(0,30),videos:j.videos.length,stockCount:j.stocks.coins.length,btc:j.bubbles.coins[0]}});
+ console.log('PUBLISHED keys:',pub);console.log('SAVED:',JSON.stringify(saved));
+ console.log('status after save:',await p.textContent('#stat'));
+ await p.click('#edclose');await p.waitForTimeout(300);
+ await p.screenshot({path:'shots/home_after_layout.png'});
+ console.log('ERRORS desktop:',errs.length?errs:'none');
+ // MOBILE editor with real touch drag
+ const m=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,deviceScaleFactor:2});
+ const q=await m.newPage();q.on('pageerror',e=>errs.push('m pageerror: '+e.message));
+ await q.route('**/_blob/**',r=>r.fulfill({status:200,contentType:'image/png',body:PNG}));await q.route('**/fonts.g**',r=>r.abort());
+ await q.addInitScript(OWNER);
+ await q.goto('http://localhost:8765/index.html',{waitUntil:'load'});await q.waitForTimeout(1200);
+ await q.click('#edit');await q.click('#edt [data-t="News"]');await q.waitForTimeout(300);
+ await q.screenshot({path:'shots/editor_mobile.png'});
+ const cdp=await m.newCDPSession(q);
+ const h=await q.$$('#edb .dh');const bb=await h[0].boundingBox();const x=bb.x+bb.width/2,y=bb.y+bb.height/2;
+ const t0=await q.evaluate(()=>S.news.slice(0,3).map(n=>n.title.slice(0,25)));
+ await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
+ for(let i=1;i<=12;i++)await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x,y:y+i*28}]});
+ await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await q.waitForTimeout(500);
+ const t1=await q.evaluate(()=>S.news.slice(0,3).map(n=>n.title.slice(0,25)));
+ console.log('TOUCH drag before:',JSON.stringify(t0),'after:',JSON.stringify(t1));
+ console.log('ALL ERRORS:',errs.length?errs:'none');
+ await browser.close();
+})().catch(e=>{console.error('TEST FAIL',e);process.exit(1)});
