@@ -22,11 +22,15 @@ Use this skill whenever Emilio asks for market news ("qué pasa hoy", "ronda", "
 | **Ticker** | Wall Street, companies, ETFs |
 | **Atlas** | Geopolitics and US politics |
 | **Hash** | Crypto, ETF flows, liquidations, Fear & Greed, liquidity-map data |
-| **Radar** | Macro, calendar (ET and Spain time), commodities, yields, dollar |
+| **Radar** | Macro news, yields, dollar, commodities, data panels |
+| **Agenda** | The economic calendar: official dates and times (ET), earnings dates, holidays, six months ahead |
+| **Pulso** | Market numbers: price bar, indices, Asia, stocks, forex, metals, S&P 500 heat map |
 | **Sello** | Chief editor and fact-checker: merges, verifies, ranks, writes the pack and the social posts |
 | **Forja** | Applies the approved stories to the site sources, rebuilds, tests (never publishes) |
 
-Flow: (1) launch Ticker, Atlas, Hash and Radar in parallel with the current date and the list of titles already on the site; (2) give their briefs to Sello, who writes `agentes/rondas/ronda-YYYY-MM-DD.md`; (3) Emilio chooses which stories go up and which one leads; (4) Forja applies them (the caller first copies the live `content.json` into `proyecto-web/build/user_content_v181.json`); (5) the main session publishes to the same link only after Emilio's go-ahead, then saves and pushes. For a single topic, call just the desk that fits.
+Rounds (Spain time first, ET beside it; the US opens at 15:30 Spain = 9:30 ET and data come out at 14:30 = 8:30 ET; for one or two weeks a year the gap is 5 hours, not 6): **Buenos días** on weekdays at 8:30 Spain, **Premercado de Wall Street** at 8:40 ET (14:40 Spain), optional **Cierre** at 16:30 ET, and a weekend recap on Saturday afternoon and Sunday night.
+
+Flow: (1) launch Ticker, Atlas, Hash, Radar, Agenda and Pulso in parallel with the current date and the list of titles already on the site; (2) give their briefs to Sello, who writes `agentes/rondas/ronda-YYYY-MM-DD.md`; (3) Emilio chooses which stories go up and which one leads; (4) Forja applies them (the caller first copies the live `content.json` into `proyecto-web/build/user_content_v181.json`); (5) the main session publishes to the same link only after Emilio's go-ahead, then saves and pushes. For a single topic, call just the desk that fits.
 No agent publishes on its own. X data is not reachable: if Emilio wants an X post used, he pastes the text or the link.
 
 ## A news round (when you do it yourself without the agents)
