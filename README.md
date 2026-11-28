@@ -19,7 +19,7 @@ Wallblock News is an AI-powered global financial news platform and mobile app de
 - **Portada:** las noticias salen como filas con miniatura a la izquierda, titular, fecha y categoría; la primera es la principal (etiqueta *Top story*). Sin foto, la miniatura usa Wallie, Bullish o Bearish según el tono de la noticia (en el editor, *Mascot when there is no photo*). Los dos vídeos (Breaking News y equipo) van pequeños junto a las noticias.
 - **Cambiar la portada tú mismo:** al entrar como propietario, cada noticia de la portada tiene los botones **⬆ Make first** (la pone la primera), **🖼 Photo** (sube su foto) y **✏️ Edit** (abre el editor en esa noticia). Después pulsa *Save & publish*.
 - **Redes:** símbolos oficiales en el pie y en la tarjeta de TikTok. TikTok, Telegram y X (https://x.com/castellotperez); para cambiar un enlace: ✏️ Edit site → Site info → redes. YouTube y Facebook quedan en pausa.
-- **Colores:** selector 🎨 de la cabecera. *Midnight navy* (azul marino con dorado, por defecto) y *Neon green & black* (verde fluorescente sobre negro); siguen los colores anteriores.
+- **Colores:** selector 🎨 de la cabecera. Por defecto la web se abre en *Neon green & black* (negro con verde fluorescente), también las páginas de registro, pago y enlaces y el color de la app; *Midnight navy* (azul marino con dorado) y los colores anteriores siguen disponibles.
 - **Publicar en internet y dominio:** `guia-publicar-web.md` (redirección hoy, alojamiento propio después, QR y lista antes de anunciar).
 - **Wallie IA** (Ask Wallie y WallBlock Chat) es ahora una función de Premium; el propietario puede seguir probándolo.
 - **Parte alta de la home:** rótulo pequeño de Breaking News y debajo dos vídeos: el de Breaking News (contigo dentro) y la presentación de los avatares con voz (la versión en español). Los demás vídeos van en la estantería *Vídeos del día*.
@@ -30,4 +30,4 @@ Wallblock News is an AI-powered global financial news platform and mobile app de
 - Geopolítica: noticias del 27-28 nov (bloqueo de Irán y Ormuz, elecciones en Taiwán, Zelenski) en la sección *Geopolitics*.
 - Avatares oficiales: Wallie (blanco y dorado), Bullish y Bearish. No usar el Wallie antiguo (el del logo NYSE).
 - `wallie-nuevo.png`: foto de Wallie nuevo sobre el fondo de la sala. `wallie-fondo-sin-wallie.png`: el mismo fondo sin ningún Wallie.
-- `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 194). No es otra web; sirve para recuperarla.
+- `wallblock-web-copia-28nov.zip`: copia de seguridad de la web publicada (versión 195). No es otra web; sirve para recuperarla.
