@@ -192,6 +192,43 @@
  ],
  "news": [
   {
+   "cat": "Crypto",
+   "meta": "Nov 28, 2026 · The Block, Reuters",
+   "title": "World Liberty token plunges 50% as Binance reviews WLFI futures closures",
+   "text": "WLFI traded near $0.0171 at 3 p.m. ET (20:00 UTC) Saturday, down 52% in 24 hours, after a record low of $0.0158 on Binance, per The Block. Binance says it is reviewing futures closures; USD1 briefly fell to $0.94.",
+   "title_es": "El token de World Liberty se hunde un 50 % y Binance revisa el cierre de sus futuros WLFI",
+   "text_es": "WLFI cotizaba en torno a 0,0171 $ a las 15:00 ET (20:00 UTC) del sábado, un 52 % menos en 24 horas, tras marcar un mínimo histórico de 0,0158 $ en Binance, según The Block. Binance revisa los cierres de futuros; USD1 cayó brevemente a 0,94 $.",
+   "tag": "Breaking",
+   "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+  },
+  {
+   "cat": "Asia",
+   "meta": "Nov 28, 2026 · The Guardian, Lianhe Zaobao, CNA",
+   "title": "Taiwan final count: DPP wins 10 of 22 posts, KMT 11, as Taichung flips",
+   "text": "Taiwan's ruling DPP won 10 of 22 city and county posts, up from five in 2022; the KMT won 11, per election commission counts reported by Lianhe Zaobao. The DPP took Taichung, an independent kept Hsinchu City, and Yunlin was decided by 173 votes.",
+   "title_es": "Taiwán, recuento final: el PDP gana 10 de 22 puestos, el KMT 11, y Taichung cambia de manos",
+   "text_es": "El PDP gobernante ganó 10 de los 22 puestos de alcalde y magistrado, frente a cinco en 2022; el KMT ganó 11, según el recuento de la comisión electoral recogido por Lianhe Zaobao. El PDP se llevó Taichung, un independiente conservó la ciudad de Hsinchu y Yunlin se decidió por 173 votos.",
+   "url": "https://www.zaobao.com.sg/en/news/china/kmt-wins-11-counties-and-cities-taiwans-nine-one-elections-dpp-increases-tally-10"
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Nov 28, 2026 · NPR",
+   "title": "Senate returns Monday with Dec. 11 shutdown deadline and an Iran war funding fight",
+   "text": "Funding expires Dec. 11, and NPR says Republicans need Democratic votes while the parties split over Iran war money. Senate Democrats choose a leader Tuesday by secret ballot: Schumer, who says he has the votes, versus Van Hollen. No deal has been reported.",
+   "title_es": "El Senado vuelve el lunes con el plazo del 11 de diciembre y una pugna por la financiación de la guerra de Irán",
+   "text_es": "La financiación vence el 11 de diciembre y, según NPR, los republicanos necesitan votos demócratas mientras los partidos discrepan sobre el dinero para la guerra de Irán. Los demócratas del Senado eligen líder el martes por voto secreto: Schumer, que dice tener los votos, frente a Van Hollen. No se ha informado de ningún acuerdo.",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Nov 27–28, 2026 · AP, Politico",
+   "title": "Many Republicans say they are open to reviewing some tariffs, AP reports",
+   "text": "AP interviewed more than a half dozen congressional Republicans; most said they were open to reviewing tariffs, at least case by case, but were reluctant to broadly curb the president's powers and acknowledged Trump could veto any repeal. No repeal vote is scheduled.",
+   "title_es": "Muchos republicanos se dicen abiertos a revisar algunos aranceles, según AP",
+   "text_es": "AP entrevistó a más de media docena de republicanos del Congreso; la mayoría se mostró abierta a revisar los aranceles, al menos caso por caso, pero reacia a limitar de forma amplia los poderes del presidente, y admitió que Trump podría vetar cualquier derogación. No hay votación prevista.",
+   "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3"
+  },
+  {
    "cat": "US Politics",
    "meta": "Nov 27–28, 2026 · Xinhua, CBS News, Al Jazeera, Khaleej Times",
    "title": "Kuwait holds Iran responsible for a drone attack that killed two Italians",

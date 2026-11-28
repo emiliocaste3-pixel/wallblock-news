@@ -765,7 +765,7 @@ body{background:var(--bg)}
 <div class="wrap">
 <header class="top">
   <div style="display:flex;align-items:center;gap:10px"><img src="assets/logo-wallblock.png" alt="WallBlock News" width="54" height="54" style="border-radius:50%;flex:0 0 auto"><div><h1 id="brand">WallBlock News</h1><div class="sub kick"><i class="live"></i><span id="today"></span></div><div class="sub desk">Wall Street · US Politics · Asia · Crypto · ETFs · Macro · Commodities</div><div class="sub desk" style="color:var(--accent)">Free daily market news · updated every weekday before the US open</div></div></div>
-  <div class="ctl"><button class="tab pri" id="installbtn" hidden>📲 Install app</button><button class="tab pri" id="edit" hidden>✏️ Edit site</button><select class="tab langb" id="langsel" aria-label="Language" data-notr></select><button class="tab" id="plansbtn">💎 Plans</button><button class="tab" id="how">▶ How to use</button><select class="tab" id="plan" aria-label="Plan preview (editors only)" hidden><option value="0">Free plan</option><option value="1">Pro plan</option><option value="2">Premium plan</option></select><select class="tab" id="theme" aria-label="Colors"></select></div>
+  <div class="ctl"><button class="tab pri" id="installbtn" hidden>📲 Install app</button><button class="tab pri" id="edit" hidden>✏️ Edit site</button><select class="tab langb" id="langsel" aria-label="Language" data-notr></select><button class="tab" id="plansbtn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h12l4 6-10 12L2 9l4-6Zm1.2 2L4.6 8.6 12 17.6l7.4-9L16.8 5H7.2Z"/></svg> Plans</button><button class="tab" id="how"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7L8 5Z"/></svg> How to use</button><select class="tab" id="plan" aria-label="Plan preview (editors only)" hidden><option value="0">Free plan</option><option value="1">Pro plan</option><option value="2">Premium plan</option></select><span class="tsel"><svg class="ic tsi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0 0 18c1.2 0 2-.8 2-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8Zm-5.5 9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3.5 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg><select class="tab" id="theme" aria-label="Colors"></select></span></div>
 </header>
 <section class="lead" role="region" aria-label="Top story"><div class="head" id="head"></div>
 <video class="vid" id="herov" muted loop playsinline controls preload="none" aria-label="WallBlock News intro video"></video></section>
@@ -1026,8 +1026,8 @@ html.wb-loading #qrrow{visibility:hidden}
 .fp .frl{display:grid;grid-template-columns:minmax(104px,36%) minmax(0,1fr);gap:14px;align-items:center;padding:14px 16px;text-decoration:none;color:var(--text)}
 .frt{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:var(--bg);min-width:0}
 .frt>img{display:block;width:100%;height:100%;object-fit:cover}
-.fm{display:grid;place-items:center;width:100%;height:100%;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--cc) 42%,#000) 0,color-mix(in srgb,var(--cc) 12%,#04070b) 72%)}
-.frt .fm img{width:52%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid color-mix(in srgb,var(--cc) 75%,#fff);box-shadow:0 10px 26px -10px rgba(0,0,0,.8)}
+.fm{display:grid;place-items:center;width:100%;height:100%;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--accent) 42%,#000) 0,color-mix(in srgb,var(--accent) 12%,#04070b) 72%)}
+.frt .fm img{width:52%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid color-mix(in srgb,var(--accent) 75%,#fff);box-shadow:0 10px 26px -10px rgba(0,0,0,.8)}
 .frx{display:flex;flex-direction:column;gap:7px;min-width:0}
 .frh{font:700 1.08rem/1.28 "Poppins","Poppins Fallback",system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
 .fp .frl:hover .frh,.fp .frl:focus-visible .frh{text-decoration:underline;text-underline-offset:4px}
@@ -1122,6 +1122,13 @@ img.nimg{cursor:zoom-in}
 .ofhome li a:hover{text-decoration:underline;text-underline-offset:3px}
 @media (min-width:1280px) and (max-width:1599px){header.top{flex-wrap:wrap;row-gap:4px}.wb4-nav{order:3;flex:1 0 100%;justify-content:flex-start;padding:0;border-top:1px solid var(--line);margin-top:6px}.wb4-nav button{padding:11px 12px;font-size:.93rem}}
 .ofhome li a small{display:block;margin-top:4px;font:600 .66rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+
+/* ---- header icons in the accent colour ---- */
+.ctl .ic{width:16px;height:16px;fill:var(--accent);flex:0 0 auto;margin-right:6px;vertical-align:-3px}
+.ctl button.tab{display:inline-flex;align-items:center}
+.tsel{position:relative;display:inline-flex;align-items:center}
+.tsel .tsi{position:absolute;left:12px;margin:0;pointer-events:none;z-index:1}
+.ctl .tsel select#theme{padding-left:38px!important}
 </style>
 <div class="bov" id="bov" role="dialog" aria-modal="true" aria-labelledby="bttl">
   <div class="bhd">
@@ -1359,10 +1366,10 @@ function trapIn(box,ev){var f=[].slice.call(box.querySelectorAll('button:not([di
 document.addEventListener("keydown",function(ev){var ed=$("ed");if(ov.classList.contains("on")){if(ev.key==="Escape")closeTour();else if(ev.key==="Tab")trapIn($("tour"),ev)}else if(ed&&ed.classList.contains("on")){if(ev.key==="Escape"){ed.classList.remove("on");$("edit").focus()}else if(ev.key==="Tab")trapIn(ed,ev)}});
 function showStep(){var ST=XL()?STEPS.map(function(x,i){return [x[0]].concat(XL().st[i]||[x[1],x[2]])}):LANG==="es"?STEPS_ES:STEPS,s=ST[si],h='<div class="demo"><span>'+s[0]+'</span></div><h2>'+s[1]+'</h2><p style="color:var(--muted);font-size:.9rem;margin:0">'+s[2]+'</p><div class="dots">';ST.forEach(function(x,i){h+='<i class="'+(i===si?"on":"")+'"></i>'});h+='</div><div class="bar"><b></b></div><button class="tab" id="skip" style="margin-top:14px">Close</button>';$("tour").innerHTML=h;$("skip").onclick=closeTour}
 function playTour(){clearInterval(tm);si=0;ovOpen();showStep();tm=setInterval(function(){si++;if(si>=STEPS.length){closeTour();return}showStep()},3500)}
-var PAL=["neon","navy","gold","violet","blue","cobalt","fuchsia","emerald","orange"],LB={neon:"Neon green & black",navy:"Midnight navy",gold:"Slate & gold",violet:"Violet",blue:"Blue",cobalt:"Vivid cobalt",fuchsia:"Neon fuchsia",emerald:"Emerald",orange:"Fire orange"},pi=0,th=$("theme");
+var PAL=["neon","navy","gold","violet","blue","cobalt","fuchsia","emerald","orange"],LB={neon:"Neon green",navy:"Midnight navy",gold:"Slate & gold",violet:"Violet",blue:"Blue",cobalt:"Vivid cobalt",fuchsia:"Neon fuchsia",emerald:"Emerald",orange:"Fire orange"},pi=0,th=$("theme");
 try{pi=Math.max(0,PAL.indexOf(localStorage.getItem("pal")||"neon"))}catch(e){}
 function setPal(){document.documentElement.setAttribute("data-p",PAL[pi]);th.value=PAL[pi];try{localStorage.setItem("pal",PAL[pi])}catch(e){}}
-PAL.forEach(function(p){th.add(new Option("🎨 "+LB[p],p))});
+PAL.forEach(function(p){th.add(new Option(LB[p],p))});
 th.onchange=function(){pi=PAL.indexOf(th.value);setPal()};
 $("plan").onchange=function(){plan=+this.value;list()};
 $("how").onclick=playTour;
@@ -1492,6 +1499,7 @@ function langMenu(){var sel=$("langsel");if(!sel||$("lbtn"))return;var cur=LANGS
 
 /* ---------- boot ---------- */
 document.documentElement.lang=LANG;var lsel=$("langsel");lsel.innerHTML=LANGS.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===LANG?" selected":"")+'>'+x[1]+" "+x[2]+"</option>"}).join("");lsel.onchange=function(){try{localStorage.setItem("site_lang",lsel.value)}catch(e){}location.reload()};langMenu();
+try{[DICT].concat(Object.keys(I18N).map(function(k){return I18N[k].d})).forEach(function(d){["▶ ","💎 "].forEach(function(p){Object.keys(d).forEach(function(k){if(k.indexOf(p)===0&&String(d[k]).indexOf(p)===0&&!((k.slice(p.length)) in d))d[k.slice(p.length)]=String(d[k]).slice(p.length)})})})}catch(e){}
 setPal();clock();setInterval(clock,30000);if(LANG!=="en"){trDom(document.body);new MutationObserver(trSoon).observe(document.body,{childList:true,subtree:true,characterData:true})}
 /* Load the content once, render once, then reveal the page (no flash, no layout shifts). */
 function wbReady(){if(wbReady.done)return;wbReady.done=true;requestAnimationFrame(function(){document.documentElement.classList.remove("wb-loading")})}
@@ -2418,5 +2426,15 @@ function ofHomeSync(){var host=document.getElementById("wb4latest");if(!host||ty
  el.querySelectorAll("[data-ofh]").forEach(function(b){b.onclick=function(){ofOpen(b.dataset.ofh)}})}
 (function(){try{if(typeof renderAll==="function"){var _raO=renderAll;renderAll=function(){var r=_raO.apply(this,arguments);try{ofHomeSync()}catch(e){}return r}}}catch(e){}
  var n=0,t=setInterval(function(){n++;try{ofHomeSync()}catch(e){}if(n>30||document.getElementById("ofhome"))clearInterval(t)},200)})();
+</script>
+<script>
+/* ===== topic photos (folder fotos/) ===== */
+var TPH=[{re:/\b(bitcoin|btc)\b/i,src:"fotos/btc.jpg",alt:"Bitcoin"},{re:/\b(ethereum|ether|eth)\b/i,src:"fotos/eth.jpg",alt:"Ether"}];
+function topicPhoto(x){var t=String(x&&x.title||""),best=null,bi=1e9;
+ TPH.forEach(function(p){var m=t.search(p.re);if(m>=0&&m<bi){bi=m;best=p}});
+ if(!best){var u=t+" "+String(x&&x.text||"");TPH.forEach(function(p){var m=u.search(p.re);if(m>=0&&m<bi){bi=m;best=p}})}
+ return best}
+var _frThumbP=frThumb;
+frThumb=function(x){if(safeUrl(x.image))return _frThumbP(x);var p=topicPhoto(x);return p?'<img src="'+p.src+'" alt="'+esc(p.alt)+'" loading="lazy" decoding="async">':_frThumbP(x)};
 </script>
 </body></html>

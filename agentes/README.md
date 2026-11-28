@@ -14,6 +14,24 @@ Nueve ayudantes con nombre propio. Siete buscan información, uno la revisa y un
 | **Sello** | Redactor jefe y verificador: junta lo de todos, comprueba fechas, cifras y repeticiones, ordena por relevancia y escribe el paquete del día y los textos para X, Telegram y TikTok. | Paquete listo para pegar | "Sello, prepárame la ronda" |
 | **Forja** | Construye la web: mete lo que apruebes, la reconstruye y la prueba. No publica. | La web | "Forja, aplica esto" |
 
+## Orden de trabajo (de 1 a 9)
+
+Cada agente tiene su carpeta con sus tareas (`LEEME.md`) y su memoria corta (`estado.md`), para no repetir búsquedas y gastar menos.
+
+| Puesto | Agente | Área | Carpeta |
+|---|---|---|---|
+| 1 | **Pulso** | Números del mercado | `pulso/` |
+| 2 | **Agenda** | Calendario económico | `agenda/` |
+| 3 | **Ticker** | Wall Street, empresas y ETFs | `ticker/` |
+| 4 | **Atlas** | Geopolítica y política de EE. UU. | `atlas/` |
+| 5 | **Hash** | Criptomonedas, 24 horas | `hash/` |
+| 6 | **Radar** | Macro y materias primas | `radar/` |
+| 7 | **Codex** | Fed, FOMC, SEC, CFTC, FTC | `codex/` |
+| 8 | **Sello** | Redactor jefe y verificador | `sello/` |
+| 9 | **Forja** | Constructor de la web | `forja/` |
+
+Del 1 al 7 buscan; el 8 revisa y prepara el paquete; el 9 construye. No se lanzan los siete a la vez: se escalonan de dos en dos o tres en tres para no gastar de más.
+
 ## Cuándo se actualiza (propuesta)
 
 Siempre **hora de España primero**, con la de EE. UU. al lado. Wall Street abre a las **15:30 de España** (9:30 ET) y los datos importantes salen a las **14:30** (8:30 ET). Una o dos semanas al año la diferencia es de 5 horas y no de 6, porque EE. UU. y Europa cambian la hora en fechas distintas: la web ya lo calcula bien.

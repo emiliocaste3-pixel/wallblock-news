@@ -20,6 +20,8 @@ python3 -I build/patch_social.py >/dev/null
 python3 -I build/patch_zoom.py >/dev/null
 python3 -I build/patch_tags.py >/dev/null
 python3 -I build/patch_official.py >/dev/null
+python3 -I build/patch_icons.py >/dev/null
+python3 -I build/patch_photos.py >/dev/null
 python3 -I build/brand_assets.py >/dev/null
 python3 -I - <<'PY'
 import re

@@ -23,7 +23,7 @@ rep('</style>\n<div class="bov" id="bov"',CSS+'</style>\n<div class="bov" id="bo
 
 # the palette list: Neon (black + fluorescent green) first and the default for everyone who opens the site, then Midnight, then the older ones
 rep('var PAL=["gold","violet","blue","cobalt","fuchsia","emerald","orange"],LB={gold:"Slate & gold",',
-    'var PAL=["neon","navy","gold","violet","blue","cobalt","fuchsia","emerald","orange"],LB={neon:"Neon green & black",navy:"Midnight navy",gold:"Slate & gold",')
+    'var PAL=["neon","navy","gold","violet","blue","cobalt","fuchsia","emerald","orange"],LB={neon:"Neon green",navy:"Midnight navy",gold:"Slate & gold",')
 rep('PAL.indexOf(localStorage.getItem("pal")||"gold")','PAL.indexOf(localStorage.getItem("pal")||"neon")')
 
 # paint the right palette before the first frame (no flash of gold)

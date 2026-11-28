@@ -38,8 +38,8 @@ CSS='''
 .fp .frl{display:grid;grid-template-columns:minmax(104px,36%) minmax(0,1fr);gap:14px;align-items:center;padding:14px 16px;text-decoration:none;color:var(--text)}
 .frt{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:var(--bg);min-width:0}
 .frt>img{display:block;width:100%;height:100%;object-fit:cover}
-.fm{display:grid;place-items:center;width:100%;height:100%;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--cc) 42%,#000) 0,color-mix(in srgb,var(--cc) 12%,#04070b) 72%)}
-.frt .fm img{width:52%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid color-mix(in srgb,var(--cc) 75%,#fff);box-shadow:0 10px 26px -10px rgba(0,0,0,.8)}
+.fm{display:grid;place-items:center;width:100%;height:100%;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--accent) 42%,#000) 0,color-mix(in srgb,var(--accent) 12%,#04070b) 72%)}
+.frt .fm img{width:52%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid color-mix(in srgb,var(--accent) 75%,#fff);box-shadow:0 10px 26px -10px rgba(0,0,0,.8)}
 .frx{display:flex;flex-direction:column;gap:7px;min-width:0}
 .frh{font:700 1.08rem/1.28 "Poppins","Poppins Fallback",system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
 .fp .frl:hover .frh,.fp .frl:focus-visible .frh{text-decoration:underline;text-underline-offset:4px}
