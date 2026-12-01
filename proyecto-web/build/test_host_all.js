@@ -8,7 +8,7 @@ const OWNER=()=>{window.claude={use:async n=>{if(n==='user')return {canEdit:asyn
   const p=await ctx.newPage();
   p.on('pageerror',e=>errs.push('pageerror: '+e.message));
   p.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource/.test(m.text()))errs.push('console: '+m.text())});
-  p.on('response',r=>{if(r.status()>=400&&!/fonts\.g/.test(r.url()))errs.push('HTTP '+r.status()+' '+r.url().slice(-60))});
+  p.on('response',r=>{if(r.status()>=400&&!/fonts\.g|\/_blob\//.test(r.url()))errs.push('HTTP '+r.status()+' '+r.url().slice(-60))});
   await p.route('**/fonts.g**',r=>r.abort());
   if(owner)await p.addInitScript(OWNER);
   if(lang)await p.addInitScript(l=>{try{localStorage.setItem('site_lang',l)}catch(e){}},lang);

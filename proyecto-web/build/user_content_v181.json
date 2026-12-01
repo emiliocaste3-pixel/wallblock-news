@@ -192,6 +192,46 @@
  ],
  "news": [
   {
+   "cat": "Crypto",
+   "meta": "Nov 28, 2026 · The Block, Reuters",
+   "title": "World Liberty token plunges 50% as Binance reviews WLFI futures closures",
+   "text": "WLFI traded near $0.0171 at 3 p.m. ET (20:00 UTC) Saturday, down 52% in 24 hours, after a record low of $0.0158 on Binance, per The Block. Binance says it is reviewing futures closures; USD1 briefly fell to $0.94.",
+   "title_es": "El token de World Liberty se hunde un 50 % y Binance revisa el cierre de sus futuros WLFI",
+   "text_es": "WLFI cotizaba en torno a 0,0171 $ a las 15:00 ET (20:00 UTC) del sábado, un 52 % menos en 24 horas, tras marcar un mínimo histórico de 0,0158 $ en Binance, según The Block. Binance revisa los cierres de futuros; USD1 cayó brevemente a 0,94 $.",
+   "tag": "Breaking",
+   "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+  },
+  {
+   "cat": "Asia",
+   "meta": "Nov 28, 2026 · The Guardian, Lianhe Zaobao, CNA",
+   "title": "Taiwan final count: DPP wins 10 of 22 posts, KMT 11, as Taichung flips",
+   "text": "Taiwan's ruling DPP won 10 of 22 city and county posts, up from five in 2022; the KMT won 11, per election commission counts reported by Lianhe Zaobao. The DPP took Taichung, an independent kept Hsinchu City, and Yunlin was decided by 173 votes.",
+   "title_es": "Taiwán, recuento final: el PDP gana 10 de 22 puestos, el KMT 11, y Taichung cambia de manos",
+   "text_es": "El PDP gobernante ganó 10 de los 22 puestos de alcalde y magistrado, frente a cinco en 2022; el KMT ganó 11, según el recuento de la comisión electoral recogido por Lianhe Zaobao. El PDP se llevó Taichung, un independiente conservó la ciudad de Hsinchu y Yunlin se decidió por 173 votos.",
+   "url": "https://www.zaobao.com.sg/en/news/china/kmt-wins-11-counties-and-cities-taiwans-nine-one-elections-dpp-increases-tally-10"
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Nov 28, 2026 · NPR",
+   "title": "Senate returns Monday with Dec. 11 shutdown deadline and an Iran war funding fight",
+   "text": "Funding expires Dec. 11, and NPR says Republicans need Democratic votes while the parties split over Iran war money. Senate Democrats choose a leader Tuesday by secret ballot: Schumer, who says he has the votes, versus Van Hollen. No deal has been reported.",
+   "title_es": "El Senado vuelve el lunes con el plazo del 11 de diciembre y una pugna por la financiación de la guerra de Irán",
+   "text_es": "La financiación vence el 11 de diciembre y, según NPR, los republicanos necesitan votos demócratas mientras los partidos discrepan sobre el dinero para la guerra de Irán. Los demócratas del Senado eligen líder el martes por voto secreto: Schumer, que dice tener los votos, frente a Van Hollen. No se ha informado de ningún acuerdo.",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+   "image": "/_blob/0a1ecab8364aae3ec1ad471d8637db5e",
+   "image_alt": "Senate podium with the seal of the U.S. Senate"
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Nov 27–28, 2026 · AP, Politico",
+   "title": "Many Republicans say they are open to reviewing some tariffs, AP reports",
+   "text": "AP interviewed more than a half dozen congressional Republicans; most said they were open to reviewing tariffs, at least case by case, but were reluctant to broadly curb the president's powers and acknowledged Trump could veto any repeal. No repeal vote is scheduled.",
+   "title_es": "Muchos republicanos se dicen abiertos a revisar algunos aranceles, según AP",
+   "text_es": "AP entrevistó a más de media docena de republicanos del Congreso; la mayoría se mostró abierta a revisar los aranceles, al menos caso por caso, pero reacia a limitar de forma amplia los poderes del presidente, y admitió que Trump podría vetar cualquier derogación. No hay votación prevista.",
+   "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3",
+   "image": "/_blob/da9787820189d328c68b48f7abba680d"
+  },
+  {
    "cat": "US Politics",
    "meta": "Nov 27–28, 2026 · Xinhua, CBS News, Al Jazeera, Khaleej Times",
    "title": "Kuwait holds Iran responsible for a drone attack that killed two Italians",
@@ -205,7 +245,8 @@
    "title": "Russia says it downed 1,246 Ukrainian drones as Kyiv offers a Black Sea ceasefire",
    "text": "Russia’s defence ministry said it shot down 1,246 Ukrainian drones overnight; Moscow’s mayor said 123 were downed on the approach to the capital. Ukraine’s foreign minister said Kyiv has sent partners proposals for a Black Sea ceasefire to restore shipping and farm exports and awaits Russia’s reply.",
    "title_es": "Rusia dice que derribó 1.246 drones ucranianos y Kiev ofrece un alto el fuego en el mar Negro",
-   "text_es": "El Ministerio de Defensa ruso dijo que derribó 1.246 drones ucranianos durante la noche; el alcalde de Moscú indicó que 123 cayeron en la aproximación a la capital. El ministro de Exteriores ucraniano dijo que Kiev envió a sus socios propuestas de alto el fuego en el mar Negro para restablecer la navegación y las exportaciones agrícolas y espera la respuesta de Rusia."
+   "text_es": "El Ministerio de Defensa ruso dijo que derribó 1.246 drones ucranianos durante la noche; el alcalde de Moscú indicó que 123 cayeron en la aproximación a la capital. El ministro de Exteriores ucraniano dijo que Kiev envió a sus socios propuestas de alto el fuego en el mar Negro para restablecer la navegación y las exportaciones agrícolas y espera la respuesta de Rusia.",
+   "image": "/_blob/a940cdfc2974059213e7f1b6e9c62361"
   },
   {
    "cat": "Macro",
@@ -213,7 +254,8 @@
    "title": "EU leaders fail to agree the 2028–2034 budget and a €45 billion Ukraine loan",
    "text": "EU leaders ended their summit without agreeing the bloc’s 2028–2034 budget or a €45 billion loan to cover Ukraine’s 2027 needs; Slovakia, Hungary and the Czech Republic did not back the loan. Leaders meet again in mid-December.",
    "title_es": "Los líderes de la UE no logran acordar el presupuesto 2028-2034 ni un préstamo de 45.000 M€ para Ucrania",
-   "text_es": "Los líderes de la UE cerraron su cumbre sin acordar el presupuesto de 2028-2034 ni un préstamo de 45.000 millones de euros para cubrir las necesidades de Ucrania en 2027; Eslovaquia, Hungría y Chequia no lo respaldaron. Volverán a reunirse a mediados de diciembre."
+   "text_es": "Los líderes de la UE cerraron su cumbre sin acordar el presupuesto de 2028-2034 ni un préstamo de 45.000 millones de euros para cubrir las necesidades de Ucrania en 2027; Eslovaquia, Hungría y Chequia no lo respaldaron. Volverán a reunirse a mediados de diciembre.",
+   "image": "/_blob/9648290a56d5e60a7161aef3a1d41ac7"
   },
   {
    "cat": "Commodities",
@@ -689,7 +731,9 @@
    "text": "Under a proposed stipulated order filed in federal court in California, Shein would pay $100 million to the FTC for consumer relief. The FTC alleges missed shipping promises, suppressed negative reviews and unsubstantiated cotton-origin claims; Shein neither admits nor denies. The court has yet to enter the order.",
    "title_es": "FTC: Shein pagará 100 millones de dólares por plazos de envío, reseñas y origen del algodón",
    "text_es": "Según una orden pactada propuesta ante un tribunal federal de California, Shein pagaría 100 millones de dólares a la FTC para compensar a los consumidores. La FTC alega incumplimiento de plazos de envío, supresión de reseñas negativas y afirmaciones sin sustento sobre el origen del algodón; Shein no admite ni niega. El tribunal aún no ha dictado la orden.",
-   "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/SHEIN-ProposedStipulatedOrder.pdf"
+   "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/SHEIN-ProposedStipulatedOrder.pdf",
+   "image": "/_blob/e0b8a4e506ec29563041c7460f7d60bc",
+   "image_alt": "Seal of the Federal Trade Commission"
   },
   {
    "cat": "Companies",
@@ -3451,16 +3495,16 @@
     "r": 1,
     "n": "Bitcoin",
     "s": "BTC",
-    "p": 59349.0,
-    "mc": 1200000000000.0,
+    "p": 59349,
+    "mc": 1200000000000,
     "d1": -0.7
    },
    {
     "r": 2,
     "n": "Ethereum",
     "s": "ETH",
-    "p": 1649.0,
-    "mc": 201500000000.0,
+    "p": 1649,
+    "mc": 201500000000,
     "d1": -0.9
    },
    {
@@ -3468,8 +3512,8 @@
     "n": "Tether",
     "s": "USDT",
     "p": 0.9992,
-    "mc": 173600000000.0,
-    "d1": 0.0,
+    "mc": 173600000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3477,7 +3521,7 @@
     "n": "BNB",
     "s": "BNB",
     "p": 552.05,
-    "mc": 72600000000.0,
+    "mc": 72600000000,
     "d1": 0.1
    },
    {
@@ -3485,8 +3529,8 @@
     "n": "USDC",
     "s": "USDC",
     "p": 1.001,
-    "mc": 69500000000.0,
-    "d1": 0.0,
+    "mc": 69500000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3494,7 +3538,7 @@
     "n": "XRP",
     "s": "XRP",
     "p": 0.9411,
-    "mc": 59800000000.0,
+    "mc": 59800000000,
     "d1": -0.3
    },
    {
@@ -3502,7 +3546,7 @@
     "n": "Solana",
     "s": "SOL",
     "p": 70.69,
-    "mc": 41800000000.0,
+    "mc": 41800000000,
     "d1": -1.2
    },
    {
@@ -3510,7 +3554,7 @@
     "n": "TRON",
     "s": "TRX",
     "p": 0.3003,
-    "mc": 28500000000.0,
+    "mc": 28500000000,
     "d1": -0.8
    },
    {
@@ -3518,7 +3562,7 @@
     "n": "Hyperliquid",
     "s": "HYPE",
     "p": 62.8,
-    "mc": 14900000000.0,
+    "mc": 14900000000,
     "d1": -1.9
    },
    {
@@ -3526,7 +3570,7 @@
     "n": "Zcash",
     "s": "ZEC",
     "p": 725.61,
-    "mc": 12400000000.0,
+    "mc": 12400000000,
     "d1": -0.8
    },
    {
@@ -3534,7 +3578,7 @@
     "n": "Dogecoin",
     "s": "DOGE",
     "p": 0.05658,
-    "mc": 8900000000.0,
+    "mc": 8900000000,
     "d1": -1.1
    },
    {
@@ -3550,7 +3594,7 @@
     "n": "Monero",
     "s": "XMR",
     "p": 432.02,
-    "mc": 8100000000.0,
+    "mc": 8100000000,
     "d1": 4.1
    },
    {
@@ -3558,7 +3602,7 @@
     "n": "WhiteBIT Coin",
     "s": "WBT",
     "p": 59.66,
-    "mc": 7100000000.0,
+    "mc": 7100000000,
     "d1": -0.7
    },
    {
@@ -3566,7 +3610,7 @@
     "n": "Chainlink",
     "s": "LINK",
     "p": 9.16,
-    "mc": 7000000000.0,
+    "mc": 7000000000,
     "d1": -0.9
    },
    {
@@ -3574,16 +3618,16 @@
     "n": "Cardano",
     "s": "ADA",
     "p": 0.146,
-    "mc": 5500000000.0,
+    "mc": 5500000000,
     "d1": -1.4
    },
    {
     "r": 17,
     "n": "Ethena USDe",
     "s": "USDE",
-    "p": 1.0,
-    "mc": 4900000000.0,
-    "d1": 0.0,
+    "p": 1,
+    "mc": 4900000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3591,7 +3635,7 @@
     "n": "Stellar",
     "s": "XLM",
     "p": 0.1236,
-    "mc": 4400000000.0,
+    "mc": 4400000000,
     "d1": -1.9
    },
    {
@@ -3599,8 +3643,8 @@
     "n": "Dai",
     "s": "DAI",
     "p": 0.9994,
-    "mc": 4300000000.0,
-    "d1": 0.0,
+    "mc": 4300000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3616,15 +3660,15 @@
     "n": "QuantixAI",
     "s": "QAI",
     "p": 999.15,
-    "mc": 4000000000.0,
-    "d1": 0.0
+    "mc": 4000000000,
+    "d1": 0
    },
    {
     "r": 22,
     "n": "NEAR Protocol",
     "s": "NEAR",
     "p": 2.967,
-    "mc": 3900000000.0,
+    "mc": 3900000000,
     "d1": -0.4
    },
    {
@@ -3632,15 +3676,15 @@
     "n": "Litecoin",
     "s": "LTC",
     "p": 44.18,
-    "mc": 3400000000.0,
+    "mc": 3400000000,
     "d1": 1.3
    },
    {
     "r": 24,
     "n": "Tether Gold",
     "s": "XAUT",
-    "p": 3646.0,
-    "mc": 2900000000.0,
+    "p": 3646,
+    "mc": 2900000000,
     "d1": 0.7
    },
    {
@@ -3648,7 +3692,7 @@
     "n": "Canton Network",
     "s": "CC",
     "p": 0.07187,
-    "mc": 2900000000.0,
+    "mc": 2900000000,
     "d1": -0.5
    },
    {
@@ -3656,7 +3700,7 @@
     "n": "Avalanche",
     "s": "AVAX",
     "p": 6.476,
-    "mc": 2900000000.0,
+    "mc": 2900000000,
     "d1": -1.7
    },
    {
@@ -3664,7 +3708,7 @@
     "n": "Uniswap",
     "s": "UNI",
     "p": 4.688,
-    "mc": 2800000000.0,
+    "mc": 2800000000,
     "d1": -1.1
    },
    {
@@ -3672,8 +3716,8 @@
     "n": "Ripple USD",
     "s": "RLUSD",
     "p": 1.001,
-    "mc": 2800000000.0,
-    "d1": 0.0,
+    "mc": 2800000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3681,15 +3725,15 @@
     "n": "Toncoin",
     "s": "TON",
     "p": 0.967,
-    "mc": 2800000000.0,
-    "d1": -1.0
+    "mc": 2800000000,
+    "d1": -1
    },
    {
     "r": 30,
     "n": "Sui",
     "s": "SUI",
     "p": 0.6622,
-    "mc": 2700000000.0,
+    "mc": 2700000000,
     "d1": -0.3
    },
    {
@@ -3697,7 +3741,7 @@
     "n": "USD1",
     "s": "USD1",
     "p": 0.9988,
-    "mc": 2700000000.0,
+    "mc": 2700000000,
     "d1": -0.1,
     "st": 1
    },
@@ -3705,9 +3749,9 @@
     "r": 32,
     "n": "Global Dollar",
     "s": "USDG",
-    "p": 1.0,
-    "mc": 2600000000.0,
-    "d1": 0.0,
+    "p": 1,
+    "mc": 2600000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3715,8 +3759,8 @@
     "n": "Ondo US Dollar Yield",
     "s": "USDY",
     "p": 1.153,
-    "mc": 2400000000.0,
-    "d1": 0.0,
+    "mc": 2400000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3724,16 +3768,16 @@
     "n": "Hedera",
     "s": "HBAR",
     "p": 0.0525,
-    "mc": 2300000000.0,
+    "mc": 2300000000,
     "d1": -2.2
    },
    {
     "r": 35,
     "n": "PayPal USD",
     "s": "PYUSD",
-    "p": 1.0,
-    "mc": 2300000000.0,
-    "d1": 0.0,
+    "p": 1,
+    "mc": 2300000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3741,7 +3785,7 @@
     "n": "Bitway",
     "s": "BTW",
     "p": 1.45,
-    "mc": 2200000000.0,
+    "mc": 2200000000,
     "d1": 34.2
    },
    {
@@ -3749,8 +3793,8 @@
     "n": "Circle USYC",
     "s": "USYC",
     "p": 1.15,
-    "mc": 2200000000.0,
-    "d1": 0.0,
+    "mc": 2200000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3758,7 +3802,7 @@
     "n": "Bittensor",
     "s": "TAO",
     "p": 183.06,
-    "mc": 2100000000.0,
+    "mc": 2100000000,
     "d1": -0.1
    },
    {
@@ -3766,7 +3810,7 @@
     "n": "Shiba Inu",
     "s": "SHIB",
     "p": 3.595e-06,
-    "mc": 2100000000.0,
+    "mc": 2100000000,
     "d1": -0.7
    },
    {
@@ -3774,8 +3818,8 @@
     "n": "Spiko Amundi Overnight Swap Fund (EUR)",
     "s": "EURSAFO",
     "p": 1.11,
-    "mc": 2100000000.0,
-    "d1": 0.0,
+    "mc": 2100000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3783,7 +3827,7 @@
     "n": "Quant",
     "s": "QNT",
     "p": 141.75,
-    "mc": 2100000000.0,
+    "mc": 2100000000,
     "d1": -2.3
    },
    {
@@ -3791,15 +3835,15 @@
     "n": "Cronos",
     "s": "CRO",
     "p": 0.03948,
-    "mc": 2000000000.0,
-    "d1": 0.0
+    "mc": 2000000000,
+    "d1": 0
    },
    {
     "r": 43,
     "n": "OKB",
     "s": "OKB",
     "p": 82.27,
-    "mc": 1700000000.0,
+    "mc": 1700000000,
     "d1": -0.1
    },
    {
@@ -3807,7 +3851,7 @@
     "n": "MemeCore",
     "s": "M",
     "p": 0.7511,
-    "mc": 1700000000.0,
+    "mc": 1700000000,
     "d1": -10.4
    },
    {
@@ -3815,16 +3859,16 @@
     "n": "Falcon USD",
     "s": "USDF",
     "p": 0.9959,
-    "mc": 1700000000.0,
-    "d1": 0.0,
+    "mc": 1700000000,
+    "d1": 0,
     "st": 1
    },
    {
     "r": 46,
     "n": "PAX Gold",
     "s": "PAXG",
-    "p": 3645.0,
-    "mc": 1600000000.0,
+    "p": 3645,
+    "mc": 1600000000,
     "d1": 0.8
    },
    {
@@ -3832,8 +3876,8 @@
     "n": "United Stables",
     "s": "U",
     "p": 0.9993,
-    "mc": 1600000000.0,
-    "d1": 0.0,
+    "mc": 1600000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3841,7 +3885,7 @@
     "n": "Rain",
     "s": "RAIN",
     "p": 0.002195,
-    "mc": 1600000000.0,
+    "mc": 1600000000,
     "d1": -6.8
    },
    {
@@ -3849,8 +3893,8 @@
     "n": "USDD",
     "s": "USDD",
     "p": 0.9982,
-    "mc": 1500000000.0,
-    "d1": 0.0,
+    "mc": 1500000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3858,7 +3902,7 @@
     "n": "Aave",
     "s": "AAVE",
     "p": 93.05,
-    "mc": 1400000000.0,
+    "mc": 1400000000,
     "d1": -0.5
    },
    {
@@ -3866,15 +3910,15 @@
     "n": "Pepe",
     "s": "PEPE",
     "p": 3.402e-06,
-    "mc": 1400000000.0,
-    "d1": -2.0
+    "mc": 1400000000,
+    "d1": -2
    },
    {
     "r": 52,
     "n": "Ondo",
     "s": "ONDO",
     "p": 0.2816,
-    "mc": 1400000000.0,
+    "mc": 1400000000,
     "d1": -1.2
    },
    {
@@ -3882,7 +3926,7 @@
     "n": "Ethena",
     "s": "ENA",
     "p": 0.1001,
-    "mc": 1300000000.0,
+    "mc": 1300000000,
     "d1": -1.9
    },
    {
@@ -3890,8 +3934,8 @@
     "n": "BFUSD",
     "s": "BFUSD",
     "p": 0.9993,
-    "mc": 1300000000.0,
-    "d1": 0.0,
+    "mc": 1300000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -3899,7 +3943,7 @@
     "n": "Venice Token",
     "s": "VVV",
     "p": 26.66,
-    "mc": 1300000000.0,
+    "mc": 1300000000,
     "d1": 0.9
    },
    {
@@ -3907,7 +3951,7 @@
     "n": "Mantle",
     "s": "MNT",
     "p": 0.3933,
-    "mc": 1300000000.0,
+    "mc": 1300000000,
     "d1": 6.4
    },
    {
@@ -3915,7 +3959,7 @@
     "n": "Aster",
     "s": "ASTER",
     "p": 0.4967,
-    "mc": 1300000000.0,
+    "mc": 1300000000,
     "d1": -0.6
    },
    {
@@ -3923,7 +3967,7 @@
     "n": "HTX DAO",
     "s": "HTX",
     "p": 1.438e-06,
-    "mc": 1300000000.0,
+    "mc": 1300000000,
     "d1": -0.5
    },
    {
@@ -3931,7 +3975,7 @@
     "n": "JUST",
     "s": "JST",
     "p": 0.1473,
-    "mc": 1200000000.0,
+    "mc": 1200000000,
     "d1": 1.1
    },
    {
@@ -3939,7 +3983,7 @@
     "n": "Sky (prev. Maker)",
     "s": "SKY",
     "p": 0.05084,
-    "mc": 1200000000.0,
+    "mc": 1200000000,
     "d1": 11.2
    },
    {
@@ -3947,7 +3991,7 @@
     "n": "Morpho",
     "s": "MORPHO",
     "p": 1.608,
-    "mc": 1100000000.0,
+    "mc": 1100000000,
     "d1": -0.8
    },
    {
@@ -3955,7 +3999,7 @@
     "n": "Polkadot",
     "s": "DOT",
     "p": 0.6426,
-    "mc": 1100000000.0,
+    "mc": 1100000000,
     "d1": -2.7
    },
    {
@@ -3963,7 +4007,7 @@
     "n": "Internet Computer",
     "s": "ICP",
     "p": 1.939,
-    "mc": 1100000000.0,
+    "mc": 1100000000,
     "d1": -2.8
    },
    {
@@ -3971,7 +4015,7 @@
     "n": "Bitget Token",
     "s": "BGB",
     "p": 1.511,
-    "mc": 1100000000.0,
+    "mc": 1100000000,
     "d1": -0.4
    },
    {
@@ -3979,7 +4023,7 @@
     "n": "Pieverse",
     "s": "PIEVERSE",
     "p": 3.801,
-    "mc": 1000000000.0,
+    "mc": 1000000000,
     "d1": -0.8
    },
    {
@@ -3987,33 +4031,33 @@
     "n": "Open USD",
     "s": "OUSD",
     "p": 0.9998,
-    "mc": 1000000000.0,
-    "d1": 0.0,
+    "mc": 1000000000,
+    "d1": 0,
     "st": 1
    },
    {
     "r": 67,
     "n": "Maker",
     "s": "MKR",
-    "p": 1654.0,
-    "mc": 985900000.0,
-    "d1": 0.0
+    "p": 1654,
+    "mc": 985900000,
+    "d1": 0
    },
    {
     "r": 68,
     "n": "Blockchain Capital",
     "s": "BCAP",
     "p": 105.22,
-    "mc": 958800000.0,
-    "d1": 0.0
+    "mc": 958800000,
+    "d1": 0
    },
    {
     "r": 69,
     "n": "USDGO",
     "s": "USDGO",
     "p": 1.001,
-    "mc": 932000000.0,
-    "d1": 0.0,
+    "mc": 932000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -4021,7 +4065,7 @@
     "n": "Ethereum Classic",
     "s": "ETC",
     "p": 5.743,
-    "mc": 913900000.0,
+    "mc": 913900000,
     "d1": -1.1
    },
    {
@@ -4029,7 +4073,7 @@
     "n": "Worldcoin",
     "s": "WLD",
     "p": 0.2377,
-    "mc": 903900000.0,
+    "mc": 903900000,
     "d1": -1.5
    },
    {
@@ -4037,7 +4081,7 @@
     "n": "Pump.fun",
     "s": "PUMP",
     "p": 0.002557,
-    "mc": 900400000.0,
+    "mc": 900400000,
     "d1": 0.3
    },
    {
@@ -4045,7 +4089,7 @@
     "n": "Midnight",
     "s": "NIGHT",
     "p": 0.0529,
-    "mc": 878000000.0,
+    "mc": 878000000,
     "d1": 8.8
    },
    {
@@ -4053,7 +4097,7 @@
     "n": "KuCoin",
     "s": "KCS",
     "p": 5.903,
-    "mc": 824000000.0,
+    "mc": 824000000,
     "d1": -1.5
    },
    {
@@ -4061,7 +4105,7 @@
     "n": "POL (prev. MATIC)",
     "s": "POL",
     "p": 0.0753,
-    "mc": 802000000.0,
+    "mc": 802000000,
     "d1": -2.4
    },
    {
@@ -4069,15 +4113,15 @@
     "n": "Jupiter",
     "s": "JUP",
     "p": 0.2398,
-    "mc": 795700000.0,
-    "d1": -2.0
+    "mc": 795700000,
+    "d1": -2
    },
    {
     "r": 77,
     "n": "Arbitrum",
     "s": "ARB",
     "p": 0.1119,
-    "mc": 782100000.0,
+    "mc": 782100000,
     "d1": -1.9
    },
    {
@@ -4085,7 +4129,7 @@
     "n": "Render",
     "s": "RENDER",
     "p": 1.339,
-    "mc": 745200000.0,
+    "mc": 745200000,
     "d1": -1.8
    },
    {
@@ -4093,7 +4137,7 @@
     "n": "Kaspa",
     "s": "KAS",
     "p": 0.02601,
-    "mc": 724700000.0,
+    "mc": 724700000,
     "d1": -2.4
    },
    {
@@ -4101,15 +4145,15 @@
     "n": "Gate",
     "s": "GT",
     "p": 6.803,
-    "mc": 710800000.0,
-    "d1": 0.0
+    "mc": 710800000,
+    "d1": 0
    },
    {
     "r": 81,
     "n": "Algorand",
     "s": "ALGO",
     "p": 0.07816,
-    "mc": 710400000.0,
+    "mc": 710400000,
     "d1": -2.8
    },
    {
@@ -4117,7 +4161,7 @@
     "n": "GHO",
     "s": "GHO",
     "p": 0.9992,
-    "mc": 698300000.0,
+    "mc": 698300000,
     "d1": 0.1,
     "st": 1
    },
@@ -4126,8 +4170,8 @@
     "n": "Invesco Short Duration US Government Securities Fund",
     "s": "USTB",
     "p": 11.29,
-    "mc": 670700000.0,
-    "d1": 0.0,
+    "mc": 670700000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -4135,7 +4179,7 @@
     "n": "Jupiter Perps LP",
     "s": "JLP",
     "p": 3.63,
-    "mc": 663800000.0,
+    "mc": 663800000,
     "d1": -0.5
    },
    {
@@ -4143,7 +4187,7 @@
     "n": "Cosmos",
     "s": "ATOM",
     "p": 1.188,
-    "mc": 646800000.0,
+    "mc": 646800000,
     "d1": -1.1
    },
    {
@@ -4151,7 +4195,7 @@
     "n": "Pearl",
     "s": "PEARL",
     "p": 1.676,
-    "mc": 643400000.0,
+    "mc": 643400000,
     "d1": -7.1
    },
    {
@@ -4159,7 +4203,7 @@
     "n": "Lighter",
     "s": "LIT",
     "p": 2.602,
-    "mc": 642400000.0,
+    "mc": 642400000,
     "d1": -0.9
    },
    {
@@ -4167,7 +4211,7 @@
     "n": "Injective",
     "s": "INJ",
     "p": 6.201,
-    "mc": 619600000.0,
+    "mc": 619600000,
     "d1": -0.9
    },
    {
@@ -4175,7 +4219,7 @@
     "n": "NEXO",
     "s": "NEXO",
     "p": 0.6096,
-    "mc": 612500000.0,
+    "mc": 612500000,
     "d1": -0.4
    },
    {
@@ -4183,8 +4227,8 @@
     "n": "Janus Henderson Anemoy AAA CLO Fund",
     "s": "JAAA",
     "p": 1.058,
-    "mc": 610100000.0,
-    "d1": 0.0,
+    "mc": 610100000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -4192,7 +4236,7 @@
     "n": "World Liberty Financial",
     "s": "WLFI",
     "p": 0.01875,
-    "mc": 592100000.0,
+    "mc": 592100000,
     "d1": -51.6
    },
    {
@@ -4200,7 +4244,7 @@
     "n": "Pi Network",
     "s": "PI",
     "p": 0.05039,
-    "mc": 573800000.0,
+    "mc": 573800000,
     "d1": -2.5
    },
    {
@@ -4208,7 +4252,7 @@
     "n": "PancakeSwap",
     "s": "CAKE",
     "p": 1.556,
-    "mc": 545700000.0,
+    "mc": 545700000,
     "d1": 0.4
    },
    {
@@ -4217,7 +4261,7 @@
     "s": "USD0",
     "p": 0.9983,
     "mc": 536799999.99999994,
-    "d1": 0.0,
+    "d1": 0,
     "st": 1
    },
    {
@@ -4225,7 +4269,7 @@
     "n": "XDC Network",
     "s": "XDC",
     "p": 0.02547,
-    "mc": 507400000.0,
+    "mc": 507400000,
     "d1": -0.1
    },
    {
@@ -4233,7 +4277,7 @@
     "n": "EURC",
     "s": "EURC",
     "p": 1.08,
-    "mc": 501900000.0,
+    "mc": 501900000,
     "d1": -0.6,
     "st": 1
    },
@@ -4242,7 +4286,7 @@
     "n": "Stacks",
     "s": "STX",
     "p": 0.2659,
-    "mc": 501600000.0,
+    "mc": 501600000,
     "d1": 5.5
    },
    {
@@ -4250,8 +4294,8 @@
     "n": "TrueUSD",
     "s": "TUSD",
     "p": 0.9993,
-    "mc": 494000000.0,
-    "d1": 0.0,
+    "mc": 494000000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -4259,8 +4303,8 @@
     "n": "Spiko EU T-Bills Money Market Fund",
     "s": "EUTBL",
     "p": 1.16,
-    "mc": 481600000.0,
-    "d1": 0.0,
+    "mc": 481600000,
+    "d1": 0,
     "st": 1
    },
    {
@@ -4268,7 +4312,7 @@
     "n": "Beldex",
     "s": "BDX",
     "p": 0.06152,
-    "mc": 481200000.0,
+    "mc": 481200000,
     "d1": -2.5
    }
   ]
@@ -5431,7 +5475,7 @@
      ],
      [
       1872,
-      25.0
+      25
      ],
      [
       1881,
@@ -5496,7 +5540,7 @@
     "levels": [
      [
       66986,
-      154.0
+      154
      ],
      [
       66540,
@@ -5536,7 +5580,7 @@
      ],
      [
       54658,
-      157.0
+      157
      ],
      [
       53915,
@@ -5549,7 +5593,8 @@
     "asof_it": "28 nov 2026, 14:39 UTC",
     "asof_pt": "28 nov 2026, 14:39 UTC",
     "asof_zh": "2026年11月28日 14:39（UTC）",
-    "asof_ko": "2026년 11월 28일 14:39(UTC)"
+    "asof_ko": "2026년 11월 28일 14:39(UTC)",
+    "totals": {}
    },
    {
     "id": "eth-all",

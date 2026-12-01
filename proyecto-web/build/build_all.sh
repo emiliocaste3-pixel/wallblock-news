@@ -24,6 +24,9 @@ python3 -I build/patch_icons.py >/dev/null
 python3 -I build/patch_photos.py >/dev/null
 python3 -I build/patch_lq2.py >/dev/null
 python3 -I build/patch_hero.py >/dev/null
+python3 -I build/patch_polish.py >/dev/null
+python3 -I build/patch_fed.py >/dev/null
+python3 -I build/patch_contact.py >/dev/null
 python3 -I build/brand_assets.py >/dev/null
 python3 -I - <<'PY'
 import re

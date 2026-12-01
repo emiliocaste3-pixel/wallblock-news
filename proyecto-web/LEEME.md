@@ -1,6 +1,6 @@
 # Proyecto web · WallBlock News
 
-Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 204 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
+Aquí está todo lo necesario para seguir tocando la web en otra sesión. Estado al guardar: **versión 205 publicada** en https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs (siempre se actualiza ese mismo enlace; no se crea otro).
 
 ## Qué hay en la carpeta
 
@@ -29,6 +29,7 @@ Los QR se rehacen con `python3 -I build/make_qr.py <dirección>` y `python3 -I b
 ## Qué hace cada parche
 
 `make_host_data` → datos base · `lq_data` → mapas de liquidez · `add_geo` → geopolítica · `fix_plans` → planes · `patch_host` → página de Hostinger · `patch_lq` → mapa de liquidez · `patch_vid` → vídeos verticales · `patch_sub` → registro por email · `patch_art` → artículos y vídeos del día + herramientas del propietario · `patch_top` → franja Breaking News y vídeos de arriba · `patch_wallie` → Wallie IA en Premium · `patch_brand` → logo y tarjetas QR · `patch_theme` → colores (negro y verde por defecto) · `patch_feed` → portada con fotos · `patch_social` → símbolos de redes · `patch_zoom` → botón ⤢ para ampliar vídeos y fotos · `patch_tags` → etiquetas Breaking, Exclusive y Analysis · `patch_official` → sección Oficial (Fed, FOMC, SEC, CFTC, FTC) · `make_og.js`, `make_deploy.py` → tarjeta de vista previa y carpeta para subir · `brand_assets` → copia logos y QR a `site/`.
+`patch_photos` → una ilustración propia por noticia (tema, nombre y colores; la foto que subas manda) · `patch_hero` → hueco de la noticia principal y vídeos pequeños · `patch_polish` → iconos morados a negro con verde, imágenes altas enteras y borrador de fotos del propietario · `patch_fed` → Miedo y codicia compacto + tarjeta CME FedWatch (`fed_data.py` trae las cifras con fuente y hora) · `patch_contact` → botón «Preguntas y sugerencias» del pie (formulario que prepara un borrador de correo a wallblocknews@gmail.com, en 7 idiomas).
 `merge_user.py` aplica sobre el contenido en vivo los cambios del día (`refresh_data.py` trae las noticias y los mapas de liquidez de la fecha).
 
 ## Reglas fijas (de Emilio)
@@ -43,7 +44,8 @@ Los QR se rehacen con `python3 -I build/make_qr.py <dirección>` y `python3 -I b
 
 - Subir la web a internet con dominio propio (ver `../guia-publicar-web.md`). Netlify ya está conectado a su cuenta.
 - Enlace de registro de Brevo en ✏️ Edit site → Signup (hasta entonces el registro no se ve a los visitantes).
-- Canal público de Telegram: cuando exista, cambiar el botón y el QR del bot (`@emiwalliebot`).
+- Telegram: el bot (`@emiwalliebot`) está quitado de la web. Chat nuevo `@wallblocknew` (QR recibido el 30 nov, no se pudo leer con escáner: confirmar enlace); él dijo «espera, hay más cambios»: activar cuando confirme (añadir en Site info → socials, tarjeta QR con `build/make_qr_tg.py`).
+- Correo de contacto de la web: wallblocknews@gmail.com (ya en el pie y en el formulario).
 - Cambiar el usuario de X cuando pueda (`@CastellotPerez`) y actualizar el enlace.
 - Página de blog de referencia (la enviará él) y frase sobre Wallie que quedó cortada.
 - Preguntar si prepara noticias cada mañana y si borrar `gemini_generated_video_c712e177.mp4` de la raíz.

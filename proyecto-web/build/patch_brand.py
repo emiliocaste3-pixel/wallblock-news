@@ -17,7 +17,7 @@ CSS='''
 header.top img{width:62px!important;height:62px!important;border-radius:50%!important;box-shadow:0 6px 18px -8px rgba(0,0,0,.7)!important}
 @media(max-width:560px){header.top img{width:46px!important;height:46px!important}}
 @media(min-width:1024px){#foot,#sitefoot{grid-column:1}}
-.qrr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.qrr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 14px}
 .qrc{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;justify-items:start;align-content:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0;box-shadow:0 14px 34px -26px rgba(0,0,0,.7)}
 .qrc img{width:96px;height:96px;border-radius:10px;background:#fff;padding:5px;display:block;margin-bottom:4px}
 .qrc h3{margin:0;font:800 .98rem/1.25 "Poppins","Poppins Fallback",system-ui,sans-serif}
@@ -45,7 +45,7 @@ function qrSync(){var t=$("team");if(!t)return;var el=$("qrrow");if(!el){el=docu
  var sig=(typeof LANG!=="undefined"?LANG:"en");if(el.dataset.sig===sig)return;el.dataset.sig=sig;
  el.innerHTML='<div class="qrc"><img src="assets/qr-web.png" alt="QR" width="104" height="104" loading="lazy"><h3>'+esc(qrt("wh"))+'</h3><p>'+esc(qrt("wp"))+'</p><button type="button" class="tab pri" id="qrinst">'+esc(qrt("wb"))+'</button></div>'
   +'<div class="qrc"><img src="assets/tiktok-qr.png" alt="TikTok @wallblock.wallie" width="104" height="104" loading="lazy"><h3>'+esc(qrt("th"))+'</h3><p class="th">@wallblock.wallie</p><a class="tab pri" href="https://www.tiktok.com/@wallblock.wallie" target="_blank" rel="noopener noreferrer">'+esc(qrt("tb"))+'</a></div>'
-  +'<div class="qrc"><img src="assets/telegram-qr.png" alt="Telegram @emiwalliebot" width="96" height="96" loading="lazy"><h3>'+esc(qrt("gh"))+'</h3><p class="th">@emiwalliebot</p><a class="tab pri" href="https://t.me/emiwalliebot" target="_blank" rel="noopener noreferrer">'+(typeof soIcon==="function"?soIcon("Telegram"):"")+esc(qrt("gb"))+'</a></div>';
+;
  var b=$("qrinst");if(b)b.onclick=function(){$("tour").innerHTML='<div class="legal"><h2>'+esc(qrt("ih"))+'</h2><p>'+esc(qrt("it"))+'</p></div><button class="tab" id="skip" style="margin-top:12px">'+esc(qrt("cl"))+'</button>';$("skip").onclick=closeTour;clearInterval(tm);ovOpen()}}
 (function(){try{if(typeof renderAll==="function"){var _raQ=renderAll;renderAll=function(){var r=_raQ.apply(this,arguments);try{qrSync()}catch(e){}return r}}}catch(e){}
  var n=0,t=setInterval(function(){n++;try{qrSync()}catch(e){}if(n>30||$("qrrow"))clearInterval(t)},200)})();

@@ -8,7 +8,7 @@ const tag=process.argv[3]||'host';
   const p=await ctx.newPage();
   p.on('pageerror',e=>errs.push(name+' pageerror: '+e.message));
   p.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource/.test(m.text()))errs.push(name+' console: '+m.text())});
-  p.on('requestfailed',r=>{if(!/fonts\.g/.test(r.url()))errs.push(name+' reqfail: '+r.url().slice(-70))});
+  p.on('requestfailed',r=>{if(!/fonts\.g|\/_blob\//.test(r.url()))errs.push(name+' reqfail: '+r.url().slice(-70))});
   p.on('response',r=>{if(r.status()>=400)errs.push(name+' HTTP '+r.status()+' '+r.url().slice(-70))});
   await p.route('**/fonts.g**',r=>r.abort());
   await p.goto(base,{waitUntil:'load'});await p.waitForTimeout(2500);

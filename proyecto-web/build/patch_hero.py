@@ -15,6 +15,8 @@ CSS='''
 .topph[hidden]{display:none}
 .tph{display:block;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--text);margin:0}
 .tph img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.tphart{aspect-ratio:16/9;background:#03090a}
+.tphart svg{display:block;width:100%;height:100%}
 .tph figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,0));font:700 1rem/1.25 "Poppins","Poppins Fallback",system-ui,sans-serif;color:#fff}
 .tph figcaption .frk{display:inline-block;margin:0 0 6px;font-size:.62rem}
 .tph.ph{display:grid;place-items:center;align-content:center;gap:6px;text-align:center;aspect-ratio:16/9;border:2px dashed var(--accent);color:var(--accent);cursor:pointer;font:700 .9rem/1.3 system-ui,sans-serif;padding:14px}
@@ -35,11 +37,11 @@ var HRT={en:{u:"Upload the photo of the top story",h:"It appears here, big, with
 function hrt(k){var d=HRT[typeof LANG!=="undefined"?LANG:"en"]||HRT.en;return d[k]||HRT.en[k]}
 function heroSync(){var ld=document.querySelector(".lead");if(!ld||typeof S==="undefined"||!S||!S.news||!S.news.length)return;
  var el=document.getElementById("topph");if(!el){el=document.createElement("section");el.id="topph";el.className="topph";ld.insertAdjacentElement("afterbegin",el)}
- var x=S.news[0],tp=(typeof topicPhoto==="function")?topicPhoto(x):null,im=safeUrl(x.image)||(tp?tp.src:""),ow=typeof canEdit!=="undefined"&&canEdit,ca=ow&&typeof CAP!=="undefined"&&CAP.assets;
+ var x=S.news[0],im=safeUrl(x.image),ow=typeof canEdit!=="undefined"&&canEdit,ca=ow&&typeof CAP!=="undefined"&&CAP.assets;
  var sig=(typeof LANG!=="undefined"?LANG:"en")+"|"+(im||"")+"|"+ow+"|"+ca+"|"+LG(x,"title");if(el.dataset.sig===sig)return;el.dataset.sig=sig;
  var up=ca?'<input type="file" accept="image/png,image/jpeg,image/webp" data-nimg="0" aria-label="'+esc(hrt("u"))+'" hidden>':'';
- if(im){var sl=typeof slugOf==="function"?slugOf(0):"";
-  el.hidden=false;el.innerHTML='<figure class="tph"><a href="#n-'+esc(sl)+'" style="display:block;color:inherit;text-decoration:none"><img src="'+esc(im)+'" alt="'+esc(x.image_alt||"")+'" loading="eager" decoding="async"><figcaption><span class="frk">'+esc(frt("top"))+'</span><br>'+esc(LG(x,"title"))+'</figcaption></a>'+(ca?'<label class="tab tphc">🖼 '+esc(hrt("c"))+up+'</label>':'')+'</figure>'}
+ var sl=typeof slugOf==="function"?slugOf(0):"",pic=im?'<img src="'+esc(im)+'" alt="'+esc(x.image_alt||"")+'" loading="eager" decoding="async">':(typeof storyArt==="function"?'<div class="tphart">'+storyArt(x,"h")+'</div>':"");
+ if(pic){el.hidden=false;el.innerHTML='<figure class="tph"><a href="#n-'+esc(sl)+'" style="display:block;color:inherit;text-decoration:none">'+pic+'<figcaption><span class="frk">'+esc(frt("top"))+'</span><br>'+esc(LG(x,"title"))+'</figcaption></a>'+(ca?'<label class="tab tphc">🖼 '+esc(hrt("c"))+up+'</label>':'')+'</figure>'}
  else if(ow){el.hidden=false;el.innerHTML=ca?'<label class="tph ph"><span>🖼 '+esc(hrt("u"))+'</span><small>'+esc(hrt("h"))+'</small>'+up+'</label>':'<div class="tph ph"><span>🖼 '+esc(hrt("u"))+'</span><small>'+esc(hrt("n"))+'</small></div>'}
  else{el.hidden=true;el.innerHTML=""}}
 (function(){try{if(typeof renderAll==="function"){var _raH=renderAll;renderAll=function(){var r=_raH.apply(this,arguments);try{heroSync()}catch(e){}return r}}}catch(e){}

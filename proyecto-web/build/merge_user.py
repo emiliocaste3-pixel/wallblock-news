@@ -25,6 +25,10 @@ if not any('tiktok.com' in str(x.get('url','')) for x in soc): soc.append({'labe
 if not any(str(x.get('label','')).strip().lower()=='x' for x in soc): soc.append({'label':'X','url':''})
 for x in soc:
     if str(x.get('label','')).strip().lower()=='x' and not str(x.get('url','')).strip(): x['url']='https://x.com/castellotperez'  # handle given by the owner on 28 Nov ("@castellot perez"); he can change it in Site info
+# ---- public contact email of the site, given by the owner (30 Nov); he can change it in Site info -> Contact
+if not str(base['site'].get('contact','')).strip(): base['site']['contact']='wallblocknews@gmail.com'
+# ---- Telegram: the bot link is off for now (28-30 Nov, owner: it is a bot; a public chat is being opened). Re-add the new chat when he confirms.
+soc[:]=[x for x in soc if 'emiwalliebot' not in str(x.get('url',''))]
 # ---- Wallie AI is a Premium feature: take it out of Free/Pro and describe it in Premium (all languages)
 import re
 NEWLINE={'':"Wallie AI: ask questions and get answers on the subject, including how to use WallBlock*",
@@ -61,5 +65,8 @@ print('news added:',refresh_data.apply_news(base))
 import official_data
 importlib.reload(official_data)
 print('official items/calendar added:',official_data.apply_official(base))
+import fed_data
+importlib.reload(fed_data)
+print('CME FedWatch block:',fed_data.apply_fedwatch(base))
 json.dump(base,open(D+'site/content.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 print('merged -> site/content.json | plans kept as saved:',[(p['name'],p['price']) for p in base['plans']],'| news:',len(base['news']),'| markets:',len(base['liquidity']['markets']),'| bubbles:',len(base['bubbles']['coins']))
