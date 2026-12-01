@@ -32,6 +32,12 @@ Los QR se rehacen con `python3 -I build/make_qr.py <dirección>` y `python3 -I b
 `patch_photos` → una ilustración propia por noticia (tema, nombre y colores; la foto que subas manda) · `patch_hero` → hueco de la noticia principal y vídeos pequeños · `patch_polish` → iconos morados a negro con verde, imágenes altas enteras y borrador de fotos del propietario · `patch_fed` → Miedo y codicia compacto + tarjeta CME FedWatch (`fed_data.py` trae las cifras con fuente y hora) · `patch_contact` → botón «Preguntas y sugerencias» del pie (formulario que prepara un borrador de correo a wallblocknews@gmail.com, en 7 idiomas).
 `merge_user.py` aplica sobre el contenido en vivo los cambios del día (`refresh_data.py` trae las noticias y los mapas de liquidez de la fecha).
 
+## Actualizar cada día en 3 pasos
+
+1. Lee el `content.json` publicado (lo edita el propietario) y cópialo sobre `build/user_content_v181.json`.
+2. `bash build/ronda.sh agentes/rondas/ronda-AAAA-MM-DD.json` (el paquete que escribe Sello: `stories`, `calendar` y, si hace falta, `data` con `fearGreed`, `fedWatch`, `headline`, `footer*`, `index`). Mete las noticias arriba en ese orden, sin duplicar, reconstruye y prueba. No publica.
+3. Si dice `READY`, publica `site/index.html` y `site/content.json` en el mismo enlace.
+
 ## Reglas fijas (de Emilio)
 
 - Solo los avatares nuevos: Wallie (blanco y dorado), Bullish, Bearish. Nunca el Wallie antiguo del logo NYSE.
