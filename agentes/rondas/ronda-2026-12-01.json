@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-01",
+ "round": "buenos-dias-sesion",
+ "asof": "~11:30 ET / 17:30 Spain",
+ "stories": [
+  {
+   "cat": "Macro",
+   "meta": "Dec 1, 2026 · BLS via CNBC, ISM, Investing.com, Reuters",
+   "title": "US job openings jump to 7.74 million, ISM holds at 55.4 and the 10-year yield tops 5%",
+   "text": "October JOLTS job openings rose 214,000 to 7.74 million, the most since May 2024, against about 7.4 million expected (BLS via CNBC, 10:21 ET). November ISM manufacturing came in at 55.4 versus 55.0 expected, with prices paid at 70.2 (ISM, 10:00 ET). The 10-year Treasury yield reached 5.046% at 10:51 ET (Investing.com) and about 5.04% near 11:12 ET (Reuters), from roughly 4.93% on Monday.",
+   "title_es": "Las vacantes en EE. UU. suben a 7,74 millones, el ISM se mantiene en 55,4 y el bono a 10 años supera el 5 %",
+   "text_es": "Las vacantes JOLTS de octubre subieron 214.000 hasta 7,74 millones, el máximo desde mayo de 2024, frente a unos 7,4 millones previstos (BLS vía CNBC, 10:21 ET). El ISM manufacturero de noviembre fue 55,4 frente a 55,0 esperado, con precios pagados en 70,2 (ISM, 10:00 ET). El rendimiento del bono a 10 años llegó al 5,046 % a las 10:51 ET (Investing.com) y a cerca del 5,04 % hacia las 11:12 ET (Reuters), desde alrededor del 4,93 % del lunes.",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+  },
+  {
+   "cat": "Wall Street",
+   "meta": "Dec 1, 2026 · Reuters, CNBC, Sharecast, The Motley Fool",
+   "title": "Stocks rally Monday, but the S&P 500 and Nasdaq still end November lower",
+   "text": "On Nov. 30 the S&P 500 gained 0.65% to 7,344.73, the Nasdaq 1.45% to 24,479.21 and the Dow 0.10% to 50,823.73 (Reuters, CNBC, closing levels). For November they lost 3.1%, 3.8% and 1.8%; Reuters calls the S&P drop its biggest monthly fall since March and The Motley Fool the worst November since 2008. About 10:15 a.m. ET Tuesday the S&P 500 was up 0.38% at 7,372.90 (Sharecast).",
+   "title_es": "Rebote el lunes, pero el S&P 500 y el Nasdaq cierran noviembre a la baja",
+   "text_es": "El 30 de noviembre el S&P 500 subió un 0,65 % hasta 7.344,73, el Nasdaq un 1,45 % hasta 24.479,21 y el Dow un 0,10 % hasta 50.823,73 (Reuters, CNBC, al cierre). En noviembre perdieron un 3,1 %, un 3,8 % y un 1,8 %; Reuters llama a la caída del S&P la mayor mensual desde marzo y The Motley Fool, el peor noviembre desde 2008. Hacia las 10:15 ET del martes el S&P 500 subía un 0,38 % hasta 7.372,90 (Sharecast)."
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Dec 1, 2026 · Al Jazeera, NPR, CNN, Reuters",
+   "title": "Iran claims new tanker mine strikes in Hormuz and vows to break the US blockade",
+   "text": "Iran's Guards say tankers hit mines in Hormuz on Sunday (Al Jazeera: three; Reuters: two; none named, and NPR says independent confirmation is hard). Araghchi says Iran's two-day reopening offer stands, with no progress in talks (Al Jazeera, Nov. 30); Rezaei told CNN Tehran is preparing to break the US blockade.",
+   "title_es": "Irán afirma que más petroleros chocaron con minas en Ormuz y promete romper el bloqueo de EE. UU.",
+   "text_es": "La Guardia Revolucionaria dice que petroleros chocaron con minas en Ormuz el domingo (Al Jazeera: tres; Reuters: dos; ninguno identificado, y NPR señala que es difícil confirmarlo de forma independiente). Araghchi afirma que sigue en pie la oferta iraní de reabrir en dos días, sin avances en las conversaciones (Al Jazeera, 30 nov.); Rezaei dijo a CNN que Teherán se prepara para romper el bloqueo de EE. UU.",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+  },
+  {
+   "cat": "Commodities",
+   "meta": "Dec 1, 2026 · Reuters, DTN",
+   "title": "Oil rebounds after Iran claims mine strikes on tankers in Hormuz and a steep November drop",
+   "text": "WTI reached $85.57 and Brent (February) $93.78 at 9:22 a.m. ET (DTN), from Monday settles of $82.40 and $90.44 (Reuters). Iran's Guards claimed mine strikes on tankers; reports differ on how many and when. WTI lost nearly 21% in November, Brent just under 19%. Expiring January Brent settled at $95.66, so comparisons with Friday's $95.44 mix contracts.",
+   "title_es": "El petróleo rebota tras afirmar Irán que hubo minas contra petroleros en Ormuz y una fuerte caída en noviembre",
+   "text_es": "El WTI llegó a 85,57 $ y el Brent (febrero) a 93,78 $ a las 9:22 ET (DTN), desde los cierres del lunes de 82,40 $ y 90,44 $ (Reuters). La Guardia Revolucionaria de Irán afirmó que hubo minas contra petroleros; las informaciones difieren en cuántos y cuándo. En noviembre el WTI perdió casi un 21 % y el Brent algo menos de un 19 %. El Brent de enero, ya vencido, cerró en 95,66 $: comparar con los 95,44 $ del viernes mezcla contratos.",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/01/oil-jumps-hormuz-risks-amid-surplus"
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Dec 1, 2026 · CoinDesk, Farside, SoSoValue",
+   "title": "Bitcoin bounces above $61,000 as spot ETFs end November with a record $6.2 billion outflow",
+   "text": "Bitcoin traded near $61,100 at 6:43 a.m. ET, up from an overnight low near $57,800, after a 23% November slide (CoinDesk). U.S. spot bitcoin ETFs lost $423.5 million on Monday, a ninth straight outflow day, making November a record $6.2 billion (Farside, SoSoValue). 24-hour liquidations were about $375 million (CoinGlass via CoinDesk).",
+   "title_es": "Bitcoin rebota por encima de 61.000 $ mientras los ETF cierran noviembre con salidas récord de 6.200 millones",
+   "text_es": "Bitcoin cotizaba en torno a 61.100 $ a las 6:43 ET, tras un mínimo nocturno cercano a 57.800 $ y una caída del 23 % en noviembre (CoinDesk). Los ETF de bitcoin al contado de EE. UU. perdieron 423,5 millones de dólares el lunes, novena sesión seguida de salidas, y noviembre marca un récord de 6.200 millones (Farside, SoSoValue). Las liquidaciones en 24 horas rondaron los 375 millones (CoinGlass vía CoinDesk).",
+   "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Dec 1, 2026 · Euronews, Reuters",
+   "title": "World Liberty's WLFI token is down nearly 70% since Friday as Binance faces scrutiny",
+   "text": "WLFI traded near $0.013 on Tuesday morning, about 70% below Friday, per Coinbase data cited by Euronews (published 12:29 UTC). Reuters put holders' losses at $1.84 billion as of Monday midday. Binance says it is still reviewing the futures closures.",
+   "title_es": "El token WLFI de World Liberty cae casi un 70 % desde el viernes y Binance, bajo escrutinio",
+   "text_es": "WLFI cotizaba en torno a 0,013 $ el martes por la mañana, un 70 % menos que el viernes, según datos de Coinbase citados por Euronews (publicado a las 12:29 UTC). Reuters calculó las pérdidas de los inversores en 1.840 millones de dólares a mediodía del lunes. Binance sigue revisando los cierres de futuros.",
+   "url": "https://www.euronews.com/2026/12/01/trumps-crypto-token-drops-nearly-70-amid-scrutiny-of-binance-futures-closures"
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Nov 30–Dec 1, 2026 · Decrypt, The Block",
+   "title": "Strategy leaves MSCI indexes after buying 1,195 bitcoin at an average $59,842",
+   "text": "MSCI removed Strategy at the Nov. 30 close; The Block says that could force over $1 billion of passive selling, while Investing.com cites $2 billion to $2.8 billion. Strategy bought 1,195 BTC for $71.5 million, taking holdings to 852,500 BTC (Decrypt, Nov. 30).",
+   "title_es": "Strategy sale de los índices MSCI tras comprar 1.195 bitcoins a un precio medio de 59.842 $",
+   "text_es": "MSCI sacó a Strategy al cierre del 30 de noviembre; The Block dice que podría forzar ventas pasivas de más de 1.000 millones de dólares, y Investing.com cita entre 2.000 y 2.800 millones. Strategy compró 1.195 BTC por 71,5 millones y suma 852.500 BTC (Decrypt, 30 nov.).",
+   "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
+  },
+  {
+   "cat": "Companies",
+   "meta": "Dec 1, 2026 · Bloomberg Law, CNBC, Investopedia",
+   "title": "Nvidia gains on a report Trump weighs a government stake, as Huang faces Congress",
+   "text": "Semafor reported that Trump has privately floated a US government stake in Nvidia but has not raised it with the company; shares rose over 3% premarket (Bloomberg Law). CEO Jensen Huang began closed-door House interviews Tuesday and testifies publicly before the Senate Banking Committee on Thursday (CNBC).",
+   "title_es": "Nvidia sube tras un informe sobre una posible participación del Gobierno; Huang acude al Congreso",
+   "text_es": "Semafor informó de que Trump ha planteado en privado una participación del Gobierno de EE. UU. en Nvidia, sin proponérselo aún a la empresa; las acciones subían más de un 3 % antes de la apertura (Bloomberg Law). Jensen Huang inició hoy entrevistas a puerta cerrada en la Cámara y declarará en público ante el Comité Bancario del Senado el jueves (CNBC)."
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Dec 1, 2026 · AP, Washington Examiner, CBS News",
+   "title": "Schumer beats Van Hollen to stay Senate Democratic leader as the Dec. 11 funding fight opens",
+   "text": "Senate Democrats re-elected Chuck Schumer leader by secret ballot Tuesday, rejecting Chris Van Hollen (AP). Funding lapses after Dec. 11; Democrats were to discuss barring funds for offensive action against Iran at a closed lunch, and Thune hoped talks would start after the vote (Washington Examiner, 6:00 ET). CBS (Nov. 30) calls another stopgap inevitable.",
+   "title_es": "Schumer vence a Van Hollen y sigue como líder demócrata del Senado mientras arranca la pugna por el plazo del 11 de diciembre",
+   "text_es": "Los demócratas del Senado reeligieron a Chuck Schumer como líder por voto secreto el martes, rechazando el reto de Chris Van Hollen (AP). La financiación vence tras el 11 de diciembre; los demócratas iban a debatir en un almuerzo a puerta cerrada vetar fondos para acciones ofensivas contra Irán, y Thune esperaba que las negociaciones arrancaran tras la votación (Washington Examiner, 6:00 ET). CBS (30 nov.) da por inevitable otro parche presupuestario.",
+   "url": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4"
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Dec 1, 2026 · Reuters, BBC, AP, RIA Novosti",
+   "title": "Russia hits Kyiv in a rare daytime strike; the Kremlin says no new trilateral talks are agreed",
+   "text": "Zelensky said Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones Tuesday; Reuters reports five dead in Kyiv and a Dnipro bridge hit. Tolls differ: AP says six dead nationwide; Kyiv wounded are 54 (BBC) versus 58 (Reuters, citing the mayor). Peskov says no new trilateral round is agreed (RIA Novosti, 15:48 Spain time).",
+   "title_es": "Rusia golpea Kiev en un raro ataque diurno; el Kremlin dice que no hay nueva ronda trilateral acordada",
+   "text_es": "Zelenski dijo que Rusia lanzó el martes cuatro misiles balísticos, 36 de crucero y casi 100 drones; Reuters informa de cinco muertos en Kiev y un puente sobre el Dniéper alcanzado. Las cifras difieren: AP habla de seis muertos en todo el país; los heridos en Kiev son 54 (BBC) frente a 58 (Reuters, citando al alcalde). Peskov dice que no hay acordada una nueva ronda trilateral (RIA Novosti, 15:48 hora de España).",
+   "url": "https://www.investing.com/news/world-news/russian-missile-and-drone-strikes-kill-four-in-kyiv-5058030"
+  },
+  {
+   "cat": "Companies",
+   "meta": "Dec 1, 2026 · Yahoo Finance, Business Insider, EconoTimes",
+   "title": "Tesla and SpaceX rise as merger talks reportedly advance",
+   "text": "The Wall Street Journal reported Sunday that the two Musk companies could agree an all-stock merger by year-end or later; no terms are announced. SpaceX closed Monday up 3.24% at $137.92 (Yahoo Finance); Tesla gained about 3% (Business Insider). Tesla's Dec. 3 shareholder meeting has no merger item (EconoTimes).",
+   "title_es": "Tesla y SpaceX suben ante el avance de las conversaciones de fusión",
+   "text_es": "The Wall Street Journal informó el domingo de que las dos empresas de Musk podrían acordar una fusión íntegramente en acciones a final de año o después; no hay condiciones anunciadas. SpaceX cerró el lunes con un alza del 3,24 % a 137,92 $ (Yahoo Finance) y Tesla ganó cerca de un 3 % (Business Insider). La junta de Tesla del 3 de diciembre no incluye la fusión (EconoTimes)."
+  },
+  {
+   "cat": "Companies",
+   "meta": "Dec 1, 2026 · Benzinga, FinancialMarkets.com",
+   "title": "Rubrik sinks premarket on guidance; Marvell, Okta and MongoDB report tonight",
+   "text": "Rubrik fell about 20% premarket (Benzinga, 8:01 a.m. ET) after guiding Q4 revenue to $456-458 million, below the $461.5 million just reported but above Benzinga's $446.4 million consensus. Marvell is expected to earn $1.10 a share on $3.15 billion revenue; its call is at 4:30 p.m. ET (22:30 in Spain).",
+   "title_es": "Rubrik se hunde antes de la apertura; Marvell, Okta y MongoDB presentan esta noche",
+   "text_es": "Rubrik caía cerca de un 20 % antes de la apertura (Benzinga, 8:01 ET) tras guiar unos ingresos del 4T de 456-458 millones de dólares, por debajo de los 461,5 millones recién publicados pero por encima del consenso de 446,4 millones de Benzinga. De Marvell se espera un BPA de 1,10 $ con ingresos de 3.150 millones; su conferencia es a las 4:30 pm ET (22:30 en España)."
+  },
+  {
+   "cat": "Macro",
+   "meta": "Dec 1, 2026 · Eurostat, FXStreet",
+   "title": "Euro-zone inflation slows to 3.7% in November as energy eases",
+   "text": "Eurostat's flash estimate (10:00 GMT) put annual inflation at 3.7% from 4.0%, energy at 18.1% (21.0%) and core at 2.4% (2.6%). FXStreet cited a 3.9% consensus; Investing.com cited 3.8%.",
+   "title_es": "La inflación de la eurozona baja al 3,7 % en noviembre por la energía",
+   "text_es": "La estimación rápida de Eurostat (10:00 GMT) sitúa la inflación anual en el 3,7 % frente al 4,0 %, con energía en el 18,1 % (21,0 %) y subyacente en el 2,4 % (2,6 %). FXStreet citaba un consenso del 3,9 %; Investing.com, del 3,8 %.",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+  },
+  {
+   "cat": "Commodities",
+   "meta": "Dec 1, 2026 · OPEC, Reuters",
+   "title": "OPEC+ defers 2027 quotas to June 6 as Iraq disputes the capacity review",
+   "text": "OPEC's Nov. 29 statement backed the capacity assessment as a reference for 2027 baselines but listed no quotas; consultant talks run to end-March and the next decision is due June 6, 2027 or sooner. Reuters sources say Iraq challenged the findings; delegates and Algeria say current targets hold through Q1. Baghdad denied on Nov. 30 any plan to leave.",
+   "title_es": "La OPEP+ aplaza al 6 de junio las cuotas de 2027 por la disputa de Irak sobre la capacidad",
+   "text_es": "El comunicado de la OPEP del 29 de noviembre respaldó la evaluación de capacidad como referencia para las bases de 2027, sin fijar cuotas; las consultas con asesores duran hasta fin de marzo y la próxima decisión es el 6 de junio de 2027, o antes. Según Reuters, Irak cuestionó los resultados; delegados y Argelia dicen que los objetivos actuales siguen en el primer trimestre. Bagdad negó el 30 de noviembre que vaya a salir.",
+   "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
+  },
+  {
+   "cat": "Commodities",
+   "meta": "Dec 1, 2026 · Kitco, Reuters, Investing.com",
+   "title": "Gold slips toward $3,600 after the data as the dollar stays near a 20-month high",
+   "text": "Spot gold traded at $3,619.36 around 10:02 a.m. ET (Kitco), after a third straight monthly loss. The dollar index hit a 20-month high of 104.59 on Monday and rose 2.4% in November (Reuters); Investing.com showed 104.67 at 10:15 a.m. ET.",
+   "title_es": "El oro se acerca a 3.600 $ tras los datos con el dólar cerca de máximos de 20 meses",
+   "text_es": "El oro al contado cotizaba a 3.619,36 $ hacia las 10:02 ET (Kitco), tras su tercera caída mensual seguida. El índice dólar tocó el lunes un máximo de 20 meses en 104,59 y subió un 2,4 % en noviembre (Reuters); Investing.com lo mostraba en 104,67 a las 10:15 ET.",
+   "url": "https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices"
+  },
+  {
+   "cat": "Asia",
+   "meta": "Nov 30–Dec 1, 2026 · AP, Reuters, Xinhua, SCMP",
+   "title": "Kim Jong Un heads to China for a state visit at Xi's invitation",
+   "text": "Xinhua and KCNA announced Nov. 30 that Kim will make a state visit, with no dates or agenda (AP, Reuters); SCMP, citing KCNA, says he left by private train that evening. AP quotes experts saying Xi sees leverage with Washington.",
+   "title_es": "Kim Jong Un viaja a China en visita de Estado por invitación de Xi",
+   "text_es": "Xinhua y KCNA anunciaron el 30 de noviembre que Kim hará una visita de Estado, sin fechas ni agenda (AP, Reuters); SCMP, citando a KCNA, dice que salió en tren privado esa tarde. AP recoge a expertos que ven en ello una palanca de Xi frente a Washington.",
+   "url": "https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288"
+  },
+  {
+   "cat": "Asia",
+   "meta": "Dec 1, 2026 · CNA/Focus Taiwan, Taiwan MND",
+   "title": "China's coast guard patrols east of Taiwan after the election; Taipei sees no drill signs",
+   "text": "China's coast guard said it ran law-enforcement patrols east of Taiwan on Nov. 30, the first working day after the DPP won 10 of 22 posts. Taiwan's defence ministry said Dec. 1 it sees no sign of large PLA drills, and logged 6 aircraft and 7 navy ships in the 24 hours to 06:00 local.",
+   "title_es": "La guardia costera china patrulla al este de Taiwán tras las elecciones; Taipéi no ve señales de maniobras",
+   "text_es": "La guardia costera china dijo que realizó patrullas de aplicación de la ley al este de Taiwán el 30 de noviembre, primer día laborable tras ganar el PDP 10 de 22 puestos. El Ministerio de Defensa taiwanés dijo el 1 de diciembre que no ve señales de grandes maniobras del EPL, y registró 6 aviones y 7 buques de guerra en las 24 horas hasta las 06:00 locales.",
+   "url": "https://focustaiwan.tw/politics/202612010012"
+  },
+  {
+   "cat": "ETFs",
+   "meta": "Dec 1, 2026 · ETF.com",
+   "title": "US ETFs draw $24.8 billion in the holiday week as S&P 500 funds lead",
+   "text": "US-listed ETFs took in $24.8 billion in the week to Nov. 27, ETF.com reported Nov. 30: US equity funds added $31.1 billion while international equity funds lost $16.2 billion. VOO led with $13.5 billion, ahead of SPY ($8.4 billion) and QQQ ($4.8 billion).",
+   "title_es": "Los ETF de EE. UU. captan 24.800 millones en la semana festiva, con los de S&P 500 a la cabeza",
+   "text_es": "Los ETF cotizados en EE. UU. captaron 24.800 millones de dólares en la semana hasta el 27 de noviembre, según ETF.com (30 nov.): los de renta variable estadounidense sumaron 31.100 millones y los internacionales perdieron 16.200 millones. VOO lideró con 13.500 millones, por delante de SPY (8.400 millones) y QQQ (4.800 millones)."
+  },
+  {
+   "cat": "Official",
+   "org": "FED",
+   "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+   "meta": "Dec 1, 2026 · Federal Reserve, Reuters",
+   "title": "Bowman: Fed expects to finalize Basel III and GSIB surcharge rules shortly",
+   "text": "Vice Chair for Supervision Michelle Bowman told the House Financial Services Committee the Fed expects to finalize the Basel III and GSIB surcharge rules shortly; Reuters says she expects a vote by year-end. She also described a supervision overhaul after a second independent SVB review.",
+   "title_es": "Bowman: la Fed prevé ultimar en breve las normas de Basilea III y el recargo GSIB",
+   "text_es": "La vicepresidenta de Supervisión, Michelle Bowman, dijo al Comité de Servicios Financieros de la Cámara que la Fed prevé ultimar en breve las normas de Basilea III y del recargo GSIB; según Reuters, espera una votación antes de fin de año. También describió una reestructuración de la supervisión tras un segundo informe independiente sobre SVB."
+  },
+  {
+   "cat": "Official",
+   "org": "CFTC",
+   "url": "https://www.cftc.gov/dea/futures/deacmxsf.htm",
+   "meta": "Nov 30, 2026 · CFTC",
+   "title": "CFTC COT: COMEX gold open interest drops 34,271 to 373,563 contracts",
+   "text": "Non-commercial traders held 202,707 long and 45,358 short COMEX gold futures (positions at Nov. 24; release scheduled Nov. 30), down 7,344 longs and up 1,439 shorts on the week. Open interest fell 34,271 to 373,563. Next report due Dec. 4 per schedule.",
+   "title_es": "COT de la CFTC: el interés abierto del oro de COMEX baja 34.271 hasta 373.563 contratos",
+   "text_es": "Los operadores no comerciales mantenían 202.707 contratos largos y 45.358 cortos de futuros de oro de COMEX (posiciones a 24 nov.; publicación prevista el 30 nov.), con 7.344 largos menos y 1.439 cortos más en la semana. El interés abierto cayó 34.271 hasta 373.563. Próximo informe el 4 dic. según el calendario."
+  },
+  {
+   "cat": "Official",
+   "org": "CFTC",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
+   "meta": "Nov 30, 2026 · Federal Register, CFTC",
+   "title": "CFTC event-contract reporting rule published in the Federal Register, effective Jan. 29, 2027",
+   "text": "The CFTC's final event-contract data-reporting rule was published in the Federal Register on Nov. 30 (91 FR 77290) and takes effect Jan. 29, 2027. Some provisions have later compliance dates, including July 26, 2027 and, for one section, 12 months after publication.",
+   "title_es": "La norma de la CFTC sobre contratos de eventos se publica en el Registro Federal y entra en vigor el 29 de enero de 2027",
+   "text_es": "La norma final de la CFTC sobre reporte de datos de contratos de eventos se publicó en el Registro Federal el 30 de noviembre (91 FR 77290) y entra en vigor el 29 de enero de 2027. Algunas disposiciones tienen plazos posteriores de cumplimiento: el 26 de julio de 2027 o, en una sección, 12 meses tras la publicación."
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-02",
+   "time": "All day",
+   "title": "NATO foreign ministers meet in Brussels",
+   "text": "Programme times (Brussels, same as Spain): 9:20 Rutte and the US Secretary of State, 9:30 NATO-Ukraine Council, 12:30 North Atlantic Council. Times per NATO's programme.",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Reunión de ministros de Exteriores de la OTAN en Bruselas",
+   "text_es": "Horas del programa (Bruselas, igual que España): 9:20 Rutte y el secretario de Estado de EE. UU., 9:30 Consejo OTAN-Ucrania, 12:30 Consejo del Atlántico Norte. Horas según el programa de la OTAN."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2:10 pm ET",
+   "title": "Trump speaks at a TSMC event in Phoenix",
+   "text": "AP confirms the date; the time comes only from the White House pool guide (12:10 pm Arizona time, 20:10 in Spain), so it may change.",
+   "type": "Other",
+   "imp": "low",
+   "title_es": "Trump interviene en un acto de TSMC en Phoenix",
+   "text_es": "AP confirma la fecha; la hora sale solo de la guía de la pool de la Casa Blanca (12:10 hora de Arizona, 20:10 en España), así que puede cambiar."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "3:30 pm ET",
+   "title": "CFTC Commitments of Traders report",
+   "text": "Weekly report with positions as of Tuesday, per the CFTC's tentative release schedule (the next ones are Dec. 11 and Dec. 18).",
+   "type": "Other",
+   "imp": "low",
+   "title_es": "Informe Commitments of Traders de la CFTC",
+   "text_es": "Informe semanal con posiciones a martes, según el calendario provisional de publicación de la CFTC (los siguientes son el 11 y el 18 de dic.)."
+  },
+  {
+   "date": "2026-12-01",
+   "time": "After close",
+   "title": "Marvell earnings",
+   "text": "Marvell reports its third quarter of fiscal 2027 after the close; the call is at 4:30 pm ET (22:30 in Spain).",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Marvell",
+   "text_es": "Marvell presenta su tercer trimestre del año fiscal 2027 tras el cierre; la conferencia es a las 16:30 ET (22:30 en España)."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "8:15 ET",
+   "title": "ADP private payrolls (November)",
+   "text": "Private-sector jobs report. Forecast +80,000, previous +86,000 (vendor calendars). Date and time provisional.",
+   "type": "Jobs",
+   "imp": "medium",
+   "title_es": "Empleo privado ADP (noviembre)",
+   "text_es": "Informe de empleo del sector privado. Previsión +80.000, anterior +86.000 (calendarios de proveedores). Fecha y hora provisionales."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "After close",
+   "title": "Salesforce and Snowflake earnings",
+   "text": "Both report after the close. Snowflake's call is at 2 pm PT (5 pm ET, 23:00 in Spain). Salesforce's date comes from secondary calendars: provisional.",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Salesforce y Snowflake",
+   "text_es": "Ambas publican tras el cierre. La conferencia de Snowflake es a las 14:00 PT (17:00 ET, 23:00 en España). La fecha de Salesforce procede de calendarios secundarios: provisional."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00 ET",
+   "title": "ISM Services PMI (November)",
+   "text": "Survey of services activity. October: 54.5. Forecast about 54.7 (Bloomberg survey via Wells Fargo); sources differ.",
+   "type": "Growth",
+   "imp": "high",
+   "title_es": "PMI de servicios ISM (noviembre)",
+   "text_es": "Encuesta de actividad de servicios. Octubre: 54,5. Previsión de unos 54,7 (encuesta de Bloomberg vía Wells Fargo); las fuentes difieren."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00 ET",
+   "title": "Nvidia's Huang testifies before the Senate Banking Committee",
+   "text": "Public hearing; the closed-door House interview is on Tuesday.",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Huang, de Nvidia, comparece ante el Comité Bancario del Senado",
+   "text_es": "Comparecencia pública; la entrevista a puerta cerrada en la Cámara es el martes."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "8:30 ET",
+   "title": "US initial jobless claims",
+   "text": "Weekly claims. Forecast 195,000, previous 189,000 (vendor calendar). Provisional.",
+   "type": "Jobs",
+   "imp": "low",
+   "title_es": "Peticiones semanales de subsidio de desempleo (EE. UU.)",
+   "text_es": "Peticiones semanales. Previsión 195.000, anterior 189.000 (calendario de proveedor). Provisional."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00 ET",
+   "title": "University of Michigan consumer sentiment (December, preliminary)",
+   "text": "Forecast 52.6, previous 51.5 (single vendor calendar). Provisional.",
+   "type": "Growth",
+   "imp": "medium",
+   "title_es": "Confianza del consumidor de Michigan (diciembre, preliminar)",
+   "text_es": "Previsión 52,6, anterior 51,5 (calendario de un solo proveedor). Provisional."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "8:30 ET",
+   "title": "US trade balance (October)",
+   "text": "Goods and services trade report from the BEA; no consensus published yet.",
+   "type": "Growth",
+   "imp": "low",
+   "title_es": "Balanza comercial de EE. UU. (octubre)",
+   "text_es": "Informe de comercio de bienes y servicios de la BEA; aún sin consenso publicado."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "All day",
+   "title": "Bank of Japan decision",
+   "text": "The BOJ meeting ends on December 18. Markets expect a hike from 1.25% to 1.5% (Reuters).",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Decisión del Banco de Japón",
+   "text_es": "La reunión del Banco de Japón termina el 18 de diciembre. El mercado espera una subida del 1,25 % al 1,5 % (Reuters)."
+  }
+ ],
+ "data": {
+  "fearGreed": {
+   "value": 11,
+   "yesterday": 10,
+   "week": 9,
+   "month": 36,
+   "src": "CoinMarketCap",
+   "asof": "Dec 1, 2026, 03:53 UTC",
+   "asof_es": "1 dic 2026, 03:53 UTC",
+   "asof_fr": "1 déc. 2026, 03:53 UTC",
+   "asof_it": "1 dic 2026, 03:53 UTC",
+   "asof_pt": "1 dez 2026, 03:53 UTC",
+   "asof_zh": "2026年12月1日 03:53 UTC",
+   "asof_ko": "2026년 12월 1일 03:53 UTC"
+  },
+  "index": [
+   {
+    "name": "S&P 500",
+    "value": "7,344.73 (Mon close)",
+    "pct": 0.65,
+    "link": "https://www.tradingview.com/symbols/SPX/",
+    "group": "Indices"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,479.21 (Mon close)",
+    "pct": 1.45,
+    "link": "https://www.tradingview.com/symbols/NASDAQ-IXIC/",
+    "group": "Indices"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "50,823.73 (Mon close)",
+    "pct": 0.1,
+    "link": "https://www.tradingview.com/symbols/DJ-DJI/",
+    "group": "Indices"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,751.26 (Mon close)",
+    "pct": 0.03,
+    "link": "https://www.tradingview.com/symbols/TVC-RUT/",
+    "group": "Indices"
+   },
+   {
+    "name": "STOXX 600",
+    "value": "643.92 (Mon close)",
+    "pct": 0.01,
+    "link": "https://www.tradingview.com/symbols/TVC-SXXP/",
+    "group": "Indices"
+   },
+   {
+    "name": "DAX",
+    "value": "25,373.68 (Mon close)",
+    "pct": -0.27,
+    "link": "https://www.tradingview.com/symbols/XETR-DAX/",
+    "group": "Indices"
+   },
+   {
+    "name": "Nikkei 225",
+    "value": "60,355.85 (Tue close)",
+    "pct": 0.47,
+    "link": "https://www.tradingview.com/symbols/TVC-NI225/",
+    "group": "Asia"
+   },
+   {
+    "name": "Hang Seng",
+    "value": "22,800.89 (Tue close)",
+    "pct": -0.44,
+    "link": "https://www.tradingview.com/symbols/TVC-HSI/",
+    "group": "Asia"
+   },
+   {
+    "name": "Kospi",
+    "value": "5,284.58 (Tue close)",
+    "pct": 1.21,
+    "link": "https://www.tradingview.com/symbols/KRX-KOSPI/",
+    "group": "Asia"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "$60,858 (Tue 11:20 am ET)",
+    "pct": 2.22,
+    "link": "https://www.tradingview.com/symbols/BTCUSD/",
+    "group": "Crypto"
+   },
+   {
+    "name": "Ether",
+    "value": "$1,688 (Tue 11:24 am ET)",
+    "pct": 1.51,
+    "link": "https://www.tradingview.com/symbols/ETHUSD/",
+    "group": "Crypto"
+   },
+   {
+    "name": "Gold",
+    "value": "$3,619.36 (spot, Tue 10:02 am ET)",
+    "pct": -0.19,
+    "link": "https://www.tradingview.com/symbols/XAUUSD/",
+    "group": "Commodities"
+   },
+   {
+    "name": "Brent",
+    "value": "$93.78 (Feb, Tue 9:22 am ET)",
+    "pct": 3.69,
+    "link": "https://www.tradingview.com/symbols/UKOIL/",
+    "group": "Commodities"
+   },
+   {
+    "name": "WTI Oil",
+    "value": "$85.57 (Jan, Tue 9:22 am ET)",
+    "pct": 3.87,
+    "link": "https://www.tradingview.com/symbols/USOIL/",
+    "group": "Commodities"
+   },
+   {
+    "name": "Nvidia",
+    "value": "$152.55 (Mon close)",
+    "pct": 1.37,
+    "link": "https://www.tradingview.com/symbols/NASDAQ-NVDA/",
+    "group": "Stocks"
+   },
+   {
+    "name": "AMD",
+    "value": "$427.78 (Mon close)",
+    "pct": 0.76,
+    "link": "https://www.tradingview.com/symbols/NASDAQ-AMD/",
+    "group": "Stocks"
+   },
+   {
+    "name": "Anthropic (ANT)",
+    "value": "$106.45 (Mon close)",
+    "pct": 15.86,
+    "link": "https://www.tradingview.com/symbols/NASDAQ-ANT/",
+    "group": "Stocks"
+   }
+  ],
+  "headline": {
+   "label": "🔔 Tue Dec 1 · 10-year yield above 5% after strong data",
+   "label_es": "🔔 Mar 1 dic · el bono a 10 años supera el 5 % tras datos sólidos",
+   "label_fr": "🔔 Mar. 1er déc. · le 10 ans US dépasse 5 % après de bons chiffres",
+   "label_it": "🔔 Mar 1 dic · il decennale USA supera il 5% dopo dati solidi",
+   "label_pt": "🔔 Ter 1 dez · a taxa a 10 anos dos EUA supera 5% após dados sólidos",
+   "label_zh": "🔔 12月1日周二 · 数据强劲，美国10年期国债收益率升破5%",
+   "label_ko": "🔔 12월 1일(화) · 탄탄한 지표에 미 10년물 금리 5% 돌파",
+   "text": "US job openings rose to 7.74 million in October and ISM manufacturing held at 55.4, pushing the 10-year yield above 5% (5.046% at 10:51 ET). CME FedWatch puts a 25 bp hike on Dec. 9 at 94.1%. The S&P 500 ended November down 3.1%, its biggest monthly drop since March (Reuters); bitcoin bounced above $61,000 and Brent (Feb) rebounded to about $93.78 as Iran claimed mine strikes on tankers in Hormuz.",
+   "text_es": "Las vacantes en EE. UU. subieron a 7,74 millones en octubre y el ISM manufacturero se mantuvo en 55,4, lo que empujó el bono a 10 años por encima del 5 % (5,046 % a las 10:51 ET). CME FedWatch da un 94,1 % a una subida de 25 pb el 9 de diciembre. El S&P 500 cerró noviembre con una caída del 3,1 %, la mayor mensual desde marzo (Reuters); el bitcoin rebotó por encima de 61.000 $ y el Brent (febrero) subió a unos 93,78 $ tras afirmar Irán que hubo minas contra petroleros en Ormuz.",
+   "text_fr": "Les offres d’emploi américaines ont grimpé à 7,74 millions en octobre et l’ISM manufacturier est resté à 55,4, poussant le rendement du 10 ans au-dessus de 5 % (5,046 % à 10 h 51 ET). Selon CME FedWatch, une hausse de 25 pb le 9 décembre est donnée à 94,1 %. Le S&P 500 a terminé novembre en baisse de 3,1 %, son plus fort recul mensuel depuis mars (Reuters) ; le bitcoin a rebondi au-dessus de 61 000 $ et le Brent (février) est remonté vers 93,78 $ après les affirmations de l’Iran sur des mines frappant des pétroliers à Ormuz.",
+   "text_it": "Le offerte di lavoro USA sono salite a 7,74 milioni a ottobre e l’ISM manifatturiero è rimasto a 55,4, spingendo il rendimento del decennale sopra il 5% (5,046% alle 10:51 ET). Secondo CME FedWatch un rialzo di 25 pb il 9 dicembre è al 94,1%. L’S&P 500 ha chiuso novembre in calo del 3,1%, il maggior calo mensile da marzo (Reuters); il bitcoin è risalito sopra 61.000 $ e il Brent (febbraio) è tornato verso 93,78 $ dopo le affermazioni dell’Iran su mine contro petroliere a Hormuz.",
+   "text_pt": "As ofertas de emprego nos EUA subiram para 7,74 milhões em outubro e o ISM industrial manteve-se em 55,4, empurrando a taxa a 10 anos acima de 5% (5,046% às 10:51 ET). O CME FedWatch dá 94,1% a uma subida de 25 pb a 9 de dezembro. O S&P 500 fechou novembro com uma queda de 3,1%, a maior mensal desde março (Reuters); o bitcoin recuperou acima de 61.000 $ e o Brent (fevereiro) subiu para cerca de 93,78 $ depois de o Irão afirmar que houve minas contra petroleiros em Ormuz.",
+   "text_zh": "美国10月职位空缺升至774万个，ISM制造业指数维持在55.4，推动10年期国债收益率升破5%（美东时间10:51为5.046%）。CME FedWatch显示12月9日加息25个基点的概率为94.1%。标普500指数11月下跌3.1%，为3月以来最大单月跌幅（路透）；比特币反弹至61,000美元上方，伊朗称油轮在霍尔木兹触雷，布伦特原油（2月合约）回升至约93.78美元。",
+   "text_ko": "미국 10월 구인 건수가 774만 건으로 늘고 ISM 제조업지수가 55.4를 유지하면서 10년물 국채 금리가 5%를 넘었습니다(미 동부시간 10:51 기준 5.046%). CME FedWatch는 12월 9일 25bp 인상 확률을 94.1%로 제시합니다. S&P 500은 11월 3.1% 하락해 3월 이후 가장 큰 월간 낙폭을 기록했고(로이터), 비트코인은 61,000달러 위로 반등했으며 이란이 호르무즈에서 유조선이 기뢰에 맞았다고 주장하면서 브렌트유(2월물)는 약 93.78달러로 반등했습니다."
+  },
+  "footer_head": {
+   "footer": "Top stories, Tue Dec 1: US job openings rose to 7.74 million and the 10-year yield topped 5% (CNBC/BLS, Investing.com); Iran claims mine strikes on tankers in Hormuz (Brent Feb about $93.78 at 9:22 am ET, DTN); Strategy is out of the MSCI indexes; Senate Democrats kept Schumer as leader ahead of the Dec. 11 funding deadline. Wall Street ended Monday up (S&P 500, 7,344.73). ",
+   "footer_es": "Noticias principales, mar 1 dic: las vacantes en EE. UU. subieron a 7,74 millones y el bono a 10 años superó el 5 % (CNBC/BLS, Investing.com); Irán afirma que hubo minas contra petroleros en Ormuz (Brent febrero en torno a 93,78 $ a las 9:22 ET, DTN); Strategy sale de los índices MSCI; los demócratas del Senado mantienen a Schumer al frente antes del plazo del 11 de diciembre. Wall Street cerró el lunes al alza (S&P 500, 7.344,73). ",
+   "footer_fr": "À la une, mar. 1er déc. : les offres d’emploi américaines montent à 7,74 millions et le 10 ans dépasse 5 % (CNBC/BLS, Investing.com) ; l’Iran affirme que des mines ont frappé des pétroliers à Ormuz (Brent février vers 93,78 $ à 9 h 22 ET, DTN) ; Strategy quitte les indices MSCI ; les démocrates du Sénat gardent Schumer avant l’échéance budgétaire du 11 décembre. Wall Street a terminé lundi en hausse (S&P 500, 7 344,73). ",
+   "footer_it": "In evidenza, mar 1 dic: le offerte di lavoro USA salgono a 7,74 milioni e il decennale supera il 5% (CNBC/BLS, Investing.com); l’Iran afferma che mine hanno colpito petroliere a Hormuz (Brent febbraio intorno a 93,78 $ alle 9:22 ET, DTN); Strategy esce dagli indici MSCI; i democratici del Senato confermano Schumer prima della scadenza dell’11 dicembre. Wall Street ha chiuso lunedì in rialzo (S&P 500, 7.344,73). ",
+   "footer_pt": "Principais notícias, ter 1 dez: as ofertas de emprego nos EUA subiram para 7,74 milhões e a taxa a 10 anos superou 5% (CNBC/BLS, Investing.com); o Irão afirma que minas atingiram petroleiros em Ormuz (Brent fevereiro em torno de 93,78 $ às 9:22 ET, DTN); a Strategy sai dos índices MSCI; os democratas do Senado mantêm Schumer antes do prazo de 11 de dezembro. Wall Street fechou segunda-feira em alta (S&P 500, 7.344,73). ",
+   "footer_zh": "12月1日（周二）要闻：美国职位空缺升至774万个，10年期国债收益率升破5%（CNBC/BLS、Investing.com）；伊朗称油轮在霍尔木兹触雷（布伦特原油2月合约美东时间9:22约93.78美元，DTN）；Strategy被移出MSCI指数；参议院民主党在12月11日拨款截止日前继续由舒默领导。华尔街周一收涨（标普500指数7,344.73点）。",
+   "footer_ko": "12월 1일(화) 주요 뉴스: 미국 구인 건수가 774만 건으로 늘고 10년물 금리가 5%를 넘었습니다(CNBC/BLS, Investing.com). 이란은 호르무즈에서 유조선이 기뢰에 맞았다고 주장했고(브렌트유 2월물 동부시간 9:22 약 93.78달러, DTN), Strategy는 MSCI 지수에서 제외됐으며, 상원 민주당은 12월 11일 예산 시한을 앞두고 슈머를 원내대표로 유임시켰습니다. 월가는 월요일 상승 마감했습니다(S&P 500, 7,344.73). "
+  }
+ },
+ "notes": {
+  "conflicts_resolved": [
+   "JOLTS: Ticker's '7.7 million, little changed' (BLS via Yahoo, page not opened) superseded by Radar's 7.74 million, +214,000 (CNBC/BLS, 10:21 ET); Kitco's 7.47 million discarded as incoherent.",
+   "10-year yield: Ticker's ~5.00% (9:48 ET) and Motley Fool's 4.94% Monday close superseded by Radar: 5.046% at 10:51 ET (Investing.com), ~5.04% near 11:12 ET (Reuters), Monday close ~4.93%.",
+   "Hormuz tankers: Atlas says Sunday, Al Jazeera three / Reuters two; Radar said three on Tuesday. The oil story keeps no count or day; the geopolitics story keeps Atlas's wording with both counts.",
+   "Gold: Pulso's 3,602.27 (single aggregator, 11:24 ET) replaced by Kitco 3,619.36 at 10:02 ET; Brent/WTI use DTN 9:22 ET (Radar), later than Pulso's 8:41 ET TipRanks reading.",
+   "Fear & Greed: CMC API 11 at 03:53 UTC (Hash) used with its time; CoinDesk (6:43 ET) cites 12 and 'up from 9' - differs. High 82 / low 5 not re-confirmed today; kept from the site.",
+   "CME FedWatch 94.1% / 5.9% / 0% for Dec. 9 (NBD Dec 1 06:14 Beijing, FXBus Dec 1 06:08); CFO Dive Nov 30 15:50 UTC had 95.9 / 4.1; Reuters ~5.7% for 50 bp. Readings move through the day; the site shows its time."
+  ],
+  "dropped": [
+   "Wall Street opens slightly higher (duplicates the Monday close and ISM stories)",
+   "Hut 8 $7.2B lease",
+   "Binance brief withdrawal halt",
+   "Marvell/Okta/MongoDB results (after the close, 22:30 Spain)",
+   "G20 Dec 14-15 Trump-Xi meeting (one source, not confirmed)"
+  ],
+  "access_limits": "Agents could not open cnbc.com, finance.yahoo.com, apnews.com, federalreserve.gov, sec.gov, cftc.gov, ftc.gov, coinmarketcap.com, coindesk.com, farside, coinglass, defillama directly (session network); they read them through the Exa index."
+ }
+}

@@ -1,5 +1,5 @@
 # Estado de Sello
 
-- Última ronda: sáb 28 nov 2026 (tarde): 12 noticias en agentes/rondas/ronda-2026-11-28-tarde.md
-- Cubierto: orden de relevancia, calendario, datos, redes
-- Pendiente: Emilio elige cuáles se publican; falta la hora de publicación en la web
+- Última ronda: mar 1 dic 2026
+- Cubierto: paquete ronda-2026-12-01.json (21 noticias, 12 filas de calendario, precios, Miedo y Codicia, titular y pie en 7 idiomas); lo hizo la sesión principal, sin lanzar a Sello
+- Pendiente: antes de publicar, comprobar conflictos anotados en notes.conflicts_resolved del paquete

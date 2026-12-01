@@ -25,7 +25,9 @@ for x in pack.get('stories',[]):
     if x.get('cat') not in CATS: warn.append('unknown category %r: %s'%(x.get('cat'),str(x.get('title'))[:50]))
     if not x.get('title_es') or not x.get('text_es'): warn.append('no Spanish version: '+str(x.get('title'))[:60])
     new.append(x); have.add(t)
-news[:0]=new
+# official items go to the end (as official_data does), the rest to the top in the pack's order
+top=[x for x in new if x.get('cat')!='Official']; off=[x for x in new if x.get('cat')=='Official']
+news[:0]=top; news.extend(off)
 cal=base.setdefault('cal',[])
 ck={(c.get('date'),norm(c.get('title',''))) for c in cal}
 ncal=0
@@ -42,8 +44,15 @@ for k,v in dat.items():
         base.setdefault(k,{}).update(v)
     elif k=='index' and isinstance(v,list) and v:
         base['index']=v
-    elif k=='footer' or k.startswith('footer_'):
+    elif k=='footer' or (k.startswith('footer_') and k!='footer_head'):
         base[k]=v
+    elif k=='footer_head' and isinstance(v,dict):
+        # new summary of the day + the fixed tail of the existing footer, per language
+        TAIL={'footer':'Each story names','footer_es':'Cada noticia indica','footer_fr':'Chaque article cite','footer_it':'Ogni notizia indica','footer_pt':'Cada notícia indica','footer_zh':'每条新闻均注明','footer_ko':'각 기사에는'}
+        for fk,head in v.items():
+            old=str(base.get(fk,'')); i=old.find(TAIL.get(fk,'\0'))
+            base[fk]=head+(old[i:] if i>=0 else '')
+            if i<0: warn.append('footer tail not found for '+fk+' (kept head only)')
     else: warn.append('data key not applied: '+k)
 json.dump(base,open(BASE,'w',encoding='utf8'),ensure_ascii=False,indent=1)
 print('stories added:',len(new),'| calendar rows added:',ncal,'| data keys:',[k for k in dat if k in ('fearGreed','fedWatch','headline','index') or k.startswith('footer')])
