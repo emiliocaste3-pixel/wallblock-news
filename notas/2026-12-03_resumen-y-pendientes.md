@@ -42,6 +42,7 @@
 - Tarea de alertas por Telegram `trig_01EFrfrcuxTB3SWorhB97V4o`: la tiene que pausar Emilio (https://claude.ai/code/routines/trig_01EFrfrcuxTB3SWorhB97V4o). Las demás tareas ya solo avisan en emergencia.
 
 ## Reglas de Emilio (permanentes)
+- **REGLA NUEVA (3 dic, noche): NO se sube nada a Netlify sin el permiso expreso de Emilio.** Flujo: (1) se trabaja la web aquí, en la nube, entre los dos; (2) Emilio la ve aquí, en una vista previa, antes de subir; (3) solo cuando Emilio da el visto bueno, **se le pregunta si se puede subir** y espera su respuesta; (4) el despliegue es uno solo, con todo terminado (noticias y gráficos incluidos). Sin su "sí" no se sube nada, ni se despliega con las herramientas de Netlify, ni se entrega un zip como "listo para subir". Antes de publicar cualquier cosa hacia fuera (también la copia compartida de la web en Claude), preguntar.
 - Mensajes en español; lo que va en la web, en inglés y español.
 - Consumir pocos recursos. Publicar lo menos posible en Netlify.
 - Sin alertas ni informes programados salvo emergencia. Sin Telegram ni vídeos en tareas automáticas.
