@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#030605">
+<title>WallBlock Sign Up</title>
+<meta name="description" content="Join WallBlock News free: daily market news by email, Telegram or WhatsApp, and early access to Pro and Premium.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030605;--card:#0a110d;--text:#eafff1;--muted:#8db39d;--line:#15321f;--accent:#39ff14;--up:#2ee6a6;--on:#021004;--r:16px;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.5;
+ background:radial-gradient(900px 420px at 80% -10%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 60%),var(--bg);min-height:100vh}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{width:36px;height:36px;border-radius:50%;flex:0 0 auto}
+.top b{font-weight:800;letter-spacing:-.02em}.top small{display:block;color:var(--muted);font-size:.75rem}
+.back{margin-left:auto;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.85rem;background:var(--card);min-height:40px;display:inline-flex;align-items:center}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);letter-spacing:-.025em;margin:6px 0 6px;line-height:1.15}
+.lead{color:var(--muted);margin:0 0 14px;max-width:640px}
+.soon{display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.steps{display:flex;gap:8px;margin:16px 0 20px;flex-wrap:wrap}
+.steps span{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.steps i{font-style:normal;width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-size:.72rem;font-weight:700;background:var(--line);color:var(--text)}
+.steps .on{color:var(--text);border-color:var(--accent)}.steps .on i{background:var(--accent);color:var(--on)}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.card h2{font-size:1rem;margin:0 0 12px;letter-spacing:-.01em}
+.plans{display:grid;gap:12px;margin-bottom:20px}
+.plan{position:relative;display:block;border:2px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 52px;cursor:pointer;background:var(--card);transition:border-color .15s ease,transform .15s ease}
+.plan:hover{transform:translateY(-1px)}
+.plan input{position:absolute;left:18px;top:20px;width:20px;height:20px;accent-color:var(--accent)}
+.plan:has(input:checked){border-color:var(--accent);box-shadow:0 10px 30px -16px color-mix(in srgb,var(--accent) 45%,transparent)}
+.plan .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.plan b{font-size:1.08rem}.plan .price{font-size:1.35rem;font-weight:800;color:var(--accent);white-space:nowrap}.plan .price small{font-size:.75rem;color:var(--muted);font-weight:500}
+.plan ul{margin:8px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.88rem}.plan li{display:flex;gap:8px;margin:4px 0}.plan li::before{content:"✓";color:var(--up);font-weight:700}
+.tag{position:absolute;right:14px;top:-11px;background:var(--accent);color:var(--on);font-size:.68rem;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.03em}
+.pm{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pm button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-weight:600;cursor:not-allowed;opacity:.75;position:relative}
+.pm button em{position:absolute;top:-8px;right:8px;font-style:normal;font-size:.62rem;font-weight:700;background:var(--line);color:var(--text);border-radius:999px;padding:1px 7px}
+.note{font-size:.82rem;color:var(--muted);margin:12px 0 0}
+.sum .line{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.sum .line:last-of-type{border-bottom:0}
+.sum .tot{font-weight:800;font-size:1.05rem}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border-radius:12px;border:0;background:var(--accent);color:var(--on);font:inherit;font-weight:800;font-size:1rem;margin-top:14px;cursor:pointer;text-decoration:none}
+.cta.ghost{background:transparent;color:var(--text);border:1px solid var(--line);font-weight:600}
+.trust{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:14px;font-size:.78rem;color:var(--muted)}
+.faq details{border-top:1px solid var(--line);padding:12px 0}.faq summary{cursor:pointer;font-weight:600}.faq p{margin:8px 0 0;color:var(--muted);font-size:.9rem}
+footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:28px}
+.lang{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 10px;font:inherit;font-size:.85rem;min-height:40px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+@media (max-width:420px){.pm{grid-template-columns:1fr}.top small{display:none}}
+.back{white-space:nowrap}[hidden]{display:none!important}
+@media (max-width:520px){.top{gap:8px;padding:10px 12px}.top b{font-size:.92rem;white-space:nowrap}.lang{max-width:112px;padding:6px 8px}.back{font-size:0;padding:8px 12px}.back::before{content:"←";font-size:1rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+form .f{display:grid;gap:6px;margin-bottom:14px}
+form label{font-size:.85rem;font-weight:600}
+form input[type=text],form input[type=email],form input[type=tel],form select{width:100%;min-height:46px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:500;min-height:40px}
+.chips input{accent-color:var(--accent)}.chips label:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--muted);margin:8px 0}.chk input{margin-top:3px;width:18px;height:18px;accent-color:var(--accent);flex:0 0 auto}
+.req{color:#f0766b}.hp{position:absolute;left:-9999px}
+.ok{border:1px solid var(--up);background:color-mix(in srgb,var(--up) 12%,var(--card))}
+.small{font-size:.78rem;color:var(--muted)}
+@media (max-width:520px){form .two{grid-template-columns:1fr}}
+
+.lw{position:relative;flex:0 0 auto}
+#lbtn{display:inline-flex;align-items:center;gap:7px;background:var(--card);color:var(--text);border:2px solid var(--accent);border-radius:999px;padding:7px 12px;font:inherit;font-weight:700;font-size:.85rem;min-height:40px;cursor:pointer}
+.fl{display:inline-block;width:20px;height:14px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.25);flex:0 0 auto;line-height:0}.fl svg{width:100%;height:100%;display:block}
+.lmenu{position:fixed;z-index:90;list-style:none;margin:0;padding:6px;min-width:190px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -12px rgba(0,0,0,.6)}
+.lmenu li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:.92rem;min-height:40px}
+.lmenu li:hover,.lmenu li:focus{background:color-mix(in srgb,var(--accent) 14%,transparent);outline:none}.lmenu li b{margin-left:auto;color:var(--accent)}
+@media (max-width:520px){#lbtn{padding:6px 10px}#lbtn .nm{max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+</style>
+</head>
+<body>
+<header class="top"><img class="logo" src="assets/logo-wallblock.png" alt="WallBlock News" width="36" height="36"><div><b>WallBlock News</b><small data-t="sub">Free sign up</small></div>
+<select class="lang" id="lang" aria-label="Language"></select><a class="back" href="./" data-t="back">← Back to the news</a></header>
+<main class="wrap">
+<div class="card ok" id="thanks" hidden><h2 data-t="thx">🎉 You’re in! Welcome to WallBlock News.</h2><p data-t="thx2">We’ll send you news and the launch of Pro and Premium through the channel you chose. You can unsubscribe at any time.</p><a class="cta" id="ebookdl" href="#" hidden download><span data-t="dl">📕 Download your free ebook</span></a><a class="cta ghost" href="./" data-t="gonews">Go to today’s news</a></div>
+<div id="formwrap">
+<span class="soon">🎁 <span data-t="free">Free · 1 minute</span></span>
+<p class="soon" id="giftnote" hidden style="margin:8px 0 0">🎁 <span data-t="gift">Sign up and get the free ebook “The WallBlock Guide to Wall Street”</span></p><h1 data-t="title">Join WallBlock News</h1>
+<p class="lead" data-t="lead">Get the daily market news where you prefer: email, Telegram or WhatsApp. Be the first to try Pro and Premium when they launch.</p>
+<div class="grid">
+<section class="card">
+<form name="signup" method="POST" action="registro.html?ok=1" data-netlify="true" netlify-honeypot="bot-field" id="f">
+<input type="hidden" name="form-name" value="signup">
+<p class="hp"><label>Don’t fill this out: <input name="bot-field"></label></p>
+<div class="two"><div class="f"><label for="name" data-t="name">Name</label><input id="name" name="name" type="text" autocomplete="given-name" maxlength="80"></div>
+<div class="f"><label for="email"><span data-t="email">Email</span> <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120"></div></div>
+<div class="two"><div class="f"><label for="country" data-t="country">Country</label><input id="country" name="country" type="text" autocomplete="country-name" maxlength="60"></div>
+<div class="f"><label for="flang" data-t="flang">Language for the news</label><select id="flang" name="language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="it">Italiano</option><option value="pt">Português</option><option value="zh">中文</option><option value="ko">한국어</option></select></div></div>
+<div class="f"><span style="font-size:.85rem;font-weight:600" data-t="chan">Where do you want the news?</span>
+<div class="chips"><label><input type="radio" name="channel" value="email" checked> 📧 Email</label><label><input type="radio" name="channel" value="telegram"> ✈️ Telegram</label><label><input type="radio" name="channel" value="whatsapp"> 💬 WhatsApp</label></div></div>
+<div class="f" id="tgf" hidden><label for="tg" data-t="tg">Telegram username</label><input id="tg" name="telegram" type="text" placeholder="@username" maxlength="40"></div>
+<div class="f" id="waf" hidden><label for="wa" data-t="wa">WhatsApp number (with country code)</label><input id="wa" name="whatsapp" type="tel" placeholder="+34 600 000 000" autocomplete="tel" maxlength="20"></div>
+<div class="f"><span style="font-size:.85rem;font-weight:600" data-t="int">Which plan interests you?</span>
+<div class="chips"><label><input type="radio" name="plan" value="free" checked> <span data-t="pfree">Free</span></label><label><input type="radio" name="plan" value="pro"> Pro</label><label><input type="radio" name="plan" value="premium"> Premium</label></div></div>
+<label class="chk"><input type="checkbox" name="privacy" value="yes" required><span><span data-t="c1">I have read and accept the privacy notice below and agree that WallBlock News stores my data to send me the news.</span> <span class="req">*</span></span></label>
+<label class="chk"><input type="checkbox" name="marketing" value="yes"><span data-t="c2">I also want news about offers and the launch of Pro and Premium.</span></label>
+<label class="chk"><input type="checkbox" name="adult" value="yes" required><span><span data-t="c3">I am 18 or older.</span> <span class="req">*</span></span></label>
+<button class="cta" type="submit" data-t="send">Sign up free</button>
+<p class="small" id="demo" hidden data-t="demo">Sign-up works on the public WallBlock site. Here it is only a preview.</p>
+</form>
+</section>
+<aside class="side">
+<div class="card"><h2 data-t="what">What you get</h2><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:.9rem;line-height:1.7"><li data-t="w1">Daily market summary before Wall Street opens</li><li data-t="w2">Weekend review and the key dates of the week</li><li data-t="w3">Early access and launch offer for Pro and Premium</li><li data-t="w4">No spam: unsubscribe in one click</li></ul>
+<a class="cta ghost" href="pago.html" data-t="seeplans">See Pro and Premium →</a></div>
+<div class="card" style="margin-top:16px"><h2 data-t="priv">Privacy notice</h2><p class="small" data-t="pr">Controller: WallBlock News. Purpose: sending the news and information you request, and, if you tick it, offers. Legal basis: your consent, which you can withdraw at any time. Your data is stored with our hosting provider (Netlify) and is not sold to anyone. You can ask to see, correct or delete your data, or unsubscribe, by writing to us through the WallBlock Telegram bot or replying to any of our messages. You can also complain to the Spanish Data Protection Agency (AEPD).</p></div>
+</aside>
+</div>
+</div>
+<footer data-t="foot">WallBlock News informs only and is not financial advice.</footer>
+</main>
+<script>
+var T={es:{dl:"📕 Descarga tu ebook gratis",gift:"Regístrate y llévate gratis el ebook «La guía WallBlock de Wall Street»",sub:"Registro gratis",back:"← Volver a las noticias",thx:"🎉 ¡Ya estás dentro! Bienvenido a WallBlock News.",thx2:"Te enviaremos las noticias y el lanzamiento de Pro y Premium por el canal que elegiste. Puedes darte de baja cuando quieras.",gonews:"Ver las noticias de hoy",free:"Gratis · 1 minuto",title:"Únete a WallBlock News",lead:"Recibe las noticias del mercado donde prefieras: email, Telegram o WhatsApp. Sé de los primeros en probar Pro y Premium cuando se lancen.",name:"Nombre",email:"Email",country:"País",flang:"Idioma de las noticias",chan:"¿Dónde quieres recibir las noticias?",tg:"Usuario de Telegram",wa:"Número de WhatsApp (con prefijo del país)",int:"¿Qué plan te interesa?",pfree:"Gratis",c1:"He leído y acepto el aviso de privacidad de abajo y doy mi consentimiento para que WallBlock News guarde mis datos para enviarme las noticias.",c2:"También quiero recibir ofertas y el lanzamiento de Pro y Premium.",c3:"Soy mayor de 18 años.",send:"Registrarme gratis",demo:"El registro funciona en la web pública de WallBlock. Aquí es solo una vista previa.",what:"Qué recibes",w1:"Resumen diario del mercado antes de la apertura de Wall Street",w2:"Resumen del fin de semana y las fechas clave de la semana",w3:"Acceso anticipado y oferta de lanzamiento de Pro y Premium",w4:"Sin spam: date de baja con un clic",seeplans:"Ver Pro y Premium →",priv:"Aviso de privacidad",pr:"Responsable: WallBlock News. Finalidad: enviarte las noticias e información que pides y, si lo marcas, ofertas. Base legal: tu consentimiento, que puedes retirar cuando quieras. Tus datos se guardan en nuestro proveedor de alojamiento (Netlify) y no se venden a nadie. Puedes pedir ver, corregir o borrar tus datos, o darte de baja, escribiéndonos por el bot de Telegram de WallBlock o respondiendo a cualquiera de nuestros mensajes. También puedes reclamar ante la Agencia Española de Protección de Datos (AEPD).",foot:"WallBlock News solo informa y no es asesoramiento financiero."},
+fr:{dl:"📕 Téléchargez votre ebook gratuit",gift:"Inscrivez-vous et recevez l’ebook gratuit « Le guide WallBlock de Wall Street »",sub:"Inscription gratuite",back:"← Retour aux actualités",thx:"🎉 C’est fait ! Bienvenue sur WallBlock News.",thx2:"Nous vous enverrons les actualités et le lancement de Pro et Premium par le canal choisi. Vous pouvez vous désinscrire à tout moment.",gonews:"Voir les actualités du jour",free:"Gratuit · 1 minute",title:"Rejoignez WallBlock News",lead:"Recevez les actualités des marchés où vous voulez : e-mail, Telegram ou WhatsApp. Soyez parmi les premiers à essayer Pro et Premium.",name:"Prénom",email:"E-mail",country:"Pays",flang:"Langue des actualités",chan:"Où voulez-vous recevoir les actualités ?",tg:"Nom d’utilisateur Telegram",wa:"Numéro WhatsApp (avec indicatif du pays)",int:"Quelle offre vous intéresse ?",pfree:"Gratuit",c1:"J’ai lu et j’accepte l’avis de confidentialité ci-dessous et j’accepte que WallBlock News conserve mes données pour m’envoyer les actualités.",c2:"Je veux aussi recevoir les offres et le lancement de Pro et Premium.",c3:"J’ai 18 ans ou plus.",send:"M’inscrire gratuitement",demo:"L’inscription fonctionne sur le site public de WallBlock. Ici, c’est un aperçu.",what:"Ce que vous recevez",w1:"Résumé quotidien des marchés avant l’ouverture de Wall Street",w2:"Bilan du week-end et dates clés de la semaine",w3:"Accès anticipé et offre de lancement Pro et Premium",w4:"Pas de spam : désinscription en un clic",seeplans:"Voir Pro et Premium →",priv:"Avis de confidentialité",pr:"Responsable : WallBlock News. Finalité : vous envoyer les actualités et informations demandées et, si vous cochez la case, des offres. Base légale : votre consentement, que vous pouvez retirer à tout moment. Vos données sont conservées chez notre hébergeur (Netlify) et ne sont vendues à personne. Vous pouvez demander à voir, corriger ou supprimer vos données, ou vous désinscrire, via le bot Telegram de WallBlock ou en répondant à nos messages. Vous pouvez aussi saisir l’autorité de protection des données.",foot:"WallBlock News informe uniquement et n’est pas un conseil financier."},
+it:{dl:"📕 Scarica il tuo ebook gratis",gift:"Iscriviti e ricevi gratis l’ebook «La guida WallBlock a Wall Street»",sub:"Iscrizione gratuita",back:"← Torna alle notizie",thx:"🎉 Ci sei! Benvenuto in WallBlock News.",thx2:"Ti invieremo le notizie e il lancio di Pro e Premium sul canale scelto. Puoi disiscriverti quando vuoi.",gonews:"Vai alle notizie di oggi",free:"Gratis · 1 minuto",title:"Unisciti a WallBlock News",lead:"Ricevi le notizie di mercato dove preferisci: email, Telegram o WhatsApp. Sii tra i primi a provare Pro e Premium.",name:"Nome",email:"Email",country:"Paese",flang:"Lingua delle notizie",chan:"Dove vuoi ricevere le notizie?",tg:"Username Telegram",wa:"Numero WhatsApp (con prefisso internazionale)",int:"Quale piano ti interessa?",pfree:"Gratis",c1:"Ho letto e accetto l’informativa sulla privacy qui sotto e acconsento che WallBlock News conservi i miei dati per inviarmi le notizie.",c2:"Voglio ricevere anche offerte e il lancio di Pro e Premium.",c3:"Ho almeno 18 anni.",send:"Iscriviti gratis",demo:"L’iscrizione funziona sul sito pubblico di WallBlock. Qui è solo un’anteprima.",what:"Cosa ricevi",w1:"Riepilogo quotidiano dei mercati prima dell’apertura di Wall Street",w2:"Riepilogo del fine settimana e date chiave della settimana",w3:"Accesso anticipato e offerta di lancio di Pro e Premium",w4:"Niente spam: disiscrizione con un clic",seeplans:"Vedi Pro e Premium →",priv:"Informativa sulla privacy",pr:"Titolare: WallBlock News. Finalità: inviarti le notizie e le informazioni richieste e, se lo selezioni, offerte. Base giuridica: il tuo consenso, revocabile in qualsiasi momento. I dati sono conservati presso il nostro fornitore di hosting (Netlify) e non vengono venduti. Puoi chiedere di vedere, correggere o cancellare i tuoi dati, o disiscriverti, scrivendoci tramite il bot Telegram di WallBlock o rispondendo ai nostri messaggi. Puoi anche rivolgerti all’autorità per la protezione dei dati.",foot:"WallBlock News informa soltanto e non è una consulenza finanziaria."},
+pt:{dl:"📕 Descarregue o seu ebook grátis",gift:"Registe-se e receba grátis o ebook «O Guia WallBlock de Wall Street»",sub:"Registo grátis",back:"← Voltar às notícias",thx:"🎉 Já está dentro! Bem-vindo à WallBlock News.",thx2:"Vamos enviar-lhe as notícias e o lançamento do Pro e do Premium pelo canal escolhido. Pode cancelar quando quiser.",gonews:"Ver as notícias de hoje",free:"Grátis · 1 minuto",title:"Junte-se à WallBlock News",lead:"Receba as notícias do mercado onde preferir: email, Telegram ou WhatsApp. Seja dos primeiros a experimentar o Pro e o Premium.",name:"Nome",email:"Email",country:"País",flang:"Idioma das notícias",chan:"Onde quer receber as notícias?",tg:"Utilizador do Telegram",wa:"Número de WhatsApp (com indicativo do país)",int:"Que plano lhe interessa?",pfree:"Grátis",c1:"Li e aceito o aviso de privacidade abaixo e autorizo a WallBlock News a guardar os meus dados para me enviar as notícias.",c2:"Também quero receber ofertas e o lançamento do Pro e do Premium.",c3:"Tenho 18 anos ou mais.",send:"Registar-me grátis",demo:"O registo funciona no site público da WallBlock. Aqui é apenas uma pré-visualização.",what:"O que recebe",w1:"Resumo diário do mercado antes da abertura de Wall Street",w2:"Resumo do fim de semana e datas-chave da semana",w3:"Acesso antecipado e oferta de lançamento do Pro e do Premium",w4:"Sem spam: cancele com um clique",seeplans:"Ver Pro e Premium →",priv:"Aviso de privacidade",pr:"Responsável: WallBlock News. Finalidade: enviar-lhe as notícias e informações que pede e, se marcar, ofertas. Base legal: o seu consentimento, que pode retirar a qualquer momento. Os dados ficam no nosso fornecedor de alojamento (Netlify) e não são vendidos. Pode pedir para ver, corrigir ou apagar os seus dados, ou cancelar, através do bot de Telegram da WallBlock ou respondendo às nossas mensagens. Pode também reclamar junto da autoridade de proteção de dados.",foot:"A WallBlock News apenas informa e não é aconselhamento financeiro."},
+zh:{dl:"📕 下载你的免费电子书",gift:"注册即可免费获得电子书《WallBlock 华尔街入门指南》",sub:"免费注册",back:"← 返回新闻",thx:"🎉 注册成功！欢迎加入 WallBlock News。",thx2:"我们会通过你选择的渠道发送新闻以及 Pro 和 Premium 的上线消息。你可以随时退订。",gonews:"查看今日新闻",free:"免费 · 1 分钟",title:"加入 WallBlock News",lead:"在你喜欢的渠道接收市场新闻：邮件、Telegram 或 WhatsApp。抢先体验即将上线的 Pro 和 Premium。",name:"名字",email:"邮箱",country:"国家",flang:"新闻语言",chan:"你想在哪里接收新闻？",tg:"Telegram 用户名",wa:"WhatsApp 号码（含国家区号）",int:"你对哪个方案感兴趣？",pfree:"免费",c1:"我已阅读并接受下方的隐私声明，同意 WallBlock News 保存我的数据以便向我发送新闻。",c2:"我也想收到优惠信息以及 Pro 和 Premium 的上线消息。",c3:"我已年满 18 岁。",send:"免费注册",demo:"注册功能在 WallBlock 公开网站上可用，这里仅为预览。",what:"你将获得",w1:"华尔街开盘前的每日市场摘要",w2:"周末回顾和本周关键日期",w3:"Pro 和 Premium 的抢先体验与上线优惠",w4:"绝无垃圾信息：一键退订",seeplans:"查看 Pro 和 Premium →",priv:"隐私声明",pr:"数据控制者：WallBlock News。用途：向你发送所请求的新闻和信息，以及（若勾选）优惠信息。法律依据：你的同意，可随时撤回。数据保存在我们的托管服务商（Netlify），不会出售给任何人。你可以通过 WallBlock 的 Telegram 机器人或回复我们的消息，要求查看、更正或删除你的数据，或退订。你也可以向数据保护机构投诉。",foot:"WallBlock News 仅提供信息，不构成投资建议。"},
+ko:{dl:"📕 무료 전자책 다운로드",gift:"가입하고 무료 전자책 「WallBlock 월스트리트 가이드」를 받아보세요",sub:"무료 가입",back:"← 뉴스로 돌아가기",thx:"🎉 가입 완료! WallBlock News에 오신 것을 환영합니다.",thx2:"선택한 채널로 뉴스와 Pro·Premium 출시 소식을 보내드립니다. 언제든 수신을 거부할 수 있습니다.",gonews:"오늘의 뉴스 보기",free:"무료 · 1분",title:"WallBlock News 가입하기",lead:"원하는 곳에서 시장 뉴스를 받아보세요: 이메일, Telegram 또는 WhatsApp. Pro와 Premium 출시 시 가장 먼저 체험하세요.",name:"이름",email:"이메일",country:"국가",flang:"뉴스 언어",chan:"어디에서 뉴스를 받으시겠어요?",tg:"Telegram 사용자명",wa:"WhatsApp 번호(국가 번호 포함)",int:"관심 있는 요금제는?",pfree:"무료",c1:"아래 개인정보 안내를 읽고 동의하며, WallBlock News가 뉴스 발송을 위해 내 정보를 보관하는 데 동의합니다.",c2:"혜택 소식과 Pro·Premium 출시 소식도 받고 싶습니다.",c3:"만 18세 이상입니다.",send:"무료로 가입하기",demo:"가입은 WallBlock 공개 사이트에서 작동합니다. 여기서는 미리보기입니다.",what:"받게 되는 혜택",w1:"월가 개장 전 매일 시장 요약",w2:"주말 리뷰와 이번 주 주요 일정",w3:"Pro·Premium 사전 체험과 출시 혜택",w4:"스팸 없음: 클릭 한 번으로 수신 거부",seeplans:"Pro와 Premium 보기 →",priv:"개인정보 안내",pr:"관리자: WallBlock News. 목적: 요청하신 뉴스와 정보 발송, 동의 시 혜택 안내. 법적 근거: 언제든 철회할 수 있는 귀하의 동의. 정보는 호스팅 업체(Netlify)에 보관되며 누구에게도 판매되지 않습니다. WallBlock Telegram 봇이나 저희 메시지에 회신하여 정보 열람, 수정, 삭제 또는 수신 거부를 요청할 수 있습니다. 개인정보 보호 기관에 민원을 제기할 수도 있습니다.",foot:"WallBlock News는 정보만 제공하며 투자 조언이 아닙니다."}};
+var L=[["en","🇺🇸 English"],["es","🇪🇸 Español"],["fr","🇫🇷 Français"],["it","🇮🇹 Italiano"],["pt","🇵🇹 Português"],["zh","🇨🇳 中文"],["ko","🇰🇷 한국어"]];
+var lang="en";try{var s=localStorage.getItem("site_lang");if(T[s])lang=s}catch(e){}
+document.documentElement.lang=lang;var en={};document.querySelectorAll("[data-t]").forEach(function(el){en[el.dataset.t]=el.textContent});
+function apply(){var d=T[lang]||{};document.querySelectorAll("[data-t]").forEach(function(el){var k=el.dataset.t;el.textContent=lang==="en"?en[k]:(d[k]||en[k])})}
+var sel=document.getElementById("lang");sel.innerHTML=L.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===lang?" selected":"")+'>'+x[1]+'</option>'}).join("");
+sel.onchange=function(){lang=sel.value;try{localStorage.setItem("site_lang",lang)}catch(e){}document.documentElement.lang=lang;apply();fl.value=lang};
+var fl=document.getElementById("flang");fl.value=lang;
+var q=new URLSearchParams(location.search);var pl=q.get("plan");if(pl){var r=document.querySelector('input[name=plan][value="'+pl+'"]');if(r)r.checked=true}
+var gift=q.get("gift")==="ebook";if(gift){document.getElementById("giftnote").hidden=false;document.getElementById("f").setAttribute("action","registro.html?ok=1&gift=ebook")}
+if(q.get("ok")){var dl=document.getElementById("ebookdl");dl.hidden=false;dl.href="ebook/WallBlock-Guide-"+lang+".pdf";document.getElementById("thanks").hidden=false;document.getElementById("formwrap").hidden=true}
+function ch(){var v=document.querySelector("input[name=channel]:checked").value;var t=document.getElementById("tgf"),w=document.getElementById("waf");t.hidden=v!=="telegram";w.hidden=v!=="whatsapp";document.getElementById("tg").required=v==="telegram";document.getElementById("wa").required=v==="whatsapp"}
+document.querySelectorAll("input[name=channel]").forEach(function(r){r.onchange=ch});ch();
+var live=/netlify\.app$|wallblock/i.test(location.hostname)&&!/claude/i.test(location.hostname);
+document.getElementById("f").addEventListener("submit",function(e){if(!live){e.preventDefault();document.getElementById("demo").hidden=false}});
+apply();
+var FLAG={en:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#b22234"/><g fill="#fff"><rect y="1.54" width="30" height="1.54"/><rect y="4.62" width="30" height="1.54"/><rect y="7.69" width="30" height="1.54"/><rect y="10.77" width="30" height="1.54"/><rect y="13.85" width="30" height="1.54"/><rect y="16.92" width="30" height="1.54"/></g><rect width="13" height="10.77" fill="#3c3b6e"/></svg>',
+es:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg>',
+fr:'<svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#0055a4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ef4135"/></svg>',
+it:'<svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ce2b37"/></svg>',
+pt:'<svg viewBox="0 0 30 20"><rect width="12" height="20" fill="#006600"/><rect x="12" width="18" height="20" fill="#ff0000"/><circle cx="12" cy="10" r="4" fill="#ffcc00"/><circle cx="12" cy="10" r="2.4" fill="#fff" stroke="#ff0000" stroke-width=".8"/></svg>',
+zh:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon fill="#ffde00" points="5,2.2 6.2,5.8 9.9,5.8 6.9,8 8,11.6 5,9.4 2,11.6 3.1,8 0.1,5.8 3.8,5.8"/><g fill="#ffde00"><circle cx="11" cy="2.5" r=".9"/><circle cx="13" cy="4.6" r=".9"/><circle cx="13" cy="7.5" r=".9"/><circle cx="11" cy="9.6" r=".9"/></g></svg>',
+ko:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5" fill="#cd2e3a"/><path d="M10 10a5 5 0 0 0 10 0a2.5 2.5 0 0 0-5 0a2.5 2.5 0 0 1-5 0z" fill="#0047a0"/><g fill="#000"><rect x="3" y="3" width="4" height=".9" transform="rotate(34 5 3.5)"/><rect x="23" y="3" width="4" height=".9" transform="rotate(-34 25 3.5)"/><rect x="3" y="16" width="4" height=".9" transform="rotate(-34 5 16.5)"/><rect x="23" y="16" width="4" height=".9" transform="rotate(34 25 16.5)"/></g></svg>'};
+(function(){var sel=document.getElementById("lang");if(!sel)return;var N={en:"English",es:"Español",fr:"Français",it:"Italiano",pt:"Português",zh:"中文",ko:"한국어"},O=["en","es","fr","it","pt","zh","ko"];
+var w=document.createElement("div");w.className="lw";sel.parentNode.insertBefore(w,sel);sel.hidden=true;sel.tabIndex=-1;sel.setAttribute("aria-hidden","true");
+function draw(){var c=sel.value;w.innerHTML='<button type="button" id="lbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: '+N[c]+'"><span class="fl">'+FLAG[c]+'</span><span class="nm">'+N[c]+'</span><span style="font-size:.7rem;opacity:.7">▾</span></button><ul class="lmenu" role="listbox" aria-label="Language" hidden>'+O.map(function(l){return '<li role="option" tabindex="-1" data-l="'+l+'" aria-selected="'+(l===c)+'"><span class="fl">'+FLAG[l]+'</span><span>'+N[l]+'</span>'+(l===c?'<b>✓</b>':'')+'</li>'}).join("")+'</ul>';
+ var b=w.querySelector("#lbtn"),m=w.querySelector(".lmenu"),it=[].slice.call(m.querySelectorAll("li"));
+ function open(o){m.hidden=!o;b.setAttribute("aria-expanded",o);if(o){var r=b.getBoundingClientRect();m.style.top=(r.bottom+6)+"px";m.style.left=Math.max(8,Math.min(r.left,innerWidth-m.offsetWidth-8))+"px";(it.filter(function(i){return i.dataset.l===c})[0]||it[0]).focus()}}
+ function pick(l){open(false);sel.value=l;sel.dispatchEvent(new Event("change"));draw()}
+ b.onclick=function(e){e.stopPropagation();open(m.hidden)};
+ it.forEach(function(i,k){i.onclick=function(){pick(i.dataset.l)};i.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(i.dataset.l)}else if(e.key==="ArrowDown"){e.preventDefault();(it[k+1]||it[0]).focus()}else if(e.key==="ArrowUp"){e.preventDefault();(it[k-1]||it[it.length-1]).focus()}else if(e.key==="Escape"){open(false);b.focus()}}});
+ document.addEventListener("click",function(e){if(!m.hidden&&!m.contains(e.target))open(false)})}
+draw()})();
+</script>
+</body>
+</html>

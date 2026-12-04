@@ -1,0 +1,11 @@
+WallBlock News · web del viernes 4 dic 2026 (datos de las 16:08, hora europea)
+
+CONTENIDO: carpeta entrega-web-4dic/ (y entrega-web-4dic.zip, lo mismo comprimido).
+
+CÓMO SUBIRLA SIN ROMPER NADA
+1) En tu carpeta local de la web (la que ya subes a Netlify) COPIA ENCIMA el contenido de entrega-web-4dic/ y elige "reemplazar".
+2) NO borres de tu carpeta: la carpeta netlify/ (funciones: prices, quotes, wallie), netlify.toml o _headers si existen,
+   y assets/wallblock-equipo.mp4 (el vídeo "Meet the team", no cabe en esta entrega).
+3) Súbela como siempre (netlify deploy --prod, o arrastrar la carpeta completa en Netlify > Deploys).
+
+NO ES un vídeo del día: esta entrega es solo la web. Todavía no hay vídeo (faltan las voces).

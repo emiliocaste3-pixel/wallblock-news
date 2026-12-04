@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wall Street Bubbles · Wallblock News</title>
+<meta name="theme-color" content="#000"><link rel="icon" href="icons/favicon.png"><link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;color:#fff;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+header{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #232a1c}
+header a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px}
+header img{width:30px;height:30px;border-radius:50%}
+header b{font:700 18px Georgia,serif}
+header span{color:#B6FF00;font-weight:800;margin-left:auto;font-size:14px}
+.tabs{display:flex;gap:6px;padding:8px 16px;overflow-x:auto}
+.tabs button{flex:none;background:#0d0f0c;color:#fff;border:1px solid #2c3522;border-radius:18px;padding:6px 13px;font:inherit;font-weight:700;cursor:pointer}
+.tabs button.on{background:#B6FF00;color:#000;border-color:#B6FF00}
+#st{padding:0 16px 6px;color:#a3aa9c;font-size:12px}
+canvas{display:block;width:100%;touch-action:none}
+#tip{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:#0d0f0c;border:1px solid #B6FF00;border-radius:12px;padding:10px 14px;min-width:220px;display:none;text-align:center}
+#tip b{color:#B6FF00;font-size:18px}
+#nfa{position:fixed;right:10px;bottom:4px;font-size:10px;color:#6b7364}
+</style></head><body>
+<header><a href="./"><img src="img/logo.webp" alt="" width="30" height="30"><b>Wallblock News</b></a><span>Wall Street Bubbles</span></header>
+<div class="tabs" id="tabs"><button data-k="15m">15 min</button><button data-k="30m">30 min</button><button data-k="1h">1 hora</button><button data-k="1d" class="on">1 día</button><button data-k="1w">1 semana</button><button data-k="1m">1 mes</button></div>
+<div id="st">Cargando precios…</div>
+<canvas id="c"></canvas>
+<div id="tip"></div>
+<div id="nfa">Datos de Yahoo Finance con retraso · No es asesoramiento financiero</div>
+<script>
+(function(){
+var cv=document.getElementById("c"),x=cv.getContext("2d"),st=document.getElementById("st"),tip=document.getElementById("tip");
+var K="1d",D=[],B=[],W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1);
+function size(){W=innerWidth;H=innerHeight-cv.getBoundingClientRect().top;cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";x.setTransform(dpr,0,0,dpr,0,0)}
+function build(){
+  var v=D.filter(function(d){return d[K]!=null}),mx=0;
+  v.forEach(function(d){mx=Math.max(mx,Math.abs(d[K]))});mx=mx||1;
+  var area=W*H*0.5,sum=0,raw=v.map(function(d){var r=0.25+Math.sqrt(Math.abs(d[K])/mx);sum+=r*r*Math.PI;return r});
+  var k=Math.sqrt(area/(sum||1)),old={};B.forEach(function(b){old[b.d.s]=b});
+  B=v.map(function(d,i){var o=old[d.s];return{d:d,p:d[K],r:Math.max(16,raw[i]*k),x:o?o.x:Math.random()*W,y:o?o.y:Math.random()*H,vx:0,vy:0}});
+}
+function step(){
+  for(var i=0;i<B.length;i++){var a=B[i];
+    a.vx+=(W/2-a.x)*0.0004;a.vy+=(H/2-a.y)*0.0004;
+    for(var j=i+1;j<B.length;j++){var b=B[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1,m=a.r+b.r+2;
+      if(d<m){var f=(m-d)/d*0.5;dx*=f;dy*=f;a.vx-=dx*0.5;a.vy-=dy*0.5;b.vx+=dx*0.5;b.vy+=dy*0.5}}}
+  x.clearRect(0,0,W,H);
+  B.forEach(function(a){a.vx*=0.85;a.vy*=0.85;a.x+=a.vx;a.y+=a.vy;
+    a.x=Math.max(a.r,Math.min(W-a.r,a.x));a.y=Math.max(a.r,Math.min(H-a.r,a.y));
+    var up=a.p>=0,g=x.createRadialGradient(a.x,a.y,a.r*0.3,a.x,a.y,a.r);
+    g.addColorStop(0,"rgba(0,0,0,0.2)");g.addColorStop(1,up?"rgba(56,214,122,0.95)":"rgba(255,90,95,0.95)");
+    x.beginPath();x.arc(a.x,a.y,a.r,0,7);x.fillStyle=g;x.fill();
+    x.fillStyle="#fff";x.textAlign="center";x.textBaseline="middle";
+    var fs=Math.max(9,a.r*0.38);x.font="700 "+fs+"px system-ui,sans-serif";x.fillText(a.d.s.replace("-B",".B"),a.x,a.y-(a.r>26?fs*0.35:0));
+    if(a.r>26){x.font="600 "+(fs*0.7)+"px system-ui,sans-serif";x.fillText((up?"+":"")+a.p.toFixed(2).replace(".",",")+" %",a.x,a.y+fs*0.55)}
+  });
+  requestAnimationFrame(step);
+}
+function fmt(n){return n.toLocaleString("es-ES",{maximumFractionDigits:2})}
+cv.addEventListener("click",function(e){var r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top,hit=null;
+  B.forEach(function(a){if(Math.hypot(a.x-px,a.y-py)<a.r)hit=a});
+  if(!hit){tip.style.display="none";return}
+  var d=hit.d;tip.innerHTML="<b>"+d.s+"</b> · "+d.name+"<br>Precio: "+fmt(d.price)+" USD<br>15m "+f(d["15m"])+" · 1h "+f(d["1h"])+" · 1D "+f(d["1d"])+"<br>1S "+f(d["1w"])+" · 1M "+f(d["1m"]);tip.style.display="block"});
+function f(v){return v==null?"–":(v>=0?"+":"")+String(v).replace(".",",")+" %"}
+document.getElementById("tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+  [].forEach.call(this.children,function(c){c.classList.toggle("on",c===b)});K=b.dataset.k;build()});
+function load(){fetch("/api/quotes").then(function(r){return r.json()}).then(function(j){
+  D=j.data||[];if(!D.length)throw 0;
+  var t=Math.max.apply(null,D.map(function(d){return d.t||0}));
+  st.textContent=D.length+" acciones · último precio: "+new Date(t*1000).toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+" · se actualiza cada 5 min";build()})
+  .catch(function(){st.textContent="No se pudieron cargar los precios. Vuelve a intentarlo en unos minutos."})}
+size();addEventListener("resize",function(){size();build()});load();setInterval(load,300000);step();
+})();
+</script>
+</body></html>

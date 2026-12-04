@@ -1,0 +1,3677 @@
+{
+ "version": 2,
+ "heroVideo": "assets/wallblock-intro-es.mp4",
+ "headline": {
+  "label": "🚨 Fri Dec 4 · Wall Street slides as AI doubts hit the Nasdaq",
+  "label_es": "🚨 Vie 4 dic · Wall Street cae: las dudas sobre la IA golpean al Nasdaq",
+  "text": "• **AI doubts hit the Nasdaq**: at 16:08 European time the Nasdaq is −2.6% and chip stocks slump up to 9% after a report that OpenAI is missing its revenue targets (Google Finance, Trading Economics).\n• **US jobs fell by 6,000 in November** and unemployment slipped to 4.0%; yields eased and bets on Fed hikes were trimmed (Trading Economics).\n• **Trump signs the BAAJA** permitting overhaul; the Gaza stabilization force still has no deployment date.\n• **Bitcoin slides to about $51.1K, down almost 15% on the week,** and the Fear & Greed index reads 7: extreme fear.\n• **Tesla and SpaceX** cool hopes of an imminent merger, but talks go on.",
+  "text_es": "• **Las dudas sobre la IA golpean al Nasdaq**: a las 16:08, hora europea, el Nasdaq marca −2,6 % y los chips se hunden hasta un 9 % tras un informe de que OpenAI no cumple sus objetivos de ingresos (Google Finance, Trading Economics).\n• **El empleo de EE. UU. cayó en 6.000 puestos en noviembre** y el paro bajó al 4,0 %; los rendimientos se moderaron y se recortaron las apuestas por subidas de la Fed (Trading Economics).\n• **Trump firma la BAAJA**, la reforma de permisos; la fuerza de estabilización de Gaza sigue sin fecha de despliegue.\n• **Bitcoin cae hasta unos 51,1K $, casi un 15 % menos en la semana,** y el índice de Miedo y Codicia marca 7: miedo extremo.\n• **Tesla y SpaceX** enfrían las expectativas de una fusión inminente, pero las conversaciones siguen."
+ },
+ "index": [
+  {
+   "name": "S&P 500",
+   "value": "7,302.86 (Fri 16:09 CET)",
+   "pct": -1.39,
+   "link": "https://www.tradingview.com/symbols/SPX/",
+   "group": "Indices"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,124.35 (Fri 16:09 CET)",
+   "pct": -2.62,
+   "link": "https://www.tradingview.com/symbols/NASDAQ-IXIC/",
+   "group": "Indices"
+  },
+  {
+   "name": "Dow Jones",
+   "value": "51,124.32 (Fri 16:08 CET)",
+   "pct": -0.06,
+   "link": "https://www.tradingview.com/symbols/DJ-DJI/",
+   "group": "Indices"
+  },
+  {
+   "name": "Russell 2000",
+   "value": "2,786.14 (Fri 15:52 CET)",
+   "pct": 0.27,
+   "link": "https://www.tradingview.com/symbols/TVC-RUT/",
+   "group": "Indices"
+  },
+  {
+   "name": "STOXX 600",
+   "value": "658.50 (Fri 15:53 CET)",
+   "pct": 0.28,
+   "link": "https://www.tradingview.com/symbols/TVC-SXXP/",
+   "group": "Indices"
+  },
+  {
+   "name": "DAX",
+   "value": "25,971.30 (Fri 15:54 CET)",
+   "pct": 0.61,
+   "link": "https://www.tradingview.com/symbols/XETR-DAX/",
+   "group": "Indices"
+  },
+  {
+   "name": "Nikkei 225",
+   "value": "59,944.73 (Fri close)",
+   "pct": -2.7,
+   "link": "https://www.tradingview.com/symbols/TVC-NI225/",
+   "group": "Asia"
+  },
+  {
+   "name": "Hang Seng",
+   "value": "22,272.52 (Fri close)",
+   "pct": -1.17,
+   "link": "https://www.tradingview.com/symbols/TVC-HSI/",
+   "group": "Asia"
+  },
+  {
+   "name": "Kospi",
+   "value": "5,241.55 (Fri close)",
+   "pct": -5.01,
+   "link": "https://www.tradingview.com/symbols/KRX-KOSPI/",
+   "group": "Asia"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$51,136 (Fri 16:08 CET, Google Finance)",
+   "pct": -3.08,
+   "link": "https://www.tradingview.com/symbols/BTCUSD/",
+   "group": "Crypto"
+  },
+  {
+   "name": "Ether",
+   "value": "$1,560 (Fri 16:07 CET, Google Finance)",
+   "pct": -3.23,
+   "link": "https://www.tradingview.com/symbols/ETHUSD/",
+   "group": "Crypto"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,726.18 (spot, Fri, Trading Economics)",
+   "pct": -0.21,
+   "link": "https://www.tradingview.com/symbols/XAUUSD/",
+   "group": "Commodities"
+  },
+  {
+   "name": "Brent",
+   "value": "$90.91 (Fri, Trading Economics)",
+   "pct": -2.19,
+   "link": "https://www.tradingview.com/symbols/UKOIL/",
+   "group": "Commodities"
+  },
+  {
+   "name": "WTI Oil",
+   "value": "$82.46 (Fri, Trading Economics)",
+   "pct": -2.25,
+   "link": "https://www.tradingview.com/symbols/USOIL/",
+   "group": "Commodities"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$138.12 (Fri 16:08 CET)",
+   "pct": -8.27,
+   "link": "https://www.tradingview.com/symbols/NASDAQ-NVDA/",
+   "group": "Stocks"
+  },
+  {
+   "name": "AMD",
+   "value": "$444.20 (Fri 16:09 CET)",
+   "pct": -9.43,
+   "link": "https://www.tradingview.com/symbols/NASDAQ-AMD/",
+   "group": "Stocks"
+  },
+  {
+   "name": "Anthropic (ANT)",
+   "value": "$111.83 (Fri 16:09 CET)",
+   "pct": -7.61,
+   "link": "https://www.tradingview.com/symbols/NASDAQ-ANT/",
+   "group": "Stocks"
+  }
+ ],
+ "links": [
+  {
+   "label": "Wall Street Bubbles",
+   "url": "bubbles.html",
+   "label_es": "Wall Street Bubbles (burbujas)"
+  },
+  {
+   "label": "Finviz heat map",
+   "url": "https://finviz.com/map.ashx",
+   "label_es": "Mapa de calor Finviz",
+   "label_fr": "Carte thermique Finviz",
+   "label_it": "Mappa di calore Finviz",
+   "label_pt": "Mapa de calor Finviz",
+   "label_zh": "Finviz 热力图"
+  },
+  {
+   "label": "TradingView heat map",
+   "url": "https://www.tradingview.com/heatmap/stock/",
+   "label_es": "Mapa de calor TradingView",
+   "label_fr": "Carte thermique TradingView",
+   "label_it": "Mappa di calore TradingView",
+   "label_pt": "Mapa de calor TradingView",
+   "label_zh": "TradingView 热力图"
+  },
+  {
+   "label": "Cointelegraph news",
+   "url": "https://cointelegraph.com/",
+   "label_es": "Noticias Cointelegraph",
+   "label_fr": "Actualités Cointelegraph",
+   "label_it": "Notizie Cointelegraph",
+   "label_pt": "Notícias Cointelegraph",
+   "label_zh": "Cointelegraph 新闻"
+  },
+  {
+   "label": "Crypto prices",
+   "url": "https://www.tradingview.com/markets/cryptocurrencies/prices-all/",
+   "label_es": "Precios cripto",
+   "label_fr": "Prix des cryptos",
+   "label_it": "Prezzi cripto",
+   "label_pt": "Preços cripto",
+   "label_zh": "加密货币价格"
+  },
+  {
+   "label": "Finviz calendar",
+   "url": "https://finviz.com/calendar.ashx",
+   "label_es": "Calendario Finviz",
+   "label_fr": "Calendrier Finviz",
+   "label_it": "Calendario Finviz",
+   "label_pt": "Calendário Finviz",
+   "label_zh": "Finviz 日历"
+  }
+ ],
+ "news": [
+  {
+   "cat": "Wall Street",
+   "meta": "Dec 4, 2026 · updated 16:17 European time · Trading Economics, Google Finance, StockAnalysis (citing Bloomberg)",
+   "title": "AI fears hit the Nasdaq: chip stocks slump up to 9% as a report says OpenAI is missing its revenue targets",
+   "title_es": "El miedo a la IA golpea al Nasdaq: los chips se hunden hasta un 9 % tras un informe según el cual OpenAI no cumple sus objetivos de ingresos",
+   "text": "Wall Street opened lower on Friday and the losses deepened during the morning after reports that OpenAI's annualized revenue stopped growing toward the end of the year, trailing its internal targets for the fourth quarter, reignited fears that the huge spending on AI will not pay off (Trading Economics). At 16:08 European time (10:08 am ET), Google Finance showed the S&P 500 at 7,303 (−1.4%), the Nasdaq Composite at 24,124 (−2.6%) and the Dow Jones at 51,124 (−0.1%), as money moved into traditional sectors. Trading Economics reported Micron, AMD, Arm and SpaceX slumping by as much as 8% and Nvidia sinking 7% after delaying its 10-Q filing. Google Finance quotes at the same time show Nvidia −8.3%, AMD −9.4%, Broadcom −8.5%, Micron −6.5% and Microsoft −2.4%, against gains for Meta +0.3%, Eli Lilly +1.4%, Mastercard +1.1%, Visa +0.8% and Walmart +1.7%. Asia fell first: the Kospi lost 5.0%, the Nikkei 2.7% and the Hang Seng 1.2% (Google Finance). Oil dropped, with Brent down 2.2% to $90.91 a barrel and WTI down 2.2% to $82.46, while gold slipped 0.2% to about $3,726 an ounce (Trading Economics). The US 10-year yield eased to 5.02% after November's unexpected drop in payrolls, which trimmed bets on several Fed rate hikes next year (Trading Economics). Anthropic, reportedly on track to join the Nasdaq 100 on December 21 (Bloomberg, via StockAnalysis; Nasdaq had not confirmed the date in the reports we found), traded −7.6% at about $111.8 after the open. Prices move during the session; updated at 16:17 European time.",
+   "text_es": "Wall Street abrió a la baja el viernes y las pérdidas se profundizaron durante la mañana después de que varios informes señalaran que los ingresos anualizados de OpenAI dejaron de crecer hacia final de año y quedan por debajo de sus objetivos internos del cuarto trimestre, lo que reavivó el temor a que el enorme gasto en IA no dé resultados (Trading Economics). A las 16:08 hora europea (10:08 am ET), Google Finance mostraba al S&P 500 en 7.303 puntos (−1,4 %), al Nasdaq Composite en 24.124 (−2,6 %) y al Dow Jones en 51.124 (−0,1 %), con dinero que pasa a sectores tradicionales. Según Trading Economics, Micron, AMD, Arm y SpaceX se hundían hasta un 8 % y Nvidia cedía un 7 % tras retrasar la presentación de su informe 10-Q. Las cotizaciones de Google Finance a esa misma hora muestran a Nvidia con −8,3 %, AMD −9,4 %, Broadcom −8,5 %, Micron −6,5 % y Microsoft −2,4 %, frente a las subidas de Meta (+0,3 %), Eli Lilly (+1,4 %), Mastercard (+1,1 %), Visa (+0,8 %) y Walmart (+1,7 %). Asia cayó primero: el Kospi perdió un 5,0 %, el Nikkei un 2,7 % y el Hang Seng un 1,2 % (Google Finance). El petróleo se desplomó: el Brent bajaba un 2,2 % hasta 90,91 dólares el barril y el WTI un 2,2 % hasta 82,46, mientras que el oro cedía un 0,2 %, hasta unos 3.726 dólares la onza (Trading Economics). El bono a 10 años de EE. UU. bajó al 5,02 % tras la caída inesperada del empleo de noviembre, que recortó las apuestas por varias subidas de tipos de la Fed el próximo año (Trading Economics). Anthropic, que según Bloomberg (vía StockAnalysis) entraría en el Nasdaq 100 el 21 de diciembre (Nasdaq no había confirmado la fecha en los informes que hemos encontrado), cotizaba con −7,6 %, en torno a 111,8 dólares, tras la apertura. Los precios se mueven durante la sesión; actualizado a las 16:17, hora europea.",
+   "url": "https://tradingeconomics.com/united-states/stock-market",
+   "image": "fotos/n/wallst-banderas.webp",
+   "image_alt": "Wall Street street sign and American flags",
+   "meta_es": "4 dic 2026 · actualizado a las 16:17, hora europea · Trading Economics, Google Finance, StockAnalysis (cita a Bloomberg)"
+  },
+  {
+   "cat": "Macro",
+   "meta": "Dec 4, 2026 · 14:30 European time release · Trading Economics, Unusual Whales, CryptoBriefing, IndexBox",
+   "title": "US payrolls fell by 6,000 in November, short of forecasts of about 80,000; unemployment rate at 4.0%",
+   "title_es": "El empleo de EE. UU. cayó en 6.000 puestos en noviembre, frente a unos 80.000 previstos; el paro, en el 4,0 %",
+   "text": "Employers cut 6,000 jobs in November, far short of the roughly 80,000 economists expected, and the unemployment rate stood at 4.0%, according to the US Labor Department's report released at 8:30 am ET (14:30 European time). Earlier previews had pointed to 86,000 to 90,000 new jobs and 4.1% unemployment. It is the last major data release before the Fed meeting of December 8-9, where markets widely expect a rate hike; a weaker labor market adds a new variable for the central bank. Futures were already lower before the release after a report that OpenAI is missing its revenue targets. Trading Economics shows the same figures: payrolls down 6 thousand in November and the unemployment rate at 4.0%, from 4.1% in October.",
+   "text_es": "Las empresas de EE. UU. recortaron 6.000 empleos en noviembre, muy lejos de los unos 80.000 que esperaban los economistas, y la tasa de paro se situó en el 4,0 %, según el informe del Departamento de Trabajo publicado a las 8:30 ET (14:30 hora europea). Los avances previos apuntaban a entre 86.000 y 90.000 empleos nuevos y un paro del 4,1 %. Es el último dato importante antes de la reunión de la Fed del 8 y 9 de diciembre, en la que el mercado descuenta de forma generalizada una subida de tipos; un mercado laboral más débil añade una variable nueva para el banco central. Los futuros ya caían antes del dato tras el informe de que OpenAI incumple sus objetivos de ingresos. Trading Economics recoge las mismas cifras: el empleo cayó en 6.000 puestos en noviembre y el paro bajó al 4,0 %, desde el 4,1 % de octubre.",
+   "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+   "image": "fotos/n/mercado-traje-grafico.webp",
+   "image_alt": "Man in a suit pointing at market charts",
+   "meta_es": "4 dic 2026 · publicado a las 14:30, hora europea · Trading Economics, Unusual Whales, CryptoBriefing, IndexBox"
+  },
+  {
+   "cat": "US Politics",
+   "meta": "Dec 4, 2026 · Bloomberg Government, EDF, Congressional Research Service, Star-Advertiser",
+   "title": "Trump signs the BAAJA permitting overhaul, while the Board of Peace's Gaza force still awaits its deployment",
+   "title_es": "Trump firma la reforma de permisos BAAJA, mientras la fuerza de la Junta de Paz para Gaza sigue sin fecha de despliegue",
+   "text": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act (BAAJA), a sweeping permitting overhaul meant to speed up approvals for energy, electric transmission and other infrastructure projects (Bloomberg Government, EDF). The House passed the bill on December 1, sending it to the president. According to the Congressional Research Service, it makes the most substantial changes to the National Environmental Policy Act since 1969 and also amends the Clean Water Act and the Endangered Species Act. Supporters say it will speed up construction; environmental groups such as Earthjustice and EDF argue it puts speed ahead of review and will raise energy costs and pollution. On geopolitics, Israel approved on November 29 a limited initial deployment of the international stabilization force backed by Trump's Board of Peace in Gaza, but neither side has said when troops will enter or how many (Star-Advertiser).",
+   "text_es": "El presidente Donald Trump ha firmado la Ley Bipartidista de Asequibilidad y Empleo de EE. UU. (BAAJA, por sus siglas en inglés), una amplia reforma de los permisos pensada para acelerar las aprobaciones de proyectos de energía, transmisión eléctrica y otras infraestructuras (Bloomberg Government, EDF). La Cámara de Representantes aprobó el texto el 1 de diciembre y lo envió al presidente. Según el Servicio de Investigación del Congreso, introduce los cambios más profundos en la Ley de Política Ambiental Nacional (NEPA) desde 1969 y también modifica la Ley de Agua Limpia y la Ley de Especies en Peligro. Sus defensores dicen que acelerará la construcción; grupos ecologistas como Earthjustice y EDF sostienen que antepone la rapidez a la revisión y que encarecerá la energía y aumentará la contaminación. En geopolítica, Israel aprobó el 29 de noviembre un despliegue inicial limitado de la fuerza internacional de estabilización respaldada por la Junta de Paz de Trump en Gaza, pero ninguna de las partes ha dicho cuándo entrarán las tropas ni cuántas serán (Star-Advertiser).",
+   "url": "https://news.bgov.com/environment-and-energy/house-passes-landmark-permitting-overhaul-sending-bill-to-trump",
+   "image": "fotos/n/mapa-geopolitica.webp",
+   "image_alt": "World map with chess pieces, geopolitics"
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Dec 4, 2026 · prices at 16:08 European time (Google Finance, CoinGecko); weekly chart at 16:14 European time · TradingView (WallBlock weekly chart), Crypto Rover (X), Cointelegraph, NSA, Reuters",
+   "title": "Bitcoin slides to about $51,100, down almost 15% on the week, as quantum-security worries add to the nervousness",
+   "title_es": "Bitcoin cae hasta unos 51.100 dólares, casi un 15 % en la semana, mientras las dudas sobre la seguridad cuántica aumentan el nerviosismo",
+   "text": "Bitcoin trades at $51,136 (−3.1% on the day) at 16:08 European time, December 4, according to Google Finance. Our weekly BTC/USD chart (Coinbase, TradingView, 15:14 UTC) shows the candle still open at $51,142.40, down $8,796.40 or 14.68% on the week: it opened at $59,938.79, reached a high of $61,437.66 and a low of $50,001.00, below the $55,251 low Reuters cited on Thursday, and it closes in about two days. At that price Bitcoin sits about 59% under its 2025 high of roughly $125,000, which the chart labels 'top last bull market' (read from the chart). The weekly MACD is at −3,286.65, below its signal line at −586.17, and the histogram reads −2,700.48, which points to negative momentum. Analyst account Crypto Rover said on X that Bitcoin has just fallen below its realized price (the average price at which all existing coins last moved on-chain) for the first time since 2022. Cointelegraph put that level at about $53,200 on November 25, so Bitcoin at $51,136 is trading below it; we did not find a same-day confirmation of the exact level, which moves slowly, and some analysts watch it as a possible floor, which is not a guarantee. The chart also draws a rising trendline through the 2017, 2021 and 2025 highs and a 'target next bull market' line at $176,728.69, about 3.5 times today's price, near where the line reaches 2028 (marked 'La mata ciclos' on the chart). It is a level drawn on our chart, not a forecast. Ether is at $1,560 (−3.2% on the day) and Solana at $64.68 (−2.3% on the day, CoinGecko). Worries about quantum security have added to the nervousness since the NSA urged an immediate move to post-quantum cryptography on December 2 and eight big tech companies backed it; analysts say crypto assets remain secure. Technical reading of WallBlock News charts; it is not investment advice.",
+   "text_es": "Bitcoin cotiza a 51.136 dólares (−3,1 % en el día) a las 16:08, hora europea, del 4 de diciembre, según Google Finance. Nuestro gráfico semanal BTC/USD (Coinbase, TradingView, 15:14 UTC) muestra la vela aún abierta en 51.142,40 dólares, 8.796,40 dólares o un 14,68 % menos en la semana: abrió en 59.938,79, llegó a un máximo de 61.437,66 y a un mínimo de 50.001,00, por debajo del mínimo de 55.251 dólares que citó Reuters el jueves, y cierra en unos dos días. A ese precio, Bitcoin queda un 59 % por debajo de su máximo de 2025, de unos 125.000 dólares, que el gráfico marca como 'top last bull market' (leído en el gráfico). El MACD semanal está en −3.286,65, por debajo de su línea de señal en −586,17, y el histograma marca −2.700,48, lo que apunta a un impulso negativo. La cuenta de análisis Crypto Rover dijo en X que Bitcoin acaba de caer por debajo de su precio realizado (el precio medio al que se movieron por última vez todas las monedas existentes en la cadena) por primera vez desde 2022. Cointelegraph situaba ese nivel en unos 53.200 dólares el 25 de noviembre, así que Bitcoin, a 51.136 dólares, cotiza por debajo; no hemos encontrado una confirmación del mismo día del nivel exacto, que se mueve despacio, y algunos analistas lo vigilan como posible suelo, algo que no está garantizado. El gráfico dibuja además una línea de tendencia ascendente que pasa por los máximos de 2017, 2021 y 2025 y una línea de 'target next bull market' en 176.728,69 dólares, unas 3,5 veces el precio actual, cerca de donde la línea llega a 2028 (marcado como 'La mata ciclos' en el gráfico). Es un nivel dibujado en nuestro gráfico, no una previsión. Ether está en 1.560 dólares (−3,2 % en el día) y Solana en 64,68 dólares (−2,3 % en el día, CoinGecko). La preocupación por la seguridad cuántica ha aumentado el nerviosismo desde que la NSA pidió el 2 de diciembre pasar de inmediato a la criptografía poscuántica y ocho grandes tecnológicas la respaldaron; los analistas dicen que los criptoactivos siguen siendo seguros. Lectura técnica de los gráficos de WallBlock News; no es asesoramiento de inversión.",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "image": "fotos/n/2026-12-04-btc-semanal-tradingview.webp",
+   "image_alt": "Bitcoin weekly chart: price near $52,000, far below the 2025 high, with the MACD below zero (chart read earlier today)",
+   "image_credit": "Chart: WallBlock News on TradingView",
+   "meta_es": "4 dic 2026 · precios a las 16:08, hora europea (Google Finance, CoinGecko); gráfico semanal a las 16:14 hora europea · TradingView (gráfico semanal de WallBlock), Crypto Rover (X), Cointelegraph, NSA, Reuters"
+  },
+  {
+   "cat": "Crypto",
+   "meta": "Dec 4, 2026 · prices at 16:08 European time (Google Finance, CoinGecko); charts at 14:48 European time · TradingView (WallBlock weekly charts)",
+   "title": "Altcoins fall less than Bitcoin this week, but weekly momentum turns down on Hyperliquid, Ether, Solana and XRP",
+   "title_es": "Las altcoins caen menos que Bitcoin esta semana, pero el impulso semanal se gira a la baja en Hyperliquid, Ether, Solana y XRP",
+   "text": "Live prices at 16:08 European time (Google Finance for Ether, CoinGecko for the rest, 24-hour change): Ether $1,560.46 (−3.2%), Solana $64.68 (−2.3%), XRP $0.810 (−7.5%, market capitalization $51.44 billion) and Hyperliquid (HYPE) $62.67 (−1.1%). On the weekly charts (read at 13:48 to 13:56 UTC, December 4, candles still open), Hyperliquid was at 64.13 USDT on KuCoin, down 2.72% on the week, with a range of 57.11 to 72.17; Ether at $1,585.86 (-4.17%), Solana at $65.97 (-7.51%) and XRP's market capitalization at $52.58 billion (-11.82%). Bitcoin was down 12.85% over the same period. Ether is about 68% below its 2025 high, near $5,000 on the chart, with the long-term support drawn at $818.85, close to the 2022 lows. Solana is about 78% below the $295.96 high marked on the chart and sits on the rising trendline drawn from its 2023 lows. Hyperliquid is about a third below its peak near 96, and XRP's market value is about 75% below its 2025 peak of roughly $215 billion (both read from the charts). On all four charts the weekly MACD is under its signal line and its histogram is negative, which points to weaker momentum. The candles are still open and close in about two days. Technical reading of WallBlock News charts; it is not investment advice.",
+   "text_es": "Precios en directo a las 16:08, hora europea (Google Finance para Ether, CoinGecko para el resto, variación en 24 horas): Ether 1.560,46 dólares (−3,2 %), Solana 64,68 (−2,3 %), XRP 0,810 (−7,5 %, capitalización de 51,44 mil millones de dólares) e Hyperliquid (HYPE) 62,67 (−1,1 %). En los gráficos semanales (leídos entre las 13:48 y las 13:56 UTC del 4 de diciembre, con las velas aún abiertas), Hyperliquid estaba en 64,13 USDT en KuCoin, un 2,72 % menos en la semana, con un rango de 57,11 a 72,17; Ether en 1.585,86 dólares (−4,17 %), Solana en 65,97 (−7,51 %) y la capitalización de XRP en 52.580 millones de dólares (−11,82 %). Bitcoin cedía un 12,85 % en el mismo periodo. Ether está cerca de un 68 % por debajo de su máximo de 2025, de unos 5.000 dólares en el gráfico, con el soporte a largo plazo trazado en 818,85, cerca de los mínimos de 2022. Solana está un 78 % por debajo del máximo de 295,96 marcado en el gráfico y se apoya en la línea de tendencia ascendente trazada desde sus mínimos de 2023. Hyperliquid está un tercio por debajo de su máximo, cerca de 96, y el valor de mercado de XRP está un 75 % por debajo de su máximo de 2025, de unos 215.000 millones de dólares (ambos leídos en los gráficos). En los cuatro gráficos el MACD semanal está por debajo de su línea de señal y su histograma es negativo, lo que apunta a un impulso más débil. Las velas siguen abiertas y cierran en unos dos días. Lectura técnica de los gráficos de WallBlock News; no es asesoramiento de inversión.",
+   "image": "fotos/n/2026-12-04-altcoins-semanal.webp",
+   "image_alt": "Weekly charts of Ether, Solana, Hyperliquid and XRP, all down on the week",
+   "image_credit": "Chart: WallBlock News on TradingView",
+   "meta_es": "4 dic 2026 · precios a las 16:08, hora europea (Google Finance, CoinGecko); gráficos a las 14:48 hora europea · TradingView (gráficos semanales de WallBlock)"
+  },
+  {
+   "cat": "Companies",
+   "meta": "Dec 4, 2026 · prices at 16:08 European time (Google Finance) · CNBC, Yahoo Finance, TechCrunch, Electrek, TradingView (WallBlock charts)",
+   "title": "Tesla and SpaceX cool hopes of an imminent mega-merger, but talks go on: Tesla's chair says no deal has been reached",
+   "title_es": "Tesla y SpaceX enfrían las expectativas de una megafusión inminente, pero las negociaciones siguen: la presidenta de Tesla dice que no hay acuerdo",
+   "text": "Tesla chair Robyn Denholm told shareholders at the annual meeting on December 3 that the company has not reached an agreement with SpaceX and cannot guarantee it will (CNBC, Yahoo Finance). The talks are real, though: on SpaceX's October 20 earnings call, Elon Musk said both boards had set up special committees of independent directors to study a combination, and that he stays out of the negotiation as a conflicted party (TechCrunch). Denholm chairs Tesla's committee, which is weighing an all-stock deal with SpaceX (WSJ). SpaceX listed in June, after combining with xAI. Any deal would need the approval of both committees and boards and a majority of all outstanding Tesla shares. Media reports put the combined value of the two companies at around $3.5 trillion, an estimate and not a deal price. Both stocks closed Thursday higher (on the weekly chart Tesla at $424.76, +6.19%, and SpaceX, Nasdaq: SPCX, at $138.74, +3.86%), but Friday's tech sell-off hit them: at 16:08 European time Google Finance shows Tesla at $410.91 (−3.3%) and SpaceX at $131.74 (−5.0%), about 42% below the $226 high of its first weeks after its debut. Proxy advisers ISS and Glass Lewis had recommended voting against Denholm's re-election. Technical reading of WallBlock News charts; it is not investment advice.",
+   "text_es": "La presidenta de Tesla, Robyn Denholm, dijo a los accionistas en la junta del 3 de diciembre que la compañía no ha alcanzado un acuerdo con SpaceX y que no puede garantizar que lo logre (CNBC, Yahoo Finance). Pero las conversaciones son reales: en la presentación de resultados de SpaceX del 20 de octubre, Elon Musk dijo que los dos consejos habían creado comités especiales de consejeros independientes para estudiar una combinación y que él se mantiene al margen de la negociación por tener un conflicto de intereses (TechCrunch). Denholm preside el comité de Tesla, que estudia un acuerdo íntegramente en acciones con SpaceX (WSJ). SpaceX salió a bolsa en junio, tras integrarse con xAI. Cualquier acuerdo necesitaría la aprobación de ambos comités y consejos y el voto a favor de la mayoría de todas las acciones de Tesla. Según medios, el valor conjunto de las dos compañías rondaría los 3,5 billones de dólares, una estimación y no un precio de la operación. Ambas acciones cerraron el jueves al alza (en el gráfico semanal, Tesla a 424,76 dólares, +6,19 %, y SpaceX, Nasdaq: SPCX, a 138,74, +3,86 %), pero la venta de tecnológicas del viernes las ha golpeado: a las 16:08, hora europea, Google Finance muestra a Tesla en 410,91 dólares (−3,3 %) y a SpaceX en 131,74 (−5,0 %), cerca de un 42 % por debajo del máximo de 226 dólares de sus primeras semanas tras el debut. Los asesores de voto ISS y Glass Lewis habían recomendado votar contra la reelección de Denholm. Lectura técnica de gráficos de WallBlock News; no es asesoramiento de inversión.",
+   "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
+   "image": "fotos/n/2026-12-04-tesla-spacex-semanal.webp",
+   "image_alt": "Weekly charts of Tesla and SpaceX, both up on the week",
+   "image_credit": "Chart: WallBlock News on TradingView",
+   "meta_es": "4 dic 2026 · precios a las 16:08, hora europea (Google Finance) · CNBC, Yahoo Finance, TechCrunch, Electrek, TradingView (gráficos de WallBlock)"
+  }
+ ],
+ "videos": [
+  {
+   "title": "WallBlock News intro · Breaking News",
+   "text": "Our original intro with a centered “Breaking News · WallBlock News” banner on the world map and the WallBlock logo on the phone.",
+   "url": "assets/breaking-news-v3.mp4",
+   "title_es": "Intro de WallBlock News · Breaking News",
+   "text_es": "Nuestra intro original con el rótulo «Breaking News · WallBlock News» sobre el mapa del mundo.",
+   "title_fr": "Intro WallBlock News · Breaking News",
+   "text_fr": "Notre intro originale avec la bannière centrée « Breaking News · WallBlock News » sur la carte du monde et le logo WallBlock sur le téléphone.",
+   "title_it": "Intro WallBlock News · Breaking News",
+   "text_it": "La nostra intro originale con il banner centrato «Breaking News · WallBlock News» sulla mappa del mondo e il logo WallBlock sul telefono.",
+   "title_pt": "Intro WallBlock News · Breaking News",
+   "text_pt": "A nossa intro original com a faixa centrada «Breaking News · WallBlock News» sobre o mapa-mundo e o logótipo WallBlock no telemóvel.",
+   "title_zh": "WallBlock News 片头 · 突发新闻",
+   "text_zh": "我们的原创片头：世界地图上居中的“Breaking News · WallBlock News”横幅，手机上显示 WallBlock 标志。",
+   "pin": true
+  },
+  {
+   "title": "WallBlock News · Meet the team",
+   "text": "Wallie, Bullish and Bearish in the WallBlock News studio.",
+   "title_es": "WallBlock News · Conoce al equipo",
+   "text_es": "Wallie, Bullish y Bearish en el estudio de WallBlock News.",
+   "title_fr": "WallBlock News · Découvrez l’équipe",
+   "text_fr": "Wallie, Bullish et Bearish dans le studio de WallBlock News.",
+   "title_it": "WallBlock News · Conosci il team",
+   "text_it": "Wallie, Bullish e Bearish nello studio di WallBlock News.",
+   "title_pt": "WallBlock News · Conheça a equipa",
+   "text_pt": "Wallie, Bullish e Bearish no estúdio da WallBlock News.",
+   "title_zh": "WallBlock News · 认识团队",
+   "text_zh": "Wallie、Bullish 和 Bearish 在 WallBlock News 演播室。",
+   "url": "assets/wallblock-equipo.mp4",
+   "portrait": true
+  }
+ ],
+ "cal": [
+  {
+   "date": "2026-11-06",
+   "time": "8:30 ET",
+   "title": "US jobs report (October)",
+   "text": "Result: +165,000 jobs (forecast about 59,000-65,000), unemployment 4.1%, wages +0.4% m/m. Next report: Dec 4.",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (octubre)",
+   "text_es": "Resultado: +165.000 empleos (previsión 59.000-65.000), paro 4,1 %, salarios +0,4 % mensual. Próximo informe: 4 de diciembre.",
+   "title_fr": "Rapport sur l’emploi US (octobre)",
+   "text_fr": "Résultat : +165 000 emplois (prévision environ 59 000-65 000), chômage 4,1 %, salaires +0,4 % sur un mois. Prochain rapport : 4 déc.",
+   "title_it": "Rapporto sul lavoro USA (ottobre)",
+   "text_it": "Risultato: +165.000 posti (previsione circa 59.000-65.000), disoccupazione 4,1%, salari +0,4% m/m. Prossimo rapporto: 4 dic.",
+   "title_pt": "Relatório de emprego dos EUA (outubro)",
+   "text_pt": "Resultado: +165.000 empregos (previsão cerca de 59.000-65.000), desemprego 4,1%, salários +0,4% m/m. Próximo relatório: 4 dez.",
+   "title_zh": "美国就业报告（10 月）",
+   "text_zh": "结果：新增 16.5 万个就业岗位（预期约 5.9 万至 6.5 万），失业率 4.1%，工资环比 +0.4%。下次报告：12 月 4 日。"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "After close",
+   "title": "Hawaiian Electric earnings",
+   "text": "Quarterly results after the bell (Earnings Whispers).",
+   "type": "Earnings",
+   "imp": "low",
+   "title_es": "Resultados de Hawaiian Electric",
+   "text_es": "Resultados trimestrales tras el cierre (Earnings Whispers).",
+   "title_fr": "Résultats de Hawaiian Electric",
+   "text_fr": "Résultats trimestriels après la clôture (Earnings Whispers).",
+   "title_it": "Trimestrale di Hawaiian Electric",
+   "text_it": "Risultati trimestrali dopo la chiusura (Earnings Whispers).",
+   "title_pt": "Resultados da Hawaiian Electric",
+   "text_pt": "Resultados trimestrais após o fecho (Earnings Whispers).",
+   "title_zh": "Hawaiian Electric 财报",
+   "text_zh": "收盘后发布季度业绩（Earnings Whispers）。"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "After close",
+   "title": "Biglari Holdings earnings",
+   "text": "Quarterly results after the bell (Earnings Whispers).",
+   "type": "Earnings",
+   "imp": "low",
+   "title_es": "Resultados de Biglari Holdings",
+   "text_es": "Resultados trimestrales tras el cierre (Earnings Whispers).",
+   "title_fr": "Résultats de Biglari Holdings",
+   "text_fr": "Résultats trimestriels après la clôture (Earnings Whispers).",
+   "title_it": "Trimestrale di Biglari Holdings",
+   "text_it": "Risultati trimestrali dopo la chiusura (Earnings Whispers).",
+   "title_pt": "Resultados da Biglari Holdings",
+   "text_pt": "Resultados trimestrais após o fecho (Earnings Whispers).",
+   "title_zh": "Biglari Holdings 财报",
+   "text_zh": "收盘后发布季度业绩（Earnings Whispers）。"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "After close",
+   "title": "Constellation Software earnings",
+   "text": "Expected, not yet confirmed (Earnings Whispers).",
+   "type": "Earnings",
+   "imp": "low",
+   "title_es": "Resultados de Constellation Software",
+   "text_es": "Previsto, aún sin confirmar (Earnings Whispers).",
+   "title_fr": "Résultats de Constellation Software",
+   "text_fr": "Attendu, pas encore confirmé (Earnings Whispers).",
+   "title_it": "Trimestrale di Constellation Software",
+   "text_it": "Prevista, non ancora confermata (Earnings Whispers).",
+   "title_pt": "Resultados da Constellation Software",
+   "text_pt": "Previsto, ainda não confirmado (Earnings Whispers).",
+   "title_zh": "Constellation Software 财报",
+   "text_zh": "预计发布，尚未确认（Earnings Whispers）。"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "All day",
+   "title": "Moderna, Humana, Oklo earnings",
+   "text": "Reports scheduled for Friday (per TipRanks).",
+   "type": "Earnings",
+   "imp": "low",
+   "title_es": "Resultados de Moderna, Humana, Oklo",
+   "text_es": "Presentan el viernes (según TipRanks).",
+   "title_fr": "Résultats de Moderna, Humana, Oklo",
+   "text_fr": "Publications prévues vendredi (selon TipRanks).",
+   "title_it": "Trimestrali di Moderna, Humana, Oklo",
+   "text_it": "Pubblicazioni previste per venerdì (secondo TipRanks).",
+   "title_pt": "Resultados da Moderna, Humana, Oklo",
+   "text_pt": "Apresentações previstas para sexta-feira (segundo a TipRanks).",
+   "title_zh": "Moderna、Humana、Oklo 财报",
+   "text_zh": "定于周五发布（据 TipRanks）。"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "high",
+   "title": "Take-Two earnings",
+   "title_es": "Resultados de Take-Two",
+   "title_fr": "Résultats de Take-Two",
+   "title_it": "Trimestrale di Take-Two",
+   "title_pt": "Resultados da Take-Two",
+   "title_zh": "Take-Two财报",
+   "text": "Call at 4:30 pm ET, ten days before GTA VI’s launch.",
+   "text_es": "Conferencia a las 4:30 pm ET, diez días antes del lanzamiento de GTA VI.",
+   "text_fr": "Conférence à 16:30 ET, dix jours avant la sortie de GTA VI.",
+   "text_it": "Call alle 16:30 ET, dieci giorni prima del lancio di GTA VI.",
+   "text_pt": "Conferência às 16:30 ET, dez dias antes do lançamento de GTA VI.",
+   "text_zh": "电话会议美东时间下午4:30，距《GTA VI》发售十天。"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Skydance earnings",
+   "title_es": "Resultados de Skydance",
+   "title_fr": "Résultats de Skydance",
+   "title_it": "Trimestrale di Skydance",
+   "title_pt": "Resultados da Skydance",
+   "title_zh": "Skydance财报",
+   "text": "Webcast at 5:00 pm ET; first report since buying Warner Bros. Discovery.",
+   "text_es": "Webcast a las 5:00 pm ET; primeras cuentas tras comprar Warner Bros. Discovery.",
+   "text_fr": "Webcast à 17:00 ET ; premiers résultats depuis le rachat de Warner Bros. Discovery.",
+   "text_it": "Webcast alle 17:00 ET; primi conti dopo l’acquisto di Warner Bros. Discovery.",
+   "text_pt": "Webcast às 17:00 ET; primeiros resultados após comprar a Warner Bros. Discovery.",
+   "text_zh": "美东时间下午5:00网络直播；收购华纳兄弟探索后的首份财报。"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Trade Desk, Occidental, Rocket Lab, AST SpaceMobile earnings",
+   "title_es": "Resultados de Trade Desk, Occidental, Rocket Lab y AST SpaceMobile",
+   "title_fr": "Résultats de Trade Desk, Occidental, Rocket Lab, AST SpaceMobile",
+   "title_it": "Trimestrali di Trade Desk, Occidental, Rocket Lab, AST SpaceMobile",
+   "title_pt": "Resultados de Trade Desk, Occidental, Rocket Lab, AST SpaceMobile",
+   "title_zh": "Trade Desk、西方石油、Rocket Lab、AST SpaceMobile财报",
+   "text": "Third-quarter results after the US close.",
+   "text_es": "Resultados del tercer trimestre tras el cierre de EE. UU.",
+   "text_fr": "Résultats du troisième trimestre après la clôture américaine.",
+   "text_it": "Risultati del terzo trimestre dopo la chiusura USA.",
+   "text_pt": "Resultados do terceiro trimestre após o fecho dos EUA.",
+   "text_zh": "美股收盘后公布第三季度业绩。"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "Before open",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Constellation Energy earnings (Q3)",
+   "title_es": "Resultados de Constellation Energy (T3)",
+   "title_fr": "Résultats de Constellation Energy (T3)",
+   "title_it": "Risultati di Constellation Energy (T3)",
+   "title_pt": "Resultados da Constellation Energy (T3)",
+   "title_zh": "Constellation Energy 财报（第三季度）",
+   "text": "Before the US open. After the close: Occidental Petroleum, Lucid and AST SpaceMobile.",
+   "text_es": "Antes de la apertura de EE. UU. Tras el cierre: Occidental Petroleum, Lucid y AST SpaceMobile.",
+   "text_fr": "Avant l’ouverture américaine. Après la clôture : Occidental Petroleum, Lucid et AST SpaceMobile.",
+   "text_it": "Prima dell’apertura USA. Dopo la chiusura: Occidental Petroleum, Lucid e AST SpaceMobile.",
+   "text_pt": "Antes da abertura dos EUA. Após o fecho: Occidental Petroleum, Lucid e AST SpaceMobile.",
+   "text_zh": "美股开盘前公布。收盘后：西方石油、Lucid 和 AST SpaceMobile。"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "1:00 pm ET",
+   "text": "",
+   "type": "Other",
+   "imp": "medium",
+   "title": "US 10-year Treasury auction ($42B)",
+   "title_es": "Subasta del bono a 10 años de EE. UU. (42.000 M$)",
+   "title_fr": "Adjudication du Trésor US à 10 ans (42 Md$)",
+   "title_it": "Asta del Treasury USA a 10 anni (42 mld $)",
+   "title_pt": "Leilão de Treasuries a 10 anos dos EUA (42 mil M$)",
+   "title_zh": "美国10年期国债拍卖（420亿美元）"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (October)",
+   "text": "Last CPI before the Fed’s December meeting.",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (octubre)",
+   "text_es": "Último IPC antes de la reunión de la Fed de diciembre.",
+   "title_fr": "Inflation CPI US (octobre)",
+   "text_fr": "Dernier CPI avant la réunion de décembre de la Fed.",
+   "title_it": "Inflazione CPI USA (ottobre)",
+   "text_it": "Ultimo CPI prima della riunione di dicembre della Fed.",
+   "title_pt": "Inflação CPI dos EUA (outubro)",
+   "text_pt": "Último CPI antes da reunião de dezembro da Fed.",
+   "title_zh": "美国 CPI 通胀（10 月）",
+   "text_zh": "美联储 12 月会议前最后一份 CPI。"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "After close",
+   "text": "CoreWeave Q3 consensus: loss of $1.57 per share on $3.52B revenue (Earnings Whispers). Rigetti, Netlist and Firefly Aerospace are also listed for today; check exact times.",
+   "type": "Earnings",
+   "imp": "high",
+   "title": "CoreWeave (4:10 pm ET), Rigetti, Netlist, Firefly earnings",
+   "title_es": "Resultados de CoreWeave (16:10 ET), Rigetti, Netlist y Firefly",
+   "title_fr": "Résultats de CoreWeave (16:10 ET), Rigetti, Netlist et Firefly",
+   "title_it": "Conti di CoreWeave (16:10 ET), Rigetti, Netlist e Firefly",
+   "title_pt": "Resultados da CoreWeave (16:10 ET), Rigetti, Netlist e Firefly",
+   "title_zh": "CoreWeave（美东下午4:10）、Rigetti、Netlist、Firefly财报",
+   "text_es": "Consenso del 3T de CoreWeave: pérdida de 1,57 $ por acción con ingresos de 3.520 M$ (Earnings Whispers). Rigetti, Netlist y Firefly Aerospace también figuran para hoy; confirma la hora exacta.",
+   "text_fr": "Consensus T3 de CoreWeave : perte de 1,57 $ par action pour 3,52 Md$ de chiffre d’affaires (Earnings Whispers). Rigetti, Netlist et Firefly Aerospace sont aussi attendus aujourd’hui ; vérifier les horaires.",
+   "text_it": "Consenso T3 di CoreWeave: perdita di 1,57 $ per azione su ricavi di 3,52 mld$ (Earnings Whispers). Anche Rigetti, Netlist e Firefly Aerospace sono in calendario oggi; verificare gli orari.",
+   "text_pt": "Consenso do 3T da CoreWeave: prejuízo de 1,57 $ por ação com receita de 3,52 bi$ (Earnings Whispers). Rigetti, Netlist e Firefly Aerospace também estão previstas para hoje; confira os horários.",
+   "text_zh": "CoreWeave第三季度市场预期：每股亏损1.57美元，营收35.2亿美元（Earnings Whispers）。Rigetti、Netlist和Firefly Aerospace也排在今日发布，具体时间请核实。"
+  },
+  {
+   "date": "2026-11-11",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Cisco earnings",
+   "title_es": "Resultados de Cisco",
+   "title_fr": "Résultats de Cisco",
+   "title_it": "Risultati di Cisco",
+   "title_pt": "Resultados da Cisco",
+   "title_zh": "思科财报",
+   "text": "Cisco reports fiscal first-quarter results after the US close.",
+   "text_es": "Cisco presenta los resultados de su primer trimestre fiscal tras el cierre de EE. UU.",
+   "text_fr": "Cisco publie ses résultats du premier trimestre fiscal après la clôture américaine.",
+   "text_it": "Cisco pubblica i risultati del primo trimestre fiscale dopo la chiusura USA.",
+   "text_pt": "A Cisco divulga resultados do primeiro trimestre fiscal após o fechamento dos EUA.",
+   "text_zh": "思科在美股收盘后公布第一财季业绩。"
+  },
+  {
+   "date": "2026-11-11",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Earnings: Corteva, Franco-Nevada, CAE and more",
+   "title_es": "Resultados: Corteva, Franco-Nevada, CAE y más",
+   "title_fr": "Résultats : Corteva, Franco-Nevada, CAE et d’autres",
+   "title_it": "Risultati: Corteva, Franco-Nevada, CAE e altri",
+   "title_pt": "Resultados: Corteva, Franco-Nevada, CAE e mais",
+   "title_zh": "财报：Corteva、Franco-Nevada、CAE等",
+   "text": "After the close: Corteva (CTVA), Franco-Nevada (FNV), CAE, Digi International (DGII), EnerSys (ENS), OR Royalties (OR), Tetra Tech (TTEK). Third-party calendars.",
+   "text_es": "Tras el cierre: Corteva (CTVA), Franco-Nevada (FNV), CAE, Digi International (DGII), EnerSys (ENS), OR Royalties (OR), Tetra Tech (TTEK). Calendarios de terceros.",
+   "text_fr": "Après la clôture : Corteva (CTVA), Franco-Nevada (FNV), CAE, Digi International (DGII), EnerSys (ENS), OR Royalties (OR), Tetra Tech (TTEK). Calendriers tiers.",
+   "text_it": "Dopo la chiusura: Corteva (CTVA), Franco-Nevada (FNV), CAE, Digi International (DGII), EnerSys (ENS), OR Royalties (OR), Tetra Tech (TTEK). Calendari di terzi.",
+   "text_pt": "Após o fecho: Corteva (CTVA), Franco-Nevada (FNV), CAE, Digi International (DGII), EnerSys (ENS), OR Royalties (OR), Tetra Tech (TTEK). Calendários de terceiros.",
+   "text_zh": "收盘后：Corteva（CTVA）、Franco-Nevada（FNV）、CAE、Digi International（DGII）、EnerSys（ENS）、OR Royalties（OR）、Tetra Tech（TTEK）。第三方日历。"
+  },
+  {
+   "date": "2026-11-11",
+   "time": "All day",
+   "type": "Holiday",
+   "imp": "low",
+   "title": "Veterans Day: US bond market closed",
+   "title_es": "Día de los Veteranos: mercado de bonos de EE. UU. cerrado",
+   "title_fr": "Veterans Day : marché obligataire US fermé",
+   "title_it": "Veterans Day: mercato obbligazionario USA chiuso",
+   "title_pt": "Dia dos Veteranos: mercado obrigacionista dos EUA fechado",
+   "title_zh": "退伍军人节：美国债市休市",
+   "text": "Stock markets (NYSE, Nasdaq) are open as usual; the bond market is closed under SIFMA’s recommended schedule.",
+   "text_es": "La bolsa (NYSE, Nasdaq) abre con normalidad; el mercado de bonos cierra según el calendario recomendado por SIFMA.",
+   "text_fr": "Les marchés actions (NYSE, Nasdaq) sont ouverts normalement ; le marché obligataire est fermé selon le calendrier recommandé par la SIFMA.",
+   "text_it": "Le borse (NYSE, Nasdaq) sono aperte normalmente; il mercato obbligazionario è chiuso secondo il calendario raccomandato dalla SIFMA.",
+   "text_pt": "As bolsas (NYSE, Nasdaq) abrem normalmente; o mercado obrigacionista fecha segundo o calendário recomendado pela SIFMA.",
+   "text_zh": "股市（纽交所、纳斯达克）照常交易；债市按 SIFMA 建议的日程休市。"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "10:00 ET",
+   "type": "Growth",
+   "imp": "low",
+   "title": "US existing home sales (October)",
+   "title_es": "Venta de viviendas usadas en EE. UU. (octubre)",
+   "title_fr": "Ventes de logements anciens US (octobre)",
+   "title_it": "Vendite di case esistenti USA (ottobre)",
+   "title_pt": "Vendas de casas usadas nos EUA (outubro)",
+   "title_zh": "美国10月成屋销售",
+   "text": "Annualized rate.",
+   "text_es": "Tasa anualizada.",
+   "text_fr": "Rythme annualisé.",
+   "text_it": "Tasso annualizzato.",
+   "text_pt": "Taxa anualizada.",
+   "text_zh": "年化数据。"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "8:30 ET",
+   "type": "Jobs",
+   "imp": "medium",
+   "title": "US weekly jobless claims",
+   "title_es": "Peticiones semanales de paro en EE. UU.",
+   "title_fr": "Inscriptions hebdomadaires au chômage (US)",
+   "title_it": "Richieste settimanali di disoccupazione USA",
+   "title_pt": "Pedidos semanais de desemprego nos EUA",
+   "title_zh": "美国当周初请失业金人数",
+   "text": "Week to Nov. 7; prior 189,000.",
+   "text_es": "Semana al 7 de noviembre; dato anterior 189.000.",
+   "text_fr": "Semaine au 7 novembre ; précédent 189 000.",
+   "text_it": "Settimana al 7 novembre; precedente 189.000.",
+   "text_pt": "Semana até 7 de novembro; anterior 189.000.",
+   "text_zh": "截至11月7日当周；前值189,000。"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "high",
+   "title": "Earnings: Cisco, Applied Materials, Nu, Cerebras",
+   "title_es": "Resultados: Cisco, Applied Materials, Nu, Cerebras",
+   "title_fr": "Résultats : Cisco, Applied Materials, Nu, Cerebras",
+   "title_it": "Risultati: Cisco, Applied Materials, Nu, Cerebras",
+   "title_pt": "Resultados: Cisco, Applied Materials, Nu, Cerebras",
+   "title_zh": "财报：思科、应用材料、Nu、Cerebras",
+   "text": "Also Wise and DLocal. Source: Earnings Whispers.",
+   "text_es": "También Wise y DLocal. Fuente: Earnings Whispers.",
+   "text_fr": "Aussi Wise et DLocal. Source : Earnings Whispers.",
+   "text_it": "Anche Wise e DLocal. Fonte: Earnings Whispers.",
+   "text_pt": "Também Wise e DLocal. Fonte: Earnings Whispers.",
+   "text_zh": "另有Wise和DLocal。来源：Earnings Whispers。"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "All day",
+   "type": "Fed",
+   "imp": "medium",
+   "title": "Fed speakers: Hammack, Goolsbee, Daly, Williams, Barr",
+   "title_es": "Hablan en la Fed: Hammack, Goolsbee, Daly, Williams, Barr",
+   "title_fr": "Orateurs Fed : Hammack, Goolsbee, Daly, Williams, Barr",
+   "title_it": "Parlano alla Fed: Hammack, Goolsbee, Daly, Williams, Barr",
+   "title_pt": "Falam na Fed: Hammack, Goolsbee, Daly, Williams, Barr",
+   "title_zh": "美联储官员讲话：哈玛克、古尔斯比、戴利、威廉姆斯、巴尔",
+   "text": "Times vary; per Newsquawk.",
+   "text_es": "Horarios variables; según Newsquawk.",
+   "text_fr": "Horaires variables ; selon Newsquawk.",
+   "text_it": "Orari variabili; secondo Newsquawk.",
+   "text_pt": "Horários variáveis; segundo a Newsquawk.",
+   "text_zh": "时间不一；据Newsquawk。"
+  },
+  {
+   "date": "2026-11-13",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (October)",
+   "text": "Result: +0.3% m/m (forecast +0.4%), +6.5% y/y, the highest since Nov 2022; core +5.0% y/y. Last big inflation report before the Dec 8–9 Fed meeting.",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (octubre)",
+   "text_es": "Resultado: +0,3 % mensual (previsto +0,4 %), +6,5 % interanual, el mayor desde nov. 2022; subyacente +5,0 % interanual. Último gran dato de inflación antes de la Fed del 8–9 dic.",
+   "title_fr": "Prix à la production PPI US (octobre)",
+   "text_fr": "Résultat : +0,3 % sur un mois (prévu +0,4 %), +6,5 % sur un an, un plus haut depuis nov. 2022 ; base +5,0 % sur un an. Dernier grand chiffre d’inflation avant la Fed des 8–9 déc.",
+   "title_it": "Prezzi alla produzione PPI USA (ottobre)",
+   "text_it": "Risultato: +0,3 % m/m (atteso +0,4 %), +6,5 % a/a, il più alto da nov. 2022; core +5,0 % a/a. Ultimo grande dato d’inflazione prima della Fed dell’8–9 dic.",
+   "title_pt": "Preços no produtor PPI dos EUA (outubro)",
+   "text_pt": "Resultado: +0,3 % m/m (previsto +0,4 %), +6,5 % a/a, o maior desde nov. 2022; subjacente +5,0 % a/a. Último grande dado de inflação antes da Fed de 8–9 dez.",
+   "title_zh": "美国 PPI 生产者价格（10 月）",
+   "text_zh": "结果：环比+0.3%（预期+0.4%），同比+6.5%，为2022年11月以来最高；核心同比+5.0%。12月8–9日美联储会议前最后一份重要通胀数据。"
+  },
+  {
+   "date": "2026-11-13",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Earnings: Beasley Broadcast (BBGI), Flexible Solutions (FSI)",
+   "title_es": "Resultados: Beasley Broadcast (BBGI), Flexible Solutions (FSI)",
+   "title_fr": "Résultats : Beasley Broadcast (BBGI), Flexible Solutions (FSI)",
+   "title_it": "Risultati: Beasley Broadcast (BBGI), Flexible Solutions (FSI)",
+   "title_pt": "Resultados: Beasley Broadcast (BBGI), Flexible Solutions (FSI)",
+   "title_zh": "财报：Beasley Broadcast（BBGI）、Flexible Solutions（FSI）",
+   "text": "Light Friday: only small caps report after the close; no major tech names. Source: Earnings Whispers.",
+   "text_es": "Viernes tranquilo: solo publican empresas pequeñas tras el cierre; ninguna gran tecnológica. Fuente: Earnings Whispers.",
+   "text_fr": "Vendredi calme : seules de petites capitalisations publient après la clôture ; aucune grande tech. Source : Earnings Whispers.",
+   "text_it": "Venerdì leggero: solo small cap dopo la chiusura; nessun grande nome tech. Fonte: Earnings Whispers.",
+   "text_pt": "Sexta tranquila: só pequenas empresas publicam após o fecho; nenhuma grande tecnológica. Fonte: Earnings Whispers.",
+   "text_zh": "周五财报清淡：收盘后仅有小盘股发布，无大型科技公司。来源：Earnings Whispers。"
+  },
+  {
+   "date": "2026-11-16",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Earnings: AECOM, Powell, Red Cat, Infleqtion, Stem",
+   "title_es": "Resultados: AECOM, Powell, Red Cat, Infleqtion, Stem",
+   "title_fr": "Résultats : AECOM, Powell, Red Cat, Infleqtion, Stem",
+   "title_it": "Trimestrali: AECOM, Powell, Red Cat, Infleqtion, Stem",
+   "title_pt": "Resultados: AECOM, Powell, Red Cat, Infleqtion, Stem",
+   "title_zh": "财报：AECOM、Powell、Red Cat、Infleqtion、Stem",
+   "text": "After today’s close, also SharonAI. Per Kiplinger and TokenPost calendars; exact times not confirmed.",
+   "text_es": "Tras el cierre de hoy, también SharonAI. Según los calendarios de Kiplinger y TokenPost; horas exactas no confirmadas.",
+   "text_fr": "Après la clôture, aussi SharonAI. Selon les calendriers de Kiplinger et TokenPost ; heures exactes non confirmées.",
+   "text_it": "Dopo la chiusura, anche SharonAI. Secondo i calendari di Kiplinger e TokenPost; orari esatti non confermati.",
+   "text_pt": "Após o fecho, também SharonAI. Segundo os calendários da Kiplinger e TokenPost; horas exatas não confirmadas.",
+   "text_zh": "今日收盘后还有 SharonAI。依据 Kiplinger 和 TokenPost 日历；具体时间未确认。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "10:00 ET",
+   "type": "Other",
+   "imp": "low",
+   "title": "NAHB housing market index (November)",
+   "title_es": "Índice NAHB del mercado inmobiliario (noviembre)",
+   "title_fr": "Indice NAHB du marché immobilier (novembre)",
+   "title_it": "Indice NAHB del mercato immobiliare (novembre)",
+   "title_pt": "Índice NAHB do mercado imobiliário (novembro)",
+   "title_zh": "NAHB 房屋市场指数（11 月）",
+   "text": "Result: 25 (forecast 29, prior 29), lowest since April 2012 (Yahoo Finance).",
+   "text_es": "Resultado: 25 (previsión 29, anterior 29), mínimo desde abril de 2012 (Yahoo Finance).",
+   "text_fr": "Résultat : 25 (prévision 29, précédent 29), au plus bas depuis avril 2012 (Yahoo Finance).",
+   "text_it": "Risultato: 25 (previsione 29, precedente 29), minimo da aprile 2012 (Yahoo Finance).",
+   "text_pt": "Resultado: 25 (previsão 29, anterior 29), mínimo desde abril de 2012 (Yahoo Finance).",
+   "text_zh": "结果：25（预期29，前值29），为2012年4月以来最低（雅虎财经）。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "8:30 ET",
+   "title": "US retail sales (October)",
+   "text": "Result: +0.2% m/m (forecast +0.1%, prior +0.8%); ex-autos +0.6% (forecast +0.4%).",
+   "type": "Growth",
+   "imp": "medium",
+   "title_es": "Ventas minoristas de EE. UU. (octubre)",
+   "text_es": "Resultado: +0,2 % mensual (previsión +0,1 %, anterior +0,8 %); sin autos +0,6 % (previsión +0,4 %).",
+   "title_fr": "Ventes au détail US (octobre)",
+   "text_fr": "Résultat : +0,2 % sur un mois (prévision +0,1 %, précédent +0,8 %) ; hors auto +0,6 % (prévision +0,4 %).",
+   "title_it": "Vendite al dettaglio USA (ottobre)",
+   "text_it": "Risultato: +0,2 % m/m (previsione +0,1 %, precedente +0,8 %); escluse auto +0,6 % (previsione +0,4 %).",
+   "title_pt": "Vendas a retalho dos EUA (outubro)",
+   "text_pt": "Resultado: +0,2 % m/m (previsão +0,1 %, anterior +0,8 %); sem automóveis +0,6 % (previsão +0,4 %).",
+   "title_zh": "美国零售销售（10 月）",
+   "text_zh": "结果：环比+0.2%（预期+0.1%，前值+0.8%）；剔除汽车+0.6%（预期+0.4%）。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "8:30 ET",
+   "type": "Inflation",
+   "imp": "low",
+   "title": "US import and export prices (October)",
+   "title_es": "Precios de importación y exportación de EE. UU. (octubre)",
+   "title_fr": "Prix à l’import et à l’export US (octobre)",
+   "title_it": "Prezzi import-export USA (ottobre)",
+   "title_pt": "Preços de importação e exportação dos EUA (outubro)",
+   "title_zh": "美国进出口价格（10 月）",
+   "text": "Released with retail sales.",
+   "text_es": "Se publica junto a las ventas minoristas.",
+   "text_fr": "Publié avec les ventes au détail.",
+   "text_it": "Pubblicati insieme alle vendite al dettaglio.",
+   "text_pt": "Divulgado com as vendas a retalho.",
+   "text_zh": "与零售销售同时公布。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "9:15 ET",
+   "type": "Growth",
+   "imp": "medium",
+   "title": "US industrial production (October)",
+   "title_es": "Producción industrial de EE. UU. (octubre)",
+   "title_fr": "Production industrielle US (octobre)",
+   "title_it": "Produzione industriale USA (ottobre)",
+   "title_pt": "Produção industrial dos EUA (outubro)",
+   "title_zh": "美国工业产出（10 月）",
+   "text": "Industrial production and capacity utilization, Federal Reserve.",
+   "text_es": "Producción industrial y uso de la capacidad, Reserva Federal.",
+   "text_fr": "Production industrielle et taux d’utilisation des capacités, Réserve fédérale.",
+   "text_it": "Produzione industriale e utilizzo della capacità, Federal Reserve.",
+   "text_pt": "Produção industrial e utilização da capacidade, Reserva Federal.",
+   "text_zh": "工业产出与产能利用率，美联储发布。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "After close",
+   "title": "NVIDIA earnings",
+   "text": "Q3 FY27 results, expected around 4:20 pm ET (22:20 CET). First report since Jensen Huang’s exit; call hosted by interim CEO Colette Kress.",
+   "type": "Earnings",
+   "imp": "high",
+   "title_es": "Resultados de NVIDIA",
+   "text_es": "Resultados del 3T del ejercicio 2027, previstos hacia las 4:20 pm ET (22:20 hora europea). Primer informe tras la salida de Jensen Huang; presenta la CEO interina Colette Kress.",
+   "title_fr": "Résultats de NVIDIA",
+   "text_fr": "Résultats du T3 de l’exercice 2027, attendus vers 4:20 pm ET (22:20 CET). Premier rapport depuis le départ de Jensen Huang ; conférence animée par la PDG par intérim Colette Kress.",
+   "title_it": "Trimestrale di NVIDIA",
+   "text_it": "Risultati del 3° trimestre dell’esercizio 2027, attesi verso le 4:20 pm ET (22:20 CET). Primo report dopo l’uscita di Jensen Huang; call con la CEO ad interim Colette Kress.",
+   "title_pt": "Resultados da NVIDIA",
+   "text_pt": "Resultados do 3.º trimestre do exercício 2027, previstos perto das 4:20 pm ET (22:20 CET). Primeiro relatório desde a saída de Jensen Huang; apresentação da CEO interina Colette Kress.",
+   "title_zh": "英伟达财报",
+   "text_zh": "2027 财年第三季度业绩，预计美东时间约 4:20 pm（欧洲时间 22:20）发布。黄仁勋离职后首份财报，由临时 CEO 科莱特·克雷斯主持电话会。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "ZTO Express earnings",
+   "text": "Scheduled after the close (Earnings Whispers / Stock Analysis calendars); exact time not confirmed.",
+   "title_es": "Resultados de ZTO Express",
+   "text_es": "Previsto tras el cierre (calendarios de Earnings Whispers / Stock Analysis); hora exacta sin confirmar.",
+   "title_fr": "Résultats de ZTO Express",
+   "text_fr": "Prévu après la clôture (calendriers Earnings Whispers / Stock Analysis) ; heure exacte non confirmée.",
+   "title_it": "Trimestrale di ZTO Express",
+   "text_it": "Previsto dopo la chiusura (calendari Earnings Whispers / Stock Analysis); orario esatto non confermato.",
+   "title_pt": "Resultados da ZTO Express",
+   "text_pt": "Previsto após o fecho (calendários Earnings Whispers / Stock Analysis); hora exata por confirmar.",
+   "title_zh": "ZTO Express 财报",
+   "text_zh": "预计收盘后公布（Earnings Whispers / Stock Analysis 日历）；具体时间未确认。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "SQM (Sociedad Química y Minera) earnings",
+   "text": "Scheduled after the close (Earnings Whispers / Stock Analysis calendars); exact time not confirmed.",
+   "title_es": "Resultados de SQM (Sociedad Química y Minera)",
+   "text_es": "Previsto tras el cierre (calendarios de Earnings Whispers / Stock Analysis); hora exacta sin confirmar.",
+   "title_fr": "Résultats de SQM (Sociedad Química y Minera)",
+   "text_fr": "Prévu après la clôture (calendriers Earnings Whispers / Stock Analysis) ; heure exacte non confirmée.",
+   "title_it": "Trimestrale di SQM (Sociedad Química y Minera)",
+   "text_it": "Previsto dopo la chiusura (calendari Earnings Whispers / Stock Analysis); orario esatto non confermato.",
+   "title_pt": "Resultados da SQM (Sociedad Química y Minera)",
+   "text_pt": "Previsto após o fecho (calendários Earnings Whispers / Stock Analysis); hora exata por confirmar.",
+   "title_zh": "SQM (Sociedad Química y Minera) 财报",
+   "text_zh": "预计收盘后公布（Earnings Whispers / Stock Analysis 日历）；具体时间未确认。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Dolby Laboratories earnings",
+   "text": "Scheduled after the close (Earnings Whispers / Stock Analysis calendars); exact time not confirmed.",
+   "title_es": "Resultados de Dolby Laboratories",
+   "text_es": "Previsto tras el cierre (calendarios de Earnings Whispers / Stock Analysis); hora exacta sin confirmar.",
+   "title_fr": "Résultats de Dolby Laboratories",
+   "text_fr": "Prévu après la clôture (calendriers Earnings Whispers / Stock Analysis) ; heure exacte non confirmée.",
+   "title_it": "Trimestrale di Dolby Laboratories",
+   "text_it": "Previsto dopo la chiusura (calendari Earnings Whispers / Stock Analysis); orario esatto non confermato.",
+   "title_pt": "Resultados da Dolby Laboratories",
+   "text_pt": "Previsto após o fecho (calendários Earnings Whispers / Stock Analysis); hora exata por confirmar.",
+   "title_zh": "Dolby Laboratories 财报",
+   "text_zh": "预计收盘后公布（Earnings Whispers / Stock Analysis 日历）；具体时间未确认。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Corporación América Airports earnings",
+   "text": "Scheduled after the close (Earnings Whispers / Stock Analysis calendars); exact time not confirmed.",
+   "title_es": "Resultados de Corporación América Airports",
+   "text_es": "Previsto tras el cierre (calendarios de Earnings Whispers / Stock Analysis); hora exacta sin confirmar.",
+   "title_fr": "Résultats de Corporación América Airports",
+   "text_fr": "Prévu après la clôture (calendriers Earnings Whispers / Stock Analysis) ; heure exacte non confirmée.",
+   "title_it": "Trimestrale di Corporación América Airports",
+   "text_it": "Previsto dopo la chiusura (calendari Earnings Whispers / Stock Analysis); orario esatto non confermato.",
+   "title_pt": "Resultados da Corporación América Airports",
+   "text_pt": "Previsto após o fecho (calendários Earnings Whispers / Stock Analysis); hora exata por confirmar.",
+   "title_zh": "Corporación América Airports 财报",
+   "text_zh": "预计收盘后公布（Earnings Whispers / Stock Analysis 日历）；具体时间未确认。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "La-Z-Boy earnings",
+   "text": "Scheduled after the close (Earnings Whispers / Stock Analysis calendars); exact time not confirmed.",
+   "title_es": "Resultados de La-Z-Boy",
+   "text_es": "Previsto tras el cierre (calendarios de Earnings Whispers / Stock Analysis); hora exacta sin confirmar.",
+   "title_fr": "Résultats de La-Z-Boy",
+   "text_fr": "Prévu après la clôture (calendriers Earnings Whispers / Stock Analysis) ; heure exacte non confirmée.",
+   "title_it": "Trimestrale di La-Z-Boy",
+   "text_it": "Previsto dopo la chiusura (calendari Earnings Whispers / Stock Analysis); orario esatto non confermato.",
+   "title_pt": "Resultados da La-Z-Boy",
+   "text_pt": "Previsto após o fecho (calendários Earnings Whispers / Stock Analysis); hora exata por confirmar.",
+   "title_zh": "La-Z-Boy 财报",
+   "text_zh": "预计收盘后公布（Earnings Whispers / Stock Analysis 日历）；具体时间未确认。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "Before open",
+   "title": "Home Depot earnings",
+   "text": "Q3 results before the open; call at 9:00 am ET (15:00 CET).",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Home Depot",
+   "text_es": "Resultados del 3T antes de la apertura; conferencia a las 9:00 am ET (15:00 hora europea).",
+   "title_fr": "Résultats de Home Depot",
+   "text_fr": "Résultats du T3 avant l’ouverture ; conférence à 9:00 am ET (15:00 CET).",
+   "title_it": "Trimestrale di Home Depot",
+   "text_it": "Risultati del 3° trimestre prima dell’apertura; call alle 9:00 am ET (15:00 CET).",
+   "title_pt": "Resultados da Home Depot",
+   "text_pt": "Resultados do 3.º trimestre antes da abertura; chamada às 9:00 am ET (15:00 CET).",
+   "title_zh": "家得宝财报",
+   "text_zh": "开盘前公布第三季度业绩；电话会美东时间 9:00 am（欧洲时间 15:00）。"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "Before open",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Walt Disney earnings",
+   "title_es": "Resultados de Walt Disney",
+   "title_fr": "Résultats de Walt Disney",
+   "title_it": "Trimestrale di Walt Disney",
+   "title_pt": "Resultados da Walt Disney",
+   "title_zh": "华特迪士尼财报",
+   "text": "Results before the open; webcast at 8:30 am ET (14:30 CET).",
+   "text_es": "Resultados antes de la apertura; webcast a las 8:30 am ET (14:30 hora europea).",
+   "text_fr": "Résultats avant l’ouverture ; webcast à 8:30 am ET (14:30 CET).",
+   "text_it": "Risultati prima dell’apertura; webcast alle 8:30 am ET (14:30 CET).",
+   "text_pt": "Resultados antes da abertura; webcast às 8:30 am ET (14:30 CET).",
+   "text_zh": "开盘前公布业绩；网络直播美东时间 8:30 am（欧洲时间 14:30）。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "2:00 pm ET",
+   "title": "FOMC minutes (Oct 27-28 meeting)",
+   "text": "Details of the Fed’s last debate on rates.",
+   "type": "Fed",
+   "imp": "medium",
+   "title_es": "Actas de la Fed (reunión oct. 27-28)",
+   "text_es": "Detalles del último debate de la Fed sobre los tipos.",
+   "title_fr": "Compte rendu du FOMC (réunion des 27-28 oct.)",
+   "text_fr": "Détails du dernier débat de la Fed sur les taux.",
+   "title_it": "Verbali del FOMC (riunione del 27-28 ott)",
+   "text_it": "Dettagli dell’ultimo dibattito della Fed sui tassi.",
+   "title_pt": "Atas do FOMC (reunião de 27-28 out.)",
+   "text_pt": "Detalhes do último debate da Fed sobre os juros.",
+   "title_zh": "FOMC 会议纪要（10 月 27-28 日会议）",
+   "text_zh": "美联储上次利率讨论的细节。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "8:30 ET",
+   "type": "Growth",
+   "imp": "medium",
+   "title": "US housing starts and building permits (October)",
+   "title_es": "Inicio de viviendas y permisos de construcción en EE. UU. (octubre)",
+   "title_fr": "Mises en chantier et permis de construire US (octobre)",
+   "title_it": "Avvii di cantieri e permessi edilizi USA (ottobre)",
+   "title_pt": "Construção de novas casas e licenças nos EUA (outubro)",
+   "title_zh": "美国新屋开工与营建许可（10月）",
+   "text": "Census Bureau housing data.",
+   "text_es": "Datos de vivienda de la Oficina del Censo.",
+   "text_fr": "Données logement du Census Bureau.",
+   "text_it": "Dati sulle abitazioni del Census Bureau.",
+   "text_pt": "Dados de habitação do Census Bureau.",
+   "text_zh": "美国人口普查局住房数据。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Palo Alto Networks earnings",
+   "title_es": "Resultados de Palo Alto Networks",
+   "title_fr": "Résultats de Palo Alto Networks",
+   "title_it": "Trimestrale di Palo Alto Networks",
+   "title_pt": "Resultados da Palo Alto Networks",
+   "title_zh": "派拓网络财报",
+   "text": "Fiscal Q1 results at about 4:05 pm ET (22:05 CET); consensus EPS $0.97 on $3.31 billion revenue.",
+   "text_es": "Resultados del 1T fiscal hacia las 4:05 pm ET (22:05 hora europea); consenso: BPA de 0,97 $ e ingresos de 3.310 millones de $.",
+   "text_fr": "Résultats du T1 fiscal vers 4:05 pm ET (22:05 CET) ; consensus : BPA de 0,97 $ pour 3,31 milliards $ de chiffre d’affaires.",
+   "text_it": "Conti del 1° trimestre fiscale verso le 4:05 pm ET (22:05 CET); consenso: utile per azione 0,97 $ su ricavi di 3,31 miliardi $.",
+   "text_pt": "Resultados do 1.º trimestre fiscal por volta das 4:05 pm ET (22:05 CET); consenso: lucro por ação de 0,97 $ e receitas de 3,31 mil milhões $.",
+   "text_zh": "财年第一季度业绩约于美东 4:05 pm（欧洲时间 22:05）公布；市场预期每股收益0.97美元，营收33.1亿美元。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Everpure, Woodward and Kulicke & Soffa earnings",
+   "title_es": "Resultados de Everpure, Woodward y Kulicke & Soffa",
+   "title_fr": "Résultats d’Everpure, Woodward et Kulicke & Soffa",
+   "title_it": "Trimestrali di Everpure, Woodward e Kulicke & Soffa",
+   "title_pt": "Resultados da Everpure, Woodward e Kulicke & Soffa",
+   "title_zh": "Everpure、Woodward和Kulicke & Soffa财报",
+   "text": "Also after the close (4:00 pm ET · 22:00 CET), alongside Palo Alto Networks; per Earnings Whispers and Kiplinger.",
+   "text_es": "También tras el cierre (22:00 hora europea · 4:00 pm ET), junto a Palo Alto Networks; según Earnings Whispers y Kiplinger.",
+   "text_fr": "Également après la clôture (4:00 pm ET · 22:00 CET), avec Palo Alto Networks ; selon Earnings Whispers et Kiplinger.",
+   "text_it": "Anche dopo la chiusura (4:00 pm ET · 22:00 CET), insieme a Palo Alto Networks; secondo Earnings Whispers e Kiplinger.",
+   "text_pt": "Também após o fecho (4:00 pm ET · 22:00 CET), com a Palo Alto Networks; segundo Earnings Whispers e Kiplinger.",
+   "text_zh": "同样在收盘后（美东4:00 pm · 欧洲时间22:00）发布，与Palo Alto Networks同日；来源：Earnings Whispers、Kiplinger。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "All day",
+   "type": "Other",
+   "imp": "high",
+   "title": "APEC leaders in Shenzhen; Trump–Xi–Putin talks expected",
+   "text": "APEC leaders’ meeting hosted by China. A Trump–Xi–Putin trilateral and a Trump–Xi trade meeting are expected on the sidelines; exact timing not confirmed.",
+   "title_es": "Líderes de la APEC en Shenzhen; se esperan conversaciones Trump–Xi–Putin",
+   "text_es": "Reunión de líderes de la APEC organizada por China. Se esperan una reunión trilateral Trump–Xi–Putin y otra comercial Trump–Xi al margen; el calendario exacto no está confirmado.",
+   "title_fr": "Dirigeants de l’APEC à Shenzhen ; entretiens Trump–Xi–Poutine attendus",
+   "text_fr": "Réunion des dirigeants de l’APEC organisée par la Chine. Une rencontre trilatérale Trump–Xi–Poutine et une rencontre commerciale Trump–Xi sont attendues en marge ; le calendrier exact n’est pas confirmé.",
+   "title_it": "Leader APEC a Shenzhen; attesi colloqui Trump–Xi–Putin",
+   "text_it": "Vertice dei leader APEC ospitato dalla Cina. Sono attesi un trilaterale Trump–Xi–Putin e un incontro commerciale Trump–Xi a margine; i tempi esatti non sono confermati.",
+   "title_pt": "Líderes da APEC em Shenzhen; esperadas conversas Trump–Xi–Putin",
+   "text_pt": "Reunião de líderes da APEC organizada pela China. Esperam-se um trilateral Trump–Xi–Putin e uma reunião comercial Trump–Xi à margem; o calendário exato não está confirmado.",
+   "title_zh": "亚太经合组织领导人在深圳聚首；预计举行特朗普–习近平–普京会谈",
+   "text_zh": "由中国主办的亚太经合组织领导人会议。预计在会议间隙举行特朗普、习近平与普京三方会晤以及特朗普与习近平的贸易会谈；具体时间尚未确认。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "All day",
+   "type": "Other",
+   "imp": "medium",
+   "title": "Anthropic IPO pricing expected",
+   "title_es": "Se espera el precio de la OPV de Anthropic",
+   "title_fr": "Fixation du prix de l’IPO d’Anthropic attendue",
+   "title_it": "Atteso il prezzo dell’IPO di Anthropic",
+   "title_pt": "Fixação do preço do IPO da Anthropic esperada",
+   "title_zh": "预计 Anthropic IPO 定价",
+   "text": "Bankers expected to set the price on Wednesday; orders about seven times the shares on offer, per Investing.com. Trading starts Thursday.",
+   "text_es": "Se espera que los bancos fijen el precio el miércoles; demanda de unas siete veces las acciones ofrecidas, según Investing.com. Cotiza desde el jueves.",
+   "text_fr": "Les banques devraient fixer le prix mercredi ; demande d’environ sept fois l’offre, selon Investing.com. Cotation jeudi.",
+   "text_it": "Le banche dovrebbero fissare il prezzo mercoledì; ordini pari a circa sette volte l’offerta, secondo Investing.com. Negoziazione da giovedì.",
+   "text_pt": "Os bancos devem fixar o preço na quarta-feira; procura de cerca de sete vezes a oferta, segundo a Investing.com. Negociação a partir de quinta.",
+   "text_zh": "据Investing.com，承销商预计周三定价；认购约为发行量的七倍。周四开始交易。"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "Before open",
+   "type": "Earnings",
+   "imp": "high",
+   "title": "Target, Lowe’s and TJX earnings",
+   "title_es": "Resultados de Target, Lowe’s y TJX",
+   "title_fr": "Résultats de Target, Lowe’s et TJX",
+   "title_it": "Trimestrali di Target, Lowe’s e TJX",
+   "title_pt": "Resultados da Target, Lowe’s e TJX",
+   "title_zh": "塔吉特、劳氏和TJX财报",
+   "text": "Retail results before the open (9:30 am ET · 15:30 CET); a read on the US consumer after Home Depot’s beat.",
+   "text_es": "Resultados del comercio minorista antes de la apertura (9:30 am ET · 15:30 hora europea); termómetro del consumidor tras el buen dato de Home Depot.",
+   "text_fr": "Résultats de la distribution avant l’ouverture (9:30 am ET · 15:30 CET) ; baromètre du consommateur après Home Depot.",
+   "text_it": "Conti della distribuzione prima dell’apertura (9:30 am ET · 15:30 CET); termometro del consumatore dopo Home Depot.",
+   "text_pt": "Resultados do retalho antes da abertura (9:30 am ET · 15:30 CET); termómetro do consumidor após a Home Depot.",
+   "text_zh": "开盘（美东9:30 am · 欧洲时间15:30）前公布零售业绩；继家得宝之后观察美国消费者。"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "7:00 ET",
+   "title": "Walmart earnings",
+   "text": "Q3 result: revenue $188.8 billion and adjusted EPS $0.65, both above forecasts; outlook raised (Yahoo Finance).",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Walmart",
+   "text_es": "Resultado del 3T: ingresos de 188.800 millones $ y BPA ajustado de 0,65 $, ambos por encima de lo previsto; guía elevada (Yahoo Finance).",
+   "title_fr": "Résultats de Walmart",
+   "text_fr": "Résultat du T3 : chiffre d’affaires de 188,8 milliards $ et BPA ajusté de 0,65 $, au-dessus des attentes ; perspectives relevées (Yahoo Finance).",
+   "title_it": "Trimestrale di Walmart",
+   "text_it": "Risultato del 3° trimestre: ricavi 188,8 miliardi $ e utile per azione rettificato 0,65 $, sopra le attese; previsioni alzate (Yahoo Finance).",
+   "title_pt": "Resultados da Walmart",
+   "text_pt": "Resultado do 3.º trimestre: receitas de 188,8 mil milhões $ e lucro por ação ajustado de 0,65 $, acima do previsto; previsões revistas em alta (Yahoo Finance).",
+   "title_zh": "沃尔玛财报",
+   "text_zh": "第三季度业绩：营收1,888亿美元，调整后每股收益0.65美元，均超预期；上调展望（Yahoo Finance）。"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "8:30 ET",
+   "type": "Jobs",
+   "imp": "high",
+   "title": "US jobless claims and Philadelphia Fed survey",
+   "title_es": "Peticiones de subsidio por desempleo en EE. UU. y encuesta de la Fed de Filadelfia",
+   "title_fr": "Inscriptions au chômage US et enquête de la Fed de Philadelphie",
+   "title_it": "Richieste di sussidio USA e indagine della Fed di Filadelfia",
+   "title_pt": "Pedidos de subsídio de desemprego nos EUA e inquérito da Fed de Filadélfia",
+   "title_zh": "美国初请失业金人数与费城联储制造业调查",
+   "text": "Initial claims came in at 203,000 (forecast 197,000, prior 202,000, per Trading Economics). Philly Fed manufacturing index released at the same time (forecast 23.2).",
+   "text_es": "Peticiones iniciales: 203.000 (previsión 197.000, anterior 202.000, según Trading Economics). El índice manufacturero de la Fed de Filadelfia se publica a la misma hora (previsión 23,2).",
+   "text_fr": "Inscriptions initiales : 203 000 (prévision 197 000, précédent 202 000, selon Trading Economics). Indice manufacturier de la Fed de Philadelphie publié à la même heure (prévision 23,2).",
+   "text_it": "Richieste iniziali: 203.000 (previsione 197.000, precedente 202.000, secondo Trading Economics). Indice manifatturiero della Fed di Filadelfia alla stessa ora (previsione 23,2).",
+   "text_pt": "Pedidos iniciais: 203.000 (previsão 197.000, anterior 202.000, segundo a Trading Economics). Índice industrial da Fed de Filadélfia à mesma hora (previsão 23,2).",
+   "text_zh": "初请失业金人数为20.3万（预期19.7万，前值20.2万，据Trading Economics）。费城联储制造业指数同时公布（预期23.2）。"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Intuit, Ross Stores, Gap and Keysight earnings",
+   "title_es": "Resultados de Intuit, Ross Stores, Gap y Keysight",
+   "title_fr": "Résultats d’Intuit, Ross Stores, Gap et Keysight",
+   "title_it": "Trimestrali di Intuit, Ross Stores, Gap e Keysight",
+   "title_pt": "Resultados da Intuit, Ross Stores, Gap e Keysight",
+   "title_zh": "Intuit、Ross Stores、Gap 和 Keysight 财报",
+   "text": "Results after the close (from 4:00 pm ET · 22:00 CET). Gorilla Technology also reports.",
+   "text_es": "Resultados tras el cierre (desde las 4:00 pm ET · 22:00 hora europea). También publica Gorilla Technology.",
+   "text_fr": "Résultats après la clôture (à partir de 4:00 pm ET · 22:00 CET). Gorilla Technology publie aussi.",
+   "text_it": "Conti dopo la chiusura (dalle 4:00 pm ET · 22:00 CET). Pubblica anche Gorilla Technology.",
+   "text_pt": "Resultados após o fecho (a partir das 4:00 pm ET · 22:00 CET). A Gorilla Technology também divulga.",
+   "text_zh": "盘后公布（美东 4:00 pm 起 · 欧洲时间 22:00）。Gorilla Technology 也将发布财报。"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "All day",
+   "type": "Other",
+   "imp": "high",
+   "title": "Anthropic IPO: first day of trading",
+   "title_es": "Salida a bolsa de Anthropic: primer día de cotización",
+   "title_fr": "IPO d’Anthropic : premier jour de cotation",
+   "title_it": "IPO di Anthropic: primo giorno di negoziazione",
+   "title_pt": "IPO da Anthropic: primeiro dia de negociação",
+   "title_zh": "Anthropic IPO：首个交易日",
+   "text": "Priced at $83 a share (above the $70–78 range), raising more than $81 billion. Trading on Nasdaq (ANT) starts after the 9:30 ET open, no fixed time.",
+   "text_es": "Precio fijado en 83 $ por acción (por encima del rango de 70–78 $), con más de 81.000 millones $ captados. Cotiza en el Nasdaq (ANT) tras la apertura de las 15:30 hora europea, sin hora fija.",
+   "text_fr": "Prix fixé à 83 $ par action (au-dessus de la fourchette de 70–78 $), plus de 81 milliards $ levés. Cotation au Nasdaq (ANT) après l’ouverture de 9:30 ET, sans heure fixe.",
+   "text_it": "Prezzo fissato a 83 $ per azione (sopra la forchetta di 70–78 $), oltre 81 miliardi $ raccolti. Quotazione al Nasdaq (ANT) dopo l’apertura delle 9:30 ET, senza orario fisso.",
+   "text_pt": "Preço fixado em 83 $ por ação (acima do intervalo de 70–78 $), mais de 81 mil milhões $ captados. Negociação no Nasdaq (ANT) após a abertura das 9:30 ET, sem hora fixa.",
+   "text_zh": "定价每股83美元（高于70–78美元区间），募资逾810亿美元。将于美东9:30开盘后在纳斯达克（ANT）开始交易，时间未定。"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "10:00 ET",
+   "type": "Other",
+   "imp": "medium",
+   "title": "UMich consumer sentiment (final, Nov)",
+   "title_es": "Confianza del consumidor de Michigan (final, nov.)",
+   "title_fr": "Moral des ménages Michigan (finale, nov.)",
+   "title_it": "Fiducia consumatori Michigan (finale, nov.)",
+   "title_pt": "Confiança do consumidor Michigan (final, nov.)",
+   "title_zh": "密歇根大学消费者信心指数（11月终值）",
+   "text": "Final November reading with inflation expectations (10:00 am ET · 16:00 CET).",
+   "text_es": "Lectura final de noviembre con expectativas de inflación (10:00 am ET · 16:00 hora europea).",
+   "text_fr": "Lecture finale de novembre avec anticipations d’inflation (10:00 am ET · 16:00 CET).",
+   "text_it": "Lettura finale di novembre con aspettative d’inflazione (10:00 am ET · 16:00 CET).",
+   "text_pt": "Leitura final de novembro com expectativas de inflação (10:00 am ET · 16:00 CET).",
+   "text_zh": "11月终值及通胀预期（美东 10:00 am · 欧洲时间 16:00）。"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "12:15 pm ET",
+   "type": "Fed",
+   "imp": "medium",
+   "title": "Fed Governor Cook speaks",
+   "title_es": "Habla la gobernadora de la Fed Cook",
+   "title_fr": "Discours de la gouverneure de la Fed Cook",
+   "title_it": "Parla la governatrice Fed Cook",
+   "title_pt": "Discurso da governadora da Fed Cook",
+   "title_zh": "美联储理事库克讲话",
+   "text": "Speech at the Central Bank of Chile conference in Santiago (12:15 pm ET · 18:15 CET).",
+   "text_es": "Discurso en la conferencia del Banco Central de Chile en Santiago (12:15 pm ET · 18:15 hora europea).",
+   "text_fr": "Discours à la conférence de la Banque centrale du Chili à Santiago (12:15 pm ET · 18:15 CET).",
+   "text_it": "Intervento alla conferenza della Banca centrale del Cile a Santiago (12:15 pm ET · 18:15 CET).",
+   "text_pt": "Discurso na conferência do Banco Central do Chile em Santiago (12:15 pm ET · 18:15 CET).",
+   "text_zh": "在智利央行圣地亚哥年会上讲话（美东 12:15 pm · 欧洲时间 18:15）。"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "8:25 ET",
+   "type": "Fed",
+   "imp": "medium",
+   "title": "Fed Governor Waller speaks",
+   "title_es": "Habla el gobernador de la Fed Waller",
+   "title_fr": "Discours du gouverneur de la Fed Waller",
+   "title_it": "Parla il governatore Fed Waller",
+   "title_pt": "Discurso do governador da Fed Waller",
+   "title_zh": "美联储理事沃勒讲话",
+   "text": "Waller has said a 50 bp hike may be needed in December (8:25 am ET · 14:25 CET).",
+   "text_es": "Waller ha dicho que podría hacer falta una subida de 50 pb en diciembre (8:25 am ET · 14:25 hora europea).",
+   "text_fr": "Waller a évoqué une hausse de 50 pb en décembre (8:25 am ET · 14:25 CET).",
+   "text_it": "Waller ha detto che a dicembre potrebbe servire un rialzo di 50 pb (8:25 am ET · 14:25 CET).",
+   "text_pt": "Waller disse que pode ser precisa uma subida de 50 pb em dezembro (8:25 am ET · 14:25 CET).",
+   "text_zh": "沃勒曾表示 12 月可能需加息 50 个基点（美东 8:25 am · 欧洲时间 14:25）。"
+  },
+  {
+   "date": "2026-11-23",
+   "time": "9:45 ET",
+   "title": "S&P Global flash PMIs (November)",
+   "title_es": "PMI preliminares de S&P Global (noviembre)",
+   "text": "First read on November activity in manufacturing and services.",
+   "text_es": "Primera lectura de la actividad de noviembre en manufacturas y servicios.",
+   "type": "Growth",
+   "imp": "medium"
+  },
+  {
+   "date": "2026-11-23",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "medium",
+   "title": "Earnings: HPE, Agilent, Jacobs, Symbotic, Tuya",
+   "title_es": "Resultados: HPE, Agilent, Jacobs, Symbotic, Tuya",
+   "title_fr": "Résultats : HPE, Agilent, Jacobs, Symbotic, Tuya",
+   "title_it": "Risultati: HPE, Agilent, Jacobs, Symbotic, Tuya",
+   "title_pt": "Resultados: HPE, Agilent, Jacobs, Symbotic, Tuya",
+   "title_zh": "财报：HPE、安捷伦、Jacobs、Symbotic、涂鸦智能",
+   "text": "Provisional dates per Earnings Whispers. No major US earnings were scheduled after the close on Friday, Nov 20.",
+   "text_es": "Fechas provisionales según Earnings Whispers. No había resultados importantes en EE. UU. tras el cierre del viernes 20 de noviembre.",
+   "text_fr": "Dates provisoires selon Earnings Whispers. Aucun résultat américain majeur n’était prévu après la clôture du vendredi 20 novembre.",
+   "text_it": "Date provvisorie secondo Earnings Whispers. Nessun risultato USA importante era previsto dopo la chiusura di venerdì 20 novembre.",
+   "text_pt": "Datas provisórias segundo a Earnings Whispers. Não havia resultados importantes nos EUA após o fecho de sexta-feira, 20 de novembro.",
+   "text_zh": "日期据 Earnings Whispers，为暂定。11 月 20 日周五收盘后无重要美股财报。"
+  },
+  {
+   "date": "2026-11-24",
+   "time": "TBC",
+   "title": "Earnings: Dell, Analog Devices, Medtronic",
+   "title_es": "Resultados: Dell, Analog Devices, Medtronic",
+   "text": "Dell is the key AI-hardware name of the week; report times vary by source.",
+   "text_es": "Dell es el nombre clave de hardware de IA de la semana; las horas varían según la fuente.",
+   "type": "Earnings",
+   "imp": "medium"
+  },
+  {
+   "date": "2026-11-25",
+   "time": "8:30 ET",
+   "title": "Q3 GDP (second estimate) and October PCE",
+   "text": "One preview expects headline PCE +0.3% m/m and 3.8% y/y, and core +0.3% m/m and 3.2% y/y; forecasts vary by source. Weekly jobless claims (moved up a day) and the Fed's Beige Book also come out.",
+   "type": "Growth",
+   "imp": "high",
+   "title_es": "PIB del 3T (2.ª estimación) e inflación PCE de octubre",
+   "text_es": "Un adelanto espera PCE general +0,3 % mensual y 3,8 % anual, y subyacente +0,3 % mensual y 3,2 % anual; las previsiones varían según la fuente. También salen las peticiones semanales de subsidio de desempleo (adelantadas un día) y el Libro Beige de la Fed."
+  },
+  {
+   "date": "2026-11-25",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Earnings: PACS Group (PACS)",
+   "text": "Confirmed for after the close (MarketBeat); consensus EPS $0.58. No major S&P 500 reports tonight (Kiplinger).",
+   "title_es": "Resultados: PACS Group (PACS)",
+   "text_es": "Confirmado tras el cierre (MarketBeat); BPA de consenso 0,58 $. Sin grandes resultados del S&P 500 esta noche (Kiplinger).",
+   "title_fr": "Résultats : PACS Group (PACS)",
+   "text_fr": "Confirmé après la clôture (MarketBeat) ; BPA consensus 0,58 $. Pas de grande publication du S&P 500 ce soir (Kiplinger).",
+   "title_it": "Risultati: PACS Group (PACS)",
+   "text_it": "Confermato dopo la chiusura (MarketBeat); EPS di consenso 0,58 $. Nessun grande risultato dell'S&P 500 stasera (Kiplinger).",
+   "title_pt": "Resultados: PACS Group (PACS)",
+   "text_pt": "Confirmado após o fecho (MarketBeat); EPS de consenso 0,58 $. Sem grandes resultados do S&P 500 esta noite (Kiplinger).",
+   "title_zh": "财报：PACS Group (PACS)",
+   "text_zh": "已确认收盘后发布（MarketBeat）；市场预期每股收益0.58美元。今晚无标普500重要财报（Kiplinger）。"
+  },
+  {
+   "date": "2026-11-25",
+   "time": "After close",
+   "type": "Earnings",
+   "imp": "low",
+   "title": "Earnings: Banco Macro (BMA)",
+   "text": "Expected after the close (Digrin, MarketBeat); timing not confirmed by the company.",
+   "title_es": "Resultados: Banco Macro (BMA)",
+   "text_es": "Previsto tras el cierre (Digrin, MarketBeat); horario no confirmado por la empresa.",
+   "title_fr": "Résultats : Banco Macro (BMA)",
+   "text_fr": "Attendu après la clôture (Digrin, MarketBeat) ; horaire non confirmé par la société.",
+   "title_it": "Risultati: Banco Macro (BMA)",
+   "text_it": "Atteso dopo la chiusura (Digrin, MarketBeat); orario non confermato dalla società.",
+   "title_pt": "Resultados: Banco Macro (BMA)",
+   "text_pt": "Previsto após o fecho (Digrin, MarketBeat); horário não confirmado pela empresa.",
+   "title_zh": "财报：Banco Macro (BMA)",
+   "text_zh": "预计收盘后发布（Digrin、MarketBeat）；公司未确认时间。"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "All day",
+   "title": "Thanksgiving: US markets closed",
+   "text": "NYSE and Nasdaq closed.",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Acción de Gracias: bolsas de EE. UU. cerradas",
+   "text_es": "NYSE y Nasdaq cerrados.",
+   "title_fr": "Thanksgiving : marchés US fermés",
+   "text_fr": "NYSE et Nasdaq fermés.",
+   "title_it": "Thanksgiving: mercati USA chiusi",
+   "text_it": "NYSE e Nasdaq chiusi.",
+   "title_pt": "Thanksgiving: mercados dos EUA fechados",
+   "text_pt": "NYSE e Nasdaq fechados.",
+   "title_zh": "感恩节：美国市场休市",
+   "text_zh": "纽交所和纳斯达克休市。"
+  },
+  {
+   "date": "2026-11-27",
+   "time": "1:00 pm ET",
+   "title": "Black Friday: early close",
+   "text": "US stocks close early at 1:00 pm ET.",
+   "type": "Holiday",
+   "imp": "medium",
+   "title_es": "Black Friday: cierre anticipado",
+   "text_es": "La bolsa de EE. UU. cierra antes, a las 13:00 ET.",
+   "title_fr": "Black Friday : clôture anticipée",
+   "text_fr": "Les actions US clôturent tôt, à 13 h ET.",
+   "title_it": "Black Friday: chiusura anticipata",
+   "text_it": "Le borse USA chiudono in anticipo alle 13:00 ET.",
+   "title_pt": "Black Friday: fecho antecipado",
+   "text_pt": "As ações dos EUA fecham mais cedo, às 13:00 ET.",
+   "title_zh": "黑色星期五：提前收盘",
+   "text_zh": "美股于美东时间下午 1:00 提前收盘。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "3:30 pm ET",
+   "title": "CFTC Commitments of Traders report",
+   "text": "Weekly report with positions as of Tuesday, Nov. 24; delayed by one business day because of Thanksgiving.",
+   "type": "Other",
+   "imp": "low",
+   "title_es": "Informe Commitments of Traders de la CFTC",
+   "text_es": "Informe semanal con las posiciones del martes 24 de noviembre; se retrasa un día laborable por Acción de Gracias."
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:00 ET",
+   "title": "JOLTS job openings (October)",
+   "text": "Monthly labor-market report.",
+   "type": "Jobs",
+   "imp": "medium",
+   "title_es": "Ofertas de empleo JOLTS (octubre)",
+   "text_es": "Informe mensual del mercado laboral.",
+   "title_fr": "Offres d’emploi JOLTS (octobre)",
+   "text_fr": "Rapport mensuel sur le marché du travail.",
+   "title_it": "Offerte di lavoro JOLTS (ottobre)",
+   "text_it": "Rapporto mensile sul mercato del lavoro.",
+   "title_pt": "Ofertas de emprego JOLTS (outubro)",
+   "text_pt": "Relatório mensal do mercado de trabalho.",
+   "title_zh": "JOLTS 职位空缺（10 月）",
+   "text_zh": "月度劳动力市场报告。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "After close",
+   "title": "Marvell earnings",
+   "text": "Marvell reports its third quarter of fiscal 2027 after the close; the call is at 4:30 pm ET (22:30 in Spain).",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Marvell",
+   "text_es": "Marvell presenta su tercer trimestre del año fiscal 2027 tras el cierre; la conferencia es a las 16:30 ET (22:30 en España)."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "8:15 ET",
+   "title": "ADP private payrolls (November)",
+   "text": "Private-sector jobs report. Forecast +80,000, previous +86,000 (vendor calendars). Date and time provisional.",
+   "type": "Jobs",
+   "imp": "medium",
+   "title_es": "Empleo privado ADP (noviembre)",
+   "text_es": "Informe de empleo del sector privado. Previsión +80.000, anterior +86.000 (calendarios de proveedores). Fecha y hora provisionales."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "After close",
+   "title": "Salesforce and Snowflake earnings",
+   "text": "Both report after the close. Snowflake's call is at 2 pm PT (5 pm ET, 23:00 in Spain). Salesforce's date comes from secondary calendars: provisional.",
+   "type": "Earnings",
+   "imp": "medium",
+   "title_es": "Resultados de Salesforce y Snowflake",
+   "text_es": "Ambas publican tras el cierre. La conferencia de Snowflake es a las 14:00 PT (17:00 ET, 23:00 en España). La fecha de Salesforce procede de calendarios secundarios: provisional."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "All day",
+   "title": "NATO foreign ministers meet in Brussels",
+   "text": "Programme times (Brussels, same as Spain): 9:20 Rutte and the US Secretary of State, 9:30 NATO-Ukraine Council, 12:30 North Atlantic Council. Times per NATO's programme.",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Reunión de ministros de Exteriores de la OTAN en Bruselas",
+   "text_es": "Horas del programa (Bruselas, igual que España): 9:20 Rutte y el secretario de Estado de EE. UU., 9:30 Consejo OTAN-Ucrania, 12:30 Consejo del Atlántico Norte. Horas según el programa de la OTAN."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00 ET",
+   "title": "ISM Services PMI (November)",
+   "text": "Survey of services activity. October: 54.5. Forecast about 54.7 (Bloomberg survey via Wells Fargo); sources differ.",
+   "type": "Growth",
+   "imp": "high",
+   "title_es": "PMI de servicios ISM (noviembre)",
+   "text_es": "Encuesta de actividad de servicios. Octubre: 54,5. Previsión de unos 54,7 (encuesta de Bloomberg vía Wells Fargo); las fuentes difieren."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00 ET",
+   "title": "Nvidia's Huang testifies before the Senate Banking Committee",
+   "text": "Public hearing; the closed-door House interview is on Tuesday.",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Huang, de Nvidia, comparece ante el Comité Bancario del Senado",
+   "text_es": "Comparecencia pública; la entrevista a puerta cerrada en la Cámara es el martes."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "8:30 ET",
+   "title": "US initial jobless claims",
+   "text": "Weekly claims. Forecast 195,000, previous 189,000 (vendor calendar). Provisional.",
+   "type": "Jobs",
+   "imp": "low",
+   "title_es": "Peticiones semanales de subsidio de desempleo (EE. UU.)",
+   "text_es": "Peticiones semanales. Previsión 195.000, anterior 189.000 (calendario de proveedor). Provisional."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "9:30 ET",
+   "title": "SEC Investor Advisory Committee meeting",
+   "text": "Virtual meeting with a panel on the tokenized-stock Innovation Exemption and a recommendation on the trade-through rule. Webcast on sec.gov.",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Reunión del Comité Asesor de Inversores de la SEC",
+   "text_es": "Reunión virtual con un panel sobre la exención de innovación para acciones tokenizadas y una recomendación sobre la regla de trade-through. Se emite en sec.gov."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00 ET",
+   "title": "University of Michigan consumer sentiment (December, preliminary)",
+   "text": "Forecast 52.6, previous 51.5 (single vendor calendar). Provisional.",
+   "type": "Growth",
+   "imp": "medium",
+   "title_es": "Confianza del consumidor de Michigan (diciembre, preliminar)",
+   "text_es": "Previsión 52,6, anterior 51,5 (calendario de un solo proveedor). Provisional."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2:10 pm ET",
+   "title": "Trump speaks at a TSMC event in Phoenix",
+   "text": "AP confirms the date; the time comes only from the White House pool guide (12:10 pm Arizona time, 20:10 in Spain), so it may change.",
+   "type": "Other",
+   "imp": "low",
+   "title_es": "Trump interviene en un acto de TSMC en Phoenix",
+   "text_es": "AP confirma la fecha; la hora sale solo de la guía de la pool de la Casa Blanca (12:10 hora de Arizona, 20:10 en España), así que puede cambiar."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "3:30 pm ET",
+   "title": "CFTC Commitments of Traders report",
+   "text": "Weekly report with positions as of Tuesday, per the CFTC's tentative release schedule (the next ones are Dec. 11 and Dec. 18).",
+   "type": "Other",
+   "imp": "low",
+   "title_es": "Informe Commitments of Traders de la CFTC",
+   "text_es": "Informe semanal con posiciones a martes, según el calendario provisional de publicación de la CFTC (los siguientes son el 11 y el 18 de dic.)."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "8:30 ET",
+   "title": "US jobs report (November)",
+   "text": "Released four days before the Fed meeting.",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (noviembre)",
+   "text_es": "Se publica cuatro días antes de la reunión de la Fed.",
+   "title_fr": "Rapport sur l’emploi US (novembre)",
+   "text_fr": "Publié quatre jours avant la réunion de la Fed.",
+   "title_it": "Rapporto sul lavoro USA (novembre)",
+   "text_it": "Pubblicato quattro giorni prima della riunione della Fed.",
+   "title_pt": "Relatório de emprego dos EUA (novembro)",
+   "text_pt": "Publicado quatro dias antes da reunião da Fed.",
+   "title_zh": "美国就业报告（11 月）",
+   "text_zh": "在美联储会议前四天发布。"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "8:30 ET",
+   "title": "US trade balance (October)",
+   "text": "Goods and services trade report from the BEA; no consensus published yet.",
+   "type": "Growth",
+   "imp": "low",
+   "title_es": "Balanza comercial de EE. UU. (octubre)",
+   "text_es": "Informe de comercio de bienes y servicios de la BEA; aún sin consenso publicado."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2:00 pm ET",
+   "title": "Fed rate decision",
+   "text": "Ends the Dec 8-9 meeting, with new projections; press conference at 2:30 pm ET.",
+   "type": "Fed",
+   "imp": "high",
+   "title_es": "Decisión de tipos de la Fed",
+   "text_es": "Cierra la reunión del 8-9 de diciembre, con nuevas proyecciones; rueda de prensa a las 14:30 ET.",
+   "title_fr": "Décision de taux de la Fed",
+   "text_fr": "Clôt la réunion des 8-9 déc., avec de nouvelles projections ; conférence de presse à 14 h 30 ET.",
+   "title_it": "Decisione della Fed sui tassi",
+   "text_it": "Chiude la riunione dell’8-9 dic, con nuove proiezioni; conferenza stampa alle 14:30 ET.",
+   "title_pt": "Decisão de juros da Fed",
+   "text_pt": "Encerra a reunião de 8-9 dez., com novas projeções; conferência de imprensa às 14:30 ET.",
+   "title_zh": "美联储利率决议",
+   "text_zh": "12 月 8-9 日会议结束，公布新的经济预测；美东时间下午 2:30 召开新闻发布会。"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (November)",
+   "text": "Released a day after the Fed decision.",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (noviembre)",
+   "text_es": "Se publica un día después de la decisión de la Fed.",
+   "title_fr": "Inflation CPI US (novembre)",
+   "text_fr": "Publié le lendemain de la décision de la Fed.",
+   "title_it": "Inflazione CPI USA (novembre)",
+   "text_it": "Pubblicato il giorno dopo la decisione della Fed.",
+   "title_pt": "Inflação CPI dos EUA (novembro)",
+   "text_pt": "Publicado um dia depois da decisão da Fed.",
+   "title_zh": "美国 CPI 通胀（11 月）",
+   "text_zh": "在美联储决议次日发布。"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "1:00 pm ET",
+   "title": "CFTC roundtable on 24/7 trading",
+   "text": "Roundtable at CFTC headquarters from 1:00 to 4:00 p.m. ET, livestreamed.",
+   "type": "Other",
+   "imp": "low",
+   "title_es": "Mesa redonda de la CFTC sobre negociación 24/7",
+   "text_es": "Mesa redonda en la sede de la CFTC de 13:00 a 16:00 ET, con retransmisión en directo."
+  },
+  {
+   "date": "2026-12-15",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (November)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (noviembre)",
+   "title_fr": "Prix à la production PPI US (novembre)",
+   "title_it": "Prezzi alla produzione PPI USA (novembre)",
+   "title_pt": "Preços no produtor PPI dos EUA (novembro)",
+   "title_zh": "美国 PPI 生产者价格（11 月）"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "8:30 ET",
+   "title": "US retail sales (November)",
+   "text": "Advance estimate. Date per third-party calendars.",
+   "type": "Growth",
+   "imp": "medium",
+   "title_es": "Ventas minoristas de EE. UU. (noviembre)",
+   "text_es": "Dato adelantado. Fecha según calendarios de terceros.",
+   "title_fr": "Ventes au détail US (novembre)",
+   "text_fr": "Estimation préliminaire. Date selon des calendriers tiers.",
+   "title_it": "Vendite al dettaglio USA (novembre)",
+   "text_it": "Stima preliminare. Data secondo calendari di terzi.",
+   "title_pt": "Vendas a retalho dos EUA (novembro)",
+   "text_pt": "Estimativa preliminar. Data segundo calendários de terceiros.",
+   "title_zh": "美国零售销售（11 月）",
+   "text_zh": "初值。日期来自第三方日历。"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "All day",
+   "title": "Bank of Japan decision",
+   "text": "The BOJ meeting ends on December 18. Markets expect a hike from 1.25% to 1.5% (Reuters).",
+   "type": "Other",
+   "imp": "medium",
+   "title_es": "Decisión del Banco de Japón",
+   "text_es": "La reunión del Banco de Japón termina el 18 de diciembre. El mercado espera una subida del 1,25 % al 1,5 % (Reuters)."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "8:30 ET",
+   "title": "Q3 GDP (third estimate) and November PCE",
+   "text": "Last growth and inflation data of the year.",
+   "type": "Growth",
+   "imp": "high",
+   "title_es": "PIB del 3T (3.ª estimación) e inflación PCE de noviembre",
+   "text_es": "Últimos datos de crecimiento e inflación del año.",
+   "title_fr": "PIB T3 (troisième estimation) et PCE de novembre",
+   "text_fr": "Dernières données de croissance et d’inflation de l’année.",
+   "title_it": "PIL T3 (terza stima) e PCE di novembre",
+   "text_it": "Ultimi dati dell’anno su crescita e inflazione.",
+   "title_pt": "PIB do 3.º trimestre (terceira estimativa) e PCE de novembro",
+   "text_pt": "Últimos dados de crescimento e inflação do ano.",
+   "title_zh": "第三季度 GDP（第三次估算）和 11 月 PCE",
+   "text_zh": "年内最后一批增长和通胀数据。"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "1:00 pm ET",
+   "title": "Christmas Eve: early close (expected)",
+   "text": "US stocks usually close early at 1:00 pm ET.",
+   "type": "Holiday",
+   "imp": "medium",
+   "title_es": "Nochebuena: cierre anticipado (previsto)",
+   "text_es": "La bolsa de EE. UU. suele cerrar antes, a las 13:00 ET.",
+   "title_fr": "Veille de Noël : clôture anticipée (prévue)",
+   "text_fr": "Les actions US clôturent généralement tôt, à 13 h ET.",
+   "title_it": "Vigilia di Natale: chiusura anticipata (prevista)",
+   "text_it": "Le borse USA di solito chiudono in anticipo alle 13:00 ET.",
+   "title_pt": "Véspera de Natal: fecho antecipado (previsto)",
+   "text_pt": "As ações dos EUA costumam fechar mais cedo, às 13:00 ET.",
+   "title_zh": "平安夜：提前收盘（预计）",
+   "text_zh": "美股通常于美东时间下午 1:00 提前收盘。"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "All day",
+   "title": "Christmas: US markets closed",
+   "text": "",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Navidad: bolsas de EE. UU. cerradas",
+   "title_fr": "Noël : marchés US fermés",
+   "title_it": "Natale: mercati USA chiusi",
+   "title_pt": "Natal: mercados dos EUA fechados",
+   "title_zh": "圣诞节：美国市场休市"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2:00 pm ET",
+   "title": "FOMC minutes (Dec 8-9 meeting)",
+   "text": "Expected date; not yet confirmed by the Fed.",
+   "type": "Fed",
+   "imp": "medium",
+   "title_es": "Actas de la Fed (reunión dic. 8-9)",
+   "text_es": "Fecha prevista; aún sin confirmar por la Fed.",
+   "title_fr": "Compte rendu du FOMC (réunion des 8-9 déc.)",
+   "text_fr": "Date prévue ; pas encore confirmée par la Fed.",
+   "title_it": "Verbali del FOMC (riunione dell’8-9 dic)",
+   "text_it": "Data prevista; non ancora confermata dalla Fed.",
+   "title_pt": "Atas do FOMC (reunião de 8-9 dez.)",
+   "text_pt": "Data prevista; ainda não confirmada pela Fed.",
+   "title_zh": "FOMC 会议纪要（12 月 8-9 日会议）",
+   "text_zh": "预计日期；美联储尚未确认。"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "All day",
+   "title": "New Year’s Day: US markets closed",
+   "text": "",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Año Nuevo: bolsas de EE. UU. cerradas",
+   "title_fr": "Jour de l’An : marchés US fermés",
+   "title_it": "Capodanno: mercati USA chiusi",
+   "title_pt": "Ano Novo: mercados dos EUA fechados",
+   "title_zh": "元旦：美国市场休市"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "8:30 ET",
+   "title": "US jobs report (December)",
+   "text": "First jobs report of 2027.",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (diciembre)",
+   "text_es": "Primer informe de empleo de 2027.",
+   "title_fr": "Rapport sur l’emploi US (décembre)",
+   "text_fr": "Premier rapport sur l’emploi de 2027.",
+   "title_it": "Rapporto sul lavoro USA (dicembre)",
+   "text_it": "Primo rapporto sul lavoro del 2027.",
+   "title_pt": "Relatório de emprego dos EUA (dezembro)",
+   "text_pt": "Primeiro relatório de emprego de 2027.",
+   "title_zh": "美国就业报告（12 月）",
+   "text_zh": "2027 年首份就业报告。"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (December)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (diciembre)",
+   "title_fr": "Inflation CPI US (décembre)",
+   "title_it": "Inflazione CPI USA (dicembre)",
+   "title_pt": "Inflação CPI dos EUA (dezembro)",
+   "title_zh": "美国 CPI 通胀（12 月）"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (December)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (diciembre)",
+   "title_fr": "Prix à la production PPI US (décembre)",
+   "title_it": "Prezzi alla produzione PPI USA (dicembre)",
+   "title_pt": "Preços no produtor PPI dos EUA (dezembro)",
+   "title_zh": "美国 PPI 生产者价格（12 月）"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "All day",
+   "title": "Martin Luther King Jr. Day: US markets closed",
+   "text": "",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Día de Martin Luther King: bolsas de EE. UU. cerradas",
+   "title_fr": "Martin Luther King Jr. Day : marchés US fermés",
+   "title_it": "Martin Luther King Jr. Day: mercati USA chiusi",
+   "title_pt": "Dia de Martin Luther King Jr.: mercados dos EUA fechados",
+   "title_zh": "马丁·路德·金纪念日：美国市场休市"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "2:00 pm ET",
+   "title": "Fed rate decision",
+   "text": "Jan 26-27 meeting. Provisional until confirmed by the Fed.",
+   "type": "Fed",
+   "imp": "high",
+   "title_es": "Decisión de tipos de la Fed",
+   "text_es": "Reunión del 26-27 de enero. Provisional hasta que lo confirme la Fed.",
+   "title_fr": "Décision de taux de la Fed",
+   "text_fr": "Réunion des 26-27 janv. Provisoire jusqu’à confirmation par la Fed.",
+   "title_it": "Decisione della Fed sui tassi",
+   "text_it": "Riunione del 26-27 gen. Provvisoria fino alla conferma della Fed.",
+   "title_pt": "Decisão de juros da Fed",
+   "text_pt": "Reunião de 26-27 jan. Provisória até confirmação da Fed.",
+   "title_zh": "美联储利率决议",
+   "text_zh": "1 月 26-27 日会议。美联储确认前为暂定。"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "8:30 ET",
+   "title": "US jobs report (January)",
+   "text": "",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (enero)",
+   "title_fr": "Rapport sur l’emploi US (janvier)",
+   "title_it": "Rapporto sul lavoro USA (gennaio)",
+   "title_pt": "Relatório de emprego dos EUA (janeiro)",
+   "title_zh": "美国就业报告（1 月）"
+  },
+  {
+   "date": "2027-02-11",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (January)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (enero)",
+   "title_fr": "Inflation CPI US (janvier)",
+   "title_it": "Inflazione CPI USA (gennaio)",
+   "title_pt": "Inflação CPI dos EUA (janeiro)",
+   "title_zh": "美国 CPI 通胀（1 月）"
+  },
+  {
+   "date": "2027-02-12",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (January)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (enero)",
+   "title_fr": "Prix à la production PPI US (janvier)",
+   "title_it": "Prezzi alla produzione PPI USA (gennaio)",
+   "title_pt": "Preços no produtor PPI dos EUA (janeiro)",
+   "title_zh": "美国 PPI 生产者价格（1 月）"
+  },
+  {
+   "date": "2027-02-15",
+   "time": "All day",
+   "title": "Presidents’ Day: US markets closed",
+   "text": "",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Día de los Presidentes: bolsas de EE. UU. cerradas",
+   "title_fr": "Presidents’ Day : marchés US fermés",
+   "title_it": "Presidents’ Day: mercati USA chiusi",
+   "title_pt": "Dia dos Presidentes: mercados dos EUA fechados",
+   "title_zh": "总统日：美国市场休市"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "8:30 ET",
+   "title": "US jobs report (February)",
+   "text": "",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (febrero)",
+   "title_fr": "Rapport sur l’emploi US (février)",
+   "title_it": "Rapporto sul lavoro USA (febbraio)",
+   "title_pt": "Relatório de emprego dos EUA (fevereiro)",
+   "title_zh": "美国就业报告（2 月）"
+  },
+  {
+   "date": "2027-03-10",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (February)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (febrero)",
+   "title_fr": "Inflation CPI US (février)",
+   "title_it": "Inflazione CPI USA (febbraio)",
+   "title_pt": "Inflação CPI dos EUA (fevereiro)",
+   "title_zh": "美国 CPI 通胀（2 月）"
+  },
+  {
+   "date": "2027-03-12",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (February)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (febrero)",
+   "title_fr": "Prix à la production PPI US (février)",
+   "title_it": "Prezzi alla produzione PPI USA (febbraio)",
+   "title_pt": "Preços no produtor PPI dos EUA (fevereiro)",
+   "title_zh": "美国 PPI 生产者价格（2 月）"
+  },
+  {
+   "date": "2027-03-17",
+   "time": "2:00 pm ET",
+   "title": "Fed rate decision",
+   "text": "Mar 16-17 meeting, with new projections. Provisional.",
+   "type": "Fed",
+   "imp": "high",
+   "title_es": "Decisión de tipos de la Fed",
+   "text_es": "Reunión del 16-17 de marzo, con nuevas proyecciones. Provisional.",
+   "title_fr": "Décision de taux de la Fed",
+   "text_fr": "Réunion des 16-17 mars, avec de nouvelles projections. Provisoire.",
+   "title_it": "Decisione della Fed sui tassi",
+   "text_it": "Riunione del 16-17 mar, con nuove proiezioni. Provvisoria.",
+   "title_pt": "Decisão de juros da Fed",
+   "text_pt": "Reunião de 16-17 mar., com novas projeções. Provisória.",
+   "title_zh": "美联储利率决议",
+   "text_zh": "3 月 16-17 日会议，公布新的经济预测。暂定。"
+  },
+  {
+   "date": "2027-03-26",
+   "time": "All day",
+   "title": "Good Friday: US markets closed",
+   "text": "",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Viernes Santo: bolsas de EE. UU. cerradas",
+   "title_fr": "Vendredi saint : marchés US fermés",
+   "title_it": "Venerdì Santo: mercati USA chiusi",
+   "title_pt": "Sexta-feira Santa: mercados dos EUA fechados",
+   "title_zh": "耶稣受难日：美国市场休市"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "8:30 ET",
+   "title": "US jobs report (March)",
+   "text": "",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (marzo)",
+   "title_fr": "Rapport sur l’emploi US (mars)",
+   "title_it": "Rapporto sul lavoro USA (marzo)",
+   "title_pt": "Relatório de emprego dos EUA (março)",
+   "title_zh": "美国就业报告（3 月）"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (March)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (marzo)",
+   "title_fr": "Inflation CPI US (mars)",
+   "title_it": "Inflazione CPI USA (marzo)",
+   "title_pt": "Inflação CPI dos EUA (março)",
+   "title_zh": "美国 CPI 通胀（3 月）"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (March)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (marzo)",
+   "title_fr": "Prix à la production PPI US (mars)",
+   "title_it": "Prezzi alla produzione PPI USA (marzo)",
+   "title_pt": "Preços no produtor PPI dos EUA (março)",
+   "title_zh": "美国 PPI 生产者价格（3 月）"
+  },
+  {
+   "date": "2027-04-28",
+   "time": "2:00 pm ET",
+   "title": "Fed rate decision",
+   "text": "Apr 27-28 meeting. Provisional.",
+   "type": "Fed",
+   "imp": "high",
+   "title_es": "Decisión de tipos de la Fed",
+   "text_es": "Reunión del 27-28 de abril. Provisional.",
+   "title_fr": "Décision de taux de la Fed",
+   "text_fr": "Réunion des 27-28 avr. Provisoire.",
+   "title_it": "Decisione della Fed sui tassi",
+   "text_it": "Riunione del 27-28 apr. Provvisoria.",
+   "title_pt": "Decisão de juros da Fed",
+   "text_pt": "Reunião de 27-28 abr. Provisória.",
+   "title_zh": "美联储利率决议",
+   "text_zh": "4 月 27-28 日会议。暂定。"
+  },
+  {
+   "date": "2027-05-07",
+   "time": "8:30 ET",
+   "title": "US jobs report (April)",
+   "text": "",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (abril)",
+   "title_fr": "Rapport sur l’emploi US (avril)",
+   "title_it": "Rapporto sul lavoro USA (aprile)",
+   "title_pt": "Relatório de emprego dos EUA (abril)",
+   "title_zh": "美国就业报告（4 月）"
+  },
+  {
+   "date": "2027-05-12",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (April)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (abril)",
+   "title_fr": "Inflation CPI US (avril)",
+   "title_it": "Inflazione CPI USA (aprile)",
+   "title_pt": "Inflação CPI dos EUA (abril)",
+   "title_zh": "美国 CPI 通胀（4 月）"
+  },
+  {
+   "date": "2027-05-13",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (April)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (abril)",
+   "title_fr": "Prix à la production PPI US (avril)",
+   "title_it": "Prezzi alla produzione PPI USA (aprile)",
+   "title_pt": "Preços no produtor PPI dos EUA (abril)",
+   "title_zh": "美国 PPI 生产者价格（4 月）"
+  },
+  {
+   "date": "2027-05-31",
+   "time": "All day",
+   "title": "Memorial Day: US markets closed",
+   "text": "",
+   "type": "Holiday",
+   "imp": "high",
+   "title_es": "Memorial Day: bolsas de EE. UU. cerradas",
+   "title_fr": "Memorial Day : marchés US fermés",
+   "title_it": "Memorial Day: mercati USA chiusi",
+   "title_pt": "Memorial Day: mercados dos EUA fechados",
+   "title_zh": "阵亡将士纪念日：美国市场休市"
+  },
+  {
+   "date": "2027-06-04",
+   "time": "8:30 ET",
+   "title": "US jobs report (May)",
+   "text": "",
+   "type": "Jobs",
+   "imp": "high",
+   "title_es": "Informe de empleo de EE. UU. (mayo)",
+   "title_fr": "Rapport sur l’emploi US (mai)",
+   "title_it": "Rapporto sul lavoro USA (maggio)",
+   "title_pt": "Relatório de emprego dos EUA (maio)",
+   "title_zh": "美国就业报告（5 月）"
+  },
+  {
+   "date": "2027-06-09",
+   "time": "2:00 pm ET",
+   "title": "Fed rate decision",
+   "text": "Jun 8-9 meeting, with new projections. Provisional.",
+   "type": "Fed",
+   "imp": "high",
+   "title_es": "Decisión de tipos de la Fed",
+   "text_es": "Reunión del 8-9 de junio, con nuevas proyecciones. Provisional.",
+   "title_fr": "Décision de taux de la Fed",
+   "text_fr": "Réunion des 8-9 juin, avec de nouvelles projections. Provisoire.",
+   "title_it": "Decisione della Fed sui tassi",
+   "text_it": "Riunione dell’8-9 giu, con nuove proiezioni. Provvisoria.",
+   "title_pt": "Decisão de juros da Fed",
+   "text_pt": "Reunião de 8-9 jun., com novas projeções. Provisória.",
+   "title_zh": "美联储利率决议",
+   "text_zh": "6 月 8-9 日会议，公布新的经济预测。暂定。"
+  },
+  {
+   "date": "2027-06-10",
+   "time": "8:30 ET",
+   "title": "US CPI inflation (May)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "high",
+   "title_es": "Inflación IPC de EE. UU. (mayo)",
+   "title_fr": "Inflation CPI US (mai)",
+   "title_it": "Inflazione CPI USA (maggio)",
+   "title_pt": "Inflação CPI dos EUA (maio)",
+   "title_zh": "美国 CPI 通胀（5 月）"
+  },
+  {
+   "date": "2027-06-11",
+   "time": "8:30 ET",
+   "title": "US PPI producer prices (May)",
+   "text": "",
+   "type": "Inflation",
+   "imp": "medium",
+   "title_es": "Precios de producción PPI de EE. UU. (mayo)",
+   "title_fr": "Prix à la production PPI US (mai)",
+   "title_it": "Prezzi alla produzione PPI USA (maggio)",
+   "title_pt": "Preços no produtor PPI dos EUA (maio)",
+   "title_zh": "美国 PPI 生产者价格（5 月）"
+  }
+ ],
+ "plans": [
+  {
+   "name": "Free",
+   "price": "$0",
+   "intro": "Everything you need, free",
+   "intro_es": "Todo lo esencial, gratis",
+   "features": "Daily news on Wall Street, Asia and crypto\nLive price bubbles: crypto, Wall Street, Nasdaq and commodities\nEconomic calendar in US and European time\nAsk Wallie: up to 10 questions a day about the market\nFree daily market report by email (leave your email)\nVideos, search and favorites · no annoying ads",
+   "features_es": "Noticias diarias de Wall Street, Asia y cripto\nBurbujas de precios en directo: cripto, Wall Street, Nasdaq y materias primas\nCalendario económico en hora de EE. UU. y hora europea\nPregúntale a Wallie: hasta 10 preguntas al día sobre el mercado\nInforme diario del mercado gratis por email (deja tu email)\nVídeos, buscador y favoritos · sin anuncios molestos"
+  },
+  {
+   "name": "Premium",
+   "price": "Coming soon",
+   "intro": "Everything in Free, plus:",
+   "intro_es": "Todo lo del plan Gratis, más:",
+   "features": "Wallie, your virtual assistant: unlimited questions*\nBreaking-news email alerts the moment it happens*\nDaily morning and closing reports*\nInstant alerts by Telegram*\nDeeper analysis and live charts*",
+   "features_es": "Wallie, tu asistente virtual: preguntas ilimitadas*\nAvisos por email de última hora al momento*\nInformes diarios de apertura y cierre*\nAvisos al instante por Telegram*\nAnálisis más profundo y gráficos en directo*"
+  }
+ ],
+ "footer": "Top stories, Fri Dec 4 (updated 16:17 European time): AI doubts hit the Nasdaq as Wall Street opens lower; US payrolls fall by 6,000 in November; Trump signs the BAAJA permitting law; bitcoin slides to about $51,100 with the Fear & Greed index at 7; altcoins fall less than bitcoin; Tesla and SpaceX cool hopes of an imminent merger. Each story names its sources and date. Not financial advice.",
+ "pricing": {
+  "title": "Wallblock News plans",
+  "subtitle": "Start free today. Premium, with Wallie as your virtual assistant and breaking-news email alerts, is coming soon. Nothing is charged yet.",
+  "popular": "Premium",
+  "compare": [
+   [
+    "News",
+    "Daily market news: Wall Street, Asia, crypto",
+    "yes",
+    "yes"
+   ],
+   [
+    "News",
+    "Breaking-news email alerts",
+    "no",
+    "soon"
+   ],
+   [
+    "News",
+    "Deeper analysis and context",
+    "no",
+    "soon"
+   ],
+   [
+    "Markets",
+    "Live price bubbles and price bar",
+    "yes",
+    "yes"
+   ],
+   [
+    "Markets",
+    "Economic calendar in US and European time",
+    "yes",
+    "yes"
+   ],
+   [
+    "Markets",
+    "Live charts",
+    "no",
+    "soon"
+   ],
+   [
+    "Wallie AI",
+    "Ask Wallie about the market",
+    "10 questions",
+    "Unlimited*"
+   ],
+   [
+    "Wallie AI",
+    "Wallie as your virtual assistant",
+    "no",
+    "soon"
+   ],
+   [
+    "Reports",
+    "Daily market report by email",
+    "yes",
+    "yes"
+   ],
+   [
+    "Reports",
+    "Morning and closing reports",
+    "no",
+    "soon"
+   ],
+   [
+    "Alerts",
+    "Instant alerts by Telegram",
+    "no",
+    "soon"
+   ],
+   [
+    "Extras",
+    "Videos, search and favorites",
+    "yes",
+    "yes"
+   ],
+   [
+    "Extras",
+    "Ads",
+    "None",
+    "None"
+   ]
+  ],
+  "faq": [
+   [
+    "Can I cancel anytime?",
+    "Yes. When payments launch you will be able to cancel in one click from your account, with no penalty. You keep access until the end of the period you paid for."
+   ],
+   [
+    "Which payment methods will you accept?",
+    "Card in US dollars or euros, and PayPal. Payments are not live yet, so nothing is charged today."
+   ],
+   [
+    "Can I change plans later?",
+    "Yes. You will be able to move up or down between Free, Pro and Premium at any time."
+   ],
+   [
+    "What does “Coming soon” mean?",
+    "Those features are in preparation. They will be added to the plan without extra cost once they are ready."
+   ],
+   [
+    "Is WallBlock investment advice?",
+    "No. WallBlock News and Wallie inform about the markets only. Nothing on the site is a recommendation to buy or sell."
+   ]
+  ],
+  "title_es": "Planes de Wallblock News",
+  "subtitle_es": "Empieza gratis hoy. Premium, con Wallie como asistente virtual y avisos por email de última hora, llegará muy pronto. Ahora no se cobra nada.",
+  "compare_es": [
+   [
+    "Noticias",
+    "Noticias diarias de los mercados: Wall Street, Asia, cripto"
+   ],
+   [
+    "Noticias",
+    "Avisos por email de última hora"
+   ],
+   [
+    "Noticias",
+    "Análisis y contexto más profundos"
+   ],
+   [
+    "Mercados",
+    "Burbujas de precios en directo y barra de precios"
+   ],
+   [
+    "Mercados",
+    "Calendario económico en hora de EE. UU. y europea"
+   ],
+   [
+    "Mercados",
+    "Gráficos en directo"
+   ],
+   [
+    "Wallie IA",
+    "Pregúntale a Wallie sobre el mercado"
+   ],
+   [
+    "Wallie IA",
+    "Wallie como tu asistente virtual"
+   ],
+   [
+    "Informes",
+    "Informe diario del mercado por email"
+   ],
+   [
+    "Informes",
+    "Informes de apertura y cierre"
+   ],
+   [
+    "Avisos",
+    "Avisos al instante por Telegram"
+   ],
+   [
+    "Extras",
+    "Vídeos, buscador y favoritos"
+   ],
+   [
+    "Extras",
+    "Anuncios"
+   ]
+  ],
+  "faq_es": [
+   [
+    "¿Puedo cancelar cuando quiera?",
+    "Sí. Cuando lancemos los pagos podrás cancelar con un clic desde tu cuenta, sin penalización. Mantienes el acceso hasta el final del periodo pagado."
+   ],
+   [
+    "¿Qué formas de pago aceptaréis?",
+    "Tarjeta en dólares o euros, y PayPal. Los pagos aún no están activos, así que hoy no se cobra nada."
+   ],
+   [
+    "¿Puedo cambiar de plan después?",
+    "Sí. Podrás pasar de Free a Pro o Premium, o volver, cuando quieras."
+   ],
+   [
+    "¿Qué significa «Próximamente»?",
+    "Son funciones en preparación. Se añadirán al plan sin coste extra cuando estén listas."
+   ],
+   [
+    "¿WallBlock es asesoramiento de inversión?",
+    "No. WallBlock News y Wallie solo informan sobre los mercados. Nada en la web es una recomendación de compra o venta."
+   ]
+  ],
+  "faq_fr": [
+   [
+    "Puis-je résilier à tout moment ?",
+    "Oui. Au lancement des paiements, vous pourrez résilier en un clic depuis votre compte, sans pénalité. Vous gardez l’accès jusqu’à la fin de la période payée."
+   ],
+   [
+    "Quels moyens de paiement accepterez-vous ?",
+    "Carte en dollars américains ou en euros, et PayPal. Les paiements ne sont pas encore actifs : rien n’est facturé aujourd’hui."
+   ],
+   [
+    "Puis-je changer d’offre plus tard ?",
+    "Oui. Vous pourrez passer à tout moment entre Gratuit, Pro et Premium."
+   ],
+   [
+    "Que signifie « Bientôt » ?",
+    "Ces fonctions sont en préparation. Elles seront ajoutées à l’offre sans coût supplémentaire dès qu’elles seront prêtes."
+   ],
+   [
+    "WallBlock est-il un conseil en investissement ?",
+    "Non. WallBlock News et Wallie informent uniquement sur les marchés. Rien sur le site n’est une recommandation d’achat ou de vente."
+   ]
+  ],
+  "faq_it": [
+   [
+    "Posso disdire quando voglio?",
+    "Sì. Quando partiranno i pagamenti potrai disdire con un clic dal tuo account, senza penali. Mantieni l’accesso fino alla fine del periodo pagato."
+   ],
+   [
+    "Quali metodi di pagamento accetterete?",
+    "Carta in dollari USA o euro e PayPal. I pagamenti non sono ancora attivi, quindi oggi non viene addebitato nulla."
+   ],
+   [
+    "Posso cambiare piano in seguito?",
+    "Sì. Potrai passare tra Gratis, Pro e Premium in qualsiasi momento."
+   ],
+   [
+    "Cosa significa «Presto disponibile»?",
+    "Quelle funzioni sono in preparazione. Saranno aggiunte al piano senza costi extra appena pronte."
+   ],
+   [
+    "WallBlock è una consulenza di investimento?",
+    "No. WallBlock News e Wallie informano soltanto sui mercati. Nulla sul sito è una raccomandazione di acquisto o vendita."
+   ]
+  ],
+  "faq_pt": [
+   [
+    "Posso cancelar a qualquer momento?",
+    "Sim. Quando os pagamentos arrancarem, poderá cancelar com um clique a partir da sua conta, sem penalização. Mantém o acesso até ao fim do período pago."
+   ],
+   [
+    "Que métodos de pagamento vão aceitar?",
+    "Cartão em dólares americanos ou euros, e PayPal. Os pagamentos ainda não estão ativos, por isso hoje nada é cobrado."
+   ],
+   [
+    "Posso mudar de plano mais tarde?",
+    "Sim. Poderá mudar entre Grátis, Pro e Premium a qualquer momento."
+   ],
+   [
+    "O que significa «Em breve»?",
+    "Essas funcionalidades estão em preparação. Serão adicionadas ao plano sem custo extra assim que estiverem prontas."
+   ],
+   [
+    "A WallBlock é aconselhamento de investimento?",
+    "Não. A WallBlock News e o Wallie apenas informam sobre os mercados. Nada no site é uma recomendação de compra ou venda."
+   ]
+  ],
+  "faq_zh": [
+   [
+    "可以随时取消吗？",
+    "可以。支付功能上线后，你可以在账户中一键取消，无任何违约金，并可使用至已付费周期结束。"
+   ],
+   [
+    "将支持哪些付款方式？",
+    "美元或欧元银行卡，以及 PayPal。支付功能尚未开放，因此目前不会收取任何费用。"
+   ],
+   [
+    "以后可以更换方案吗？",
+    "可以。你可以随时在免费、Pro 和 Premium 之间升级或降级。"
+   ],
+   [
+    "“即将推出”是什么意思？",
+    "这些功能正在准备中，准备就绪后将免费加入相应方案。"
+   ],
+   [
+    "WallBlock 是投资建议吗？",
+    "不是。WallBlock News 和 Wallie 仅提供市场信息，网站上的任何内容都不是买卖建议。"
+   ]
+  ]
+ },
+ "site": {
+  "about": "WallBlock News is a digital market-news outlet covering Wall Street and global markets: US politics and the Fed, Asia, crypto, ETFs, commodities, company earnings, economic data and geopolitics. Breaking News brings the stories that move markets as they happen. Our AI agents explain both sides of the market: Wallie is our guide, Bullish shows the bullish view and the opportunities, and Bearish shows the bearish view and the risks. We follow leading international sources every day and use AI tools to gather and summarize the news, reviewing each story before it is published. Our mission is to make market news clear and accessible to everyone. WallBlock News informs; it does not give investment advice.",
+  "disclaimer": "WallBlock News is for information only. It is not investment, financial, tax or legal advice, and nothing on this site is a recommendation to buy or sell any asset.\n\nPrices and figures may be delayed or approximate. Always check the original sources, which are named on each story. Summaries are written with the help of AI from public news sources and may contain errors.\n\nInvesting involves risk, including the loss of the money you invest.",
+  "privacy": "You don’t need an account to read WallBlock News, and the site uses no advertising trackers.\n\nYour favorites, color theme and voice settings are saved only in your own browser.\n\nWallie answers using only the news on this site. If AI answers are switched on, your question is sent to an AI provider (Anthropic) to write the reply; this site does not store your questions.\n\nLinks to TradingView, Finviz, Cointelegraph and other sites open those sites, which have their own privacy policies.",
+  "terms": "You may read and share WallBlock News for personal use. Content can change at any time and may contain errors.\n\nPaid plans (Pro and Premium) are not available yet. Their features and prices may change before launch.",
+  "contact": "wallblocknews@gmail.com",
+  "socials": [
+   {
+    "label": "TikTok",
+    "url": "https://www.tiktok.com/@wallblocknews"
+   },
+   {
+    "label": "X",
+    "url": "https://x.com/wallblocknews"
+   },
+   {
+    "label": "Telegram",
+    "url": "https://t.me/wallblocknew"
+   }
+  ],
+  "about_es": "WallBlock News es un medio digital de información financiera centrado en Wall Street y los mercados internacionales: política de EE. UU. y la Fed, Asia, cripto, ETF, materias primas, resultados de empresas, datos económicos y geopolítica. En Breaking News te contamos al momento lo que mueve los mercados. Nuestros agentes de IA explican las dos caras del mercado: Wallie es nuestro guía, Bullish muestra la visión alcista y las oportunidades, y Bearish la visión bajista y los riesgos. Seguimos a diario fuentes internacionales de referencia y usamos herramientas de IA para recopilar y resumir la información, revisando cada noticia antes de publicarla. Nuestra misión es que la información de los mercados sea clara y accesible para todos. WallBlock News informa; no ofrece asesoramiento de inversión.",
+  "disclaimer_es": "WallBlock News es solo informativo. No es asesoramiento de inversión, financiero, fiscal ni legal, y nada en esta web es una recomendación de comprar o vender ningún activo.\n\nLos precios y cifras pueden tener retraso o ser aproximados. Comprueba siempre las fuentes originales, que se citan en cada noticia. Los resúmenes se redactan con ayuda de IA a partir de fuentes públicas y pueden contener errores.\n\nInvertir conlleva riesgos, incluida la pérdida del dinero invertido.",
+  "privacy_es": "No necesitas cuenta para leer WallBlock News y la web no usa rastreadores publicitarios.\n\nTus favoritos, el tema de colores y los ajustes de voz se guardan solo en tu navegador.\n\nWallie responde usando solo las noticias de este sitio. Si las respuestas con IA están activadas, tu pregunta se envía a un proveedor de IA (Anthropic) para redactar la respuesta; este sitio no guarda tus preguntas.\n\nLos enlaces a TradingView, Finviz, Cointelegraph y otras webs abren esas webs, que tienen sus propias políticas de privacidad.",
+  "terms_es": "Puedes leer y compartir WallBlock News para uso personal. El contenido puede cambiar en cualquier momento y contener errores.\n\nLos planes de pago (Pro y Premium) aún no están disponibles. Sus funciones y precios pueden cambiar antes del lanzamiento.",
+  "about_fr": "WallBlock News est un média numérique d’information financière consacré à Wall Street et aux marchés mondiaux : politique américaine et Fed, Asie, crypto, ETF, matières premières, résultats d’entreprises, données économiques et géopolitique. Breaking News relaie en direct ce qui fait bouger les marchés. Nos agents IA expliquent les deux faces du marché : Wallie est notre guide, Bullish présente la vision haussière et les opportunités, Bearish la vision baissière et les risques. Nous suivons chaque jour des sources internationales de référence et utilisons des outils d’IA pour rassembler et résumer l’information, en vérifiant chaque article avant publication. Notre mission : rendre l’information de marché claire et accessible à tous. WallBlock News informe ; il ne donne pas de conseil en investissement.",
+  "disclaimer_fr": "WallBlock News est fourni à titre d’information uniquement. Ce n’est pas un conseil en investissement, financier, fiscal ou juridique, et rien sur ce site n’est une recommandation d’acheter ou de vendre un actif.\n\nLes prix et chiffres peuvent être différés ou approximatifs. Vérifiez toujours les sources originales, citées dans chaque article. Les résumés sont rédigés avec l’aide de l’IA à partir de sources d’information publiques et peuvent contenir des erreurs.\n\nInvestir comporte des risques, y compris la perte de l’argent investi.",
+  "privacy_fr": "Vous n’avez pas besoin de compte pour lire WallBlock News, et le site n’utilise aucun traceur publicitaire.\n\nVos favoris, votre thème de couleur et vos réglages de voix sont enregistrés uniquement dans votre navigateur.\n\nWallie répond uniquement à partir des actualités de ce site. Si les réponses par IA sont activées, votre question est envoyée à un fournisseur d’IA (Anthropic) pour rédiger la réponse ; ce site ne conserve pas vos questions.\n\nLes liens vers TradingView, Finviz, Cointelegraph et d’autres sites ouvrent ces sites, qui ont leurs propres politiques de confidentialité.",
+  "terms_fr": "Vous pouvez lire et partager WallBlock News pour un usage personnel. Le contenu peut changer à tout moment et contenir des erreurs.\n\nLes offres payantes (Pro et Premium) ne sont pas encore disponibles. Leurs fonctions et prix peuvent changer avant le lancement.",
+  "about_it": "WallBlock News è una testata digitale di informazione finanziaria dedicata a Wall Street e ai mercati globali: politica USA e Fed, Asia, cripto, ETF, materie prime, utili aziendali, dati economici e geopolitica. Con Breaking News ti raccontiamo in tempo reale ciò che muove i mercati. I nostri agenti IA spiegano le due facce del mercato: Wallie è la nostra guida, Bullish mostra la visione rialzista e le opportunità, Bearish quella ribassista e i rischi. Seguiamo ogni giorno fonti internazionali di riferimento e usiamo strumenti di IA per raccogliere e riassumere le notizie, verificando ogni articolo prima della pubblicazione. La nostra missione è rendere l’informazione sui mercati chiara e accessibile a tutti. WallBlock News informa; non offre consulenza sugli investimenti.",
+  "disclaimer_it": "WallBlock News ha solo scopo informativo. Non è una consulenza di investimento, finanziaria, fiscale o legale, e nulla su questo sito è una raccomandazione ad acquistare o vendere un’attività.\n\nPrezzi e dati possono essere in ritardo o approssimativi. Controlla sempre le fonti originali, indicate in ogni notizia. I riassunti sono scritti con l’aiuto dell’IA a partire da fonti di notizie pubbliche e possono contenere errori.\n\nInvestire comporta rischi, inclusa la perdita del denaro investito.",
+  "privacy_it": "Non serve un account per leggere WallBlock News e il sito non usa tracker pubblicitari.\n\nI tuoi preferiti, il tema colore e le impostazioni della voce sono salvati solo nel tuo browser.\n\nWallie risponde usando solo le notizie di questo sito. Se le risposte con IA sono attivate, la tua domanda viene inviata a un fornitore di IA (Anthropic) per scrivere la risposta; questo sito non conserva le tue domande.\n\nI link a TradingView, Finviz, Cointelegraph e altri siti aprono quei siti, che hanno le proprie informative sulla privacy.",
+  "terms_it": "Puoi leggere e condividere WallBlock News per uso personale. I contenuti possono cambiare in qualsiasi momento e contenere errori.\n\nI piani a pagamento (Pro e Premium) non sono ancora disponibili. Funzioni e prezzi possono cambiare prima del lancio.",
+  "about_pt": "A WallBlock News é um meio digital de informação financeira focado em Wall Street e nos mercados globais: política dos EUA e Fed, Ásia, cripto, ETF, matérias-primas, resultados de empresas, dados económicos e geopolítica. No Breaking News contamos no momento o que mexe com os mercados. Os nossos agentes de IA explicam os dois lados do mercado: Wallie é o nosso guia, Bullish mostra a visão de alta e as oportunidades, e Bearish a visão de baixa e os riscos. Acompanhamos diariamente fontes internacionais de referência e usamos ferramentas de IA para recolher e resumir a informação, revendo cada notícia antes de a publicar. A nossa missão é tornar a informação dos mercados clara e acessível a todos. A WallBlock News informa; não presta aconselhamento de investimento.",
+  "disclaimer_pt": "A WallBlock News é apenas informativa. Não é aconselhamento de investimento, financeiro, fiscal ou jurídico, e nada neste site é uma recomendação para comprar ou vender qualquer ativo.\n\nOs preços e valores podem ter atraso ou ser aproximados. Confirme sempre as fontes originais, indicadas em cada notícia. Os resumos são escritos com a ajuda de IA a partir de fontes de notícias públicas e podem conter erros.\n\nInvestir envolve riscos, incluindo a perda do dinheiro investido.",
+  "privacy_pt": "Não precisa de conta para ler a WallBlock News, e o site não usa rastreadores publicitários.\n\nOs seus favoritos, tema de cores e definições de voz ficam guardados apenas no seu navegador.\n\nA Wallie responde usando apenas as notícias deste site. Se as respostas com IA estiverem ativadas, a sua pergunta é enviada a um fornecedor de IA (Anthropic) para redigir a resposta; este site não guarda as suas perguntas.\n\nOs links para TradingView, Finviz, Cointelegraph e outros sites abrem esses sites, que têm as suas próprias políticas de privacidade.",
+  "terms_pt": "Pode ler e partilhar a WallBlock News para uso pessoal. O conteúdo pode mudar a qualquer momento e conter erros.\n\nOs planos pagos (Pro e Premium) ainda não estão disponíveis. As funcionalidades e os preços podem mudar antes do lançamento.",
+  "about_zh": "WallBlock News 是一家专注华尔街与全球市场的数字财经媒体，涵盖美国政治与美联储、亚洲、加密货币、ETF、大宗商品、企业财报、经济数据和地缘政治。“突发新闻”第一时间报道影响市场的消息。我们的AI智能体从两个角度解读市场：Wallie是我们的向导，Bullish展示看涨观点与机会，Bearish展示看跌观点与风险。我们每天跟踪权威国际信息源，借助AI工具收集和总结新闻，每篇内容发布前均经审核。我们的使命是让市场信息清晰易懂、人人可及。WallBlock News 只提供信息，不构成投资建议。",
+  "disclaimer_zh": "WallBlock News 仅供参考。它不构成投资、财务、税务或法律建议，本网站上的任何内容都不是买卖任何资产的推荐。\n\n价格和数据可能存在延迟或为近似值。请务必查看每条新闻中注明的原始来源。摘要借助 AI 根据公开新闻来源撰写，可能存在错误。\n\n投资有风险，包括损失所投入的资金。",
+  "privacy_zh": "阅读 WallBlock News 无需注册账户，网站不使用广告追踪器。\n\n你的收藏、配色主题和语音设置只保存在你自己的浏览器中。\n\nWallie 只根据本站的新闻作答。如果开启了 AI 回答，你的问题会发送给 AI 服务商（Anthropic）以生成回复；本站不会保存你的问题。\n\nTradingView、Finviz、Cointelegraph 等网站的链接会打开这些网站，它们有各自的隐私政策。",
+  "terms_zh": "你可以出于个人用途阅读和分享 WallBlock News。内容可能随时变化，也可能存在错误。\n\n付费方案（Pro 和 Premium）尚未开放，其功能和价格在上线前可能变化。"
+ },
+ "panels": {
+  "asof": "Latest data · Dec 4",
+  "asof_es": "Últimos datos · 4 dic",
+  "items": [
+   {
+    "title": "Fed · December meeting",
+    "title_es": "Fed · reunión de diciembre",
+    "value": "5.1 %",
+    "sub": "odds of a 50 bp hike at the December 9 meeting; a 25 bp hike is priced at 94.9%",
+    "sub_es": "prob. de subida de 50 pb en la reunión del 9 de diciembre; la de 25 pb está descontada al 94,9 %",
+    "bar": 5,
+    "src": "CME FedWatch · Dec 4, 2026, ≈15:20 European time",
+    "value_es": "5,1 %"
+   },
+   {
+    "title": "US 10-year yield",
+    "title_es": "Bono 10 años EE. UU.",
+    "value": "5.02 %",
+    "sub": "5.02% on Fri Dec 4, 0.07 points lower than Thursday · above 5%",
+    "sub_es": "5,02 % el vie 4 dic, 0,07 puntos menos que el jueves · por encima del 5 %",
+    "src": "Trading Economics · Dec 4, 2026",
+    "value_es": "5,02 %"
+   }
+  ]
+ },
+ "heatCrypto": {
+  "asof": "Dec 4 · 24 h",
+  "asof_es": "4 dic · 24 h",
+  "src": "CoinGecko (Dec 4, ≈16:08 European time)",
+  "items": [
+   {
+    "name": "BTC",
+    "pct": -2.6,
+    "link": "https://www.tradingview.com/symbols/BTCUSD/",
+    "span": [
+     3,
+     2
+    ]
+   },
+   {
+    "name": "ETH",
+    "pct": -0.6,
+    "link": "https://www.tradingview.com/symbols/ETHUSD/",
+    "span": [
+     2,
+     2
+    ]
+   },
+   {
+    "name": "XRP",
+    "pct": -7.5,
+    "link": "https://www.tradingview.com/symbols/XRPUSD/"
+   },
+   {
+    "name": "BNB",
+    "pct": -2.6,
+    "link": "https://www.tradingview.com/symbols/BNBUSD/"
+   },
+   {
+    "name": "SOL",
+    "pct": -2.3,
+    "link": "https://www.tradingview.com/symbols/SOLUSD/"
+   },
+   {
+    "name": "HYPE",
+    "pct": -1.1,
+    "link": "https://www.tradingview.com/symbols/HYPEUSD/"
+   },
+   {
+    "name": "DOGE",
+    "pct": -0.4,
+    "link": "https://www.tradingview.com/symbols/DOGEUSD/"
+   },
+   {
+    "name": "TRX",
+    "pct": -0.5,
+    "link": "https://www.tradingview.com/symbols/TRXUSD/"
+   },
+   {
+    "name": "ADA",
+    "pct": -1.8,
+    "link": "https://www.tradingview.com/symbols/ADAUSD/"
+   },
+   {
+    "name": "AVAX",
+    "pct": -2.0,
+    "link": "https://www.tradingview.com/symbols/AVAXUSD/"
+   }
+  ]
+ },
+ "footer_es": "Noticias clave, vie 4 dic (actualizado a las 16:17, hora europea): las dudas sobre la IA golpean al Nasdaq con Wall Street a la baja; el empleo de EE. UU. cae en 6.000 puestos en noviembre; Trump firma la ley de permisos BAAJA; bitcoin cae hasta unos 51.100 $ con el índice de Miedo y Codicia en 7; las altcoins caen menos que bitcoin; Tesla y SpaceX enfrían las expectativas de una fusión inminente. Cada noticia indica sus fuentes y fecha. No es asesoramiento financiero.",
+ "heroVideo_es": "assets/wallblock-intro-es.mp4",
+ "bubbles": {
+  "source": "CoinGecko (top 100 by market cap, 24 h change)",
+  "coins": [
+   {
+    "r": 1,
+    "n": "Bitcoin",
+    "s": "BTC",
+    "p": 51316,
+    "mc": 1031240578769,
+    "d1": -2.63
+   },
+   {
+    "r": 2,
+    "n": "Ethereum",
+    "s": "ETH",
+    "p": 1561.4,
+    "mc": 190730843117,
+    "d1": -0.6
+   },
+   {
+    "r": 3,
+    "n": "Tether",
+    "s": "USDT",
+    "p": 0.998697,
+    "mc": 172450671334,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 4,
+    "n": "USDC",
+    "s": "USDC",
+    "p": 0.999149,
+    "mc": 68307861083,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 5,
+    "n": "BNB",
+    "s": "BNB",
+    "p": 501.86,
+    "mc": 65902902314,
+    "d1": -2.57
+   },
+   {
+    "r": 6,
+    "n": "XRP",
+    "s": "XRP",
+    "p": 0.810493,
+    "mc": 51440642555,
+    "d1": -7.5
+   },
+   {
+    "r": 7,
+    "n": "Solana",
+    "s": "SOL",
+    "p": 64.68,
+    "mc": 38318095182,
+    "d1": -2.28
+   },
+   {
+    "r": 8,
+    "n": "Figure Heloc",
+    "s": "FIGR_HELOC",
+    "p": 1.036,
+    "mc": 28634333242,
+    "d1": -1.76
+   },
+   {
+    "r": 9,
+    "n": "TRON",
+    "s": "TRX",
+    "p": 0.282107,
+    "mc": 26819146322,
+    "d1": -0.48
+   },
+   {
+    "r": 10,
+    "n": "Zcash",
+    "s": "ZEC",
+    "p": 902.44,
+    "mc": 15376369047,
+    "d1": 5.79
+   },
+   {
+    "r": 11,
+    "n": "Hyperliquid",
+    "s": "HYPE",
+    "p": 62.67,
+    "mc": 14882620096,
+    "d1": -1.08
+   },
+   {
+    "r": 12,
+    "n": "Dogecoin",
+    "s": "DOGE",
+    "p": 0.055288,
+    "mc": 8669764348,
+    "d1": -0.42
+   },
+   {
+    "r": 13,
+    "n": "LEO Token",
+    "s": "LEO",
+    "p": 9.18,
+    "mc": 8443910909,
+    "d1": 1.64
+   },
+   {
+    "r": 14,
+    "n": "USDS",
+    "s": "USDS",
+    "p": 1.0,
+    "mc": 6943538173,
+    "d1": -0.02,
+    "st": 1
+   },
+   {
+    "r": 15,
+    "n": "Chainlink",
+    "s": "LINK",
+    "p": 8.4,
+    "mc": 6437973488,
+    "d1": -1.79
+   },
+   {
+    "r": 16,
+    "n": "WhiteBIT Coin",
+    "s": "WBT",
+    "p": 52.68,
+    "mc": 6233912655,
+    "d1": -2.33
+   },
+   {
+    "r": 17,
+    "n": "Monero",
+    "s": "XMR",
+    "p": 324.16,
+    "mc": 6106255938,
+    "d1": -5.23
+   },
+   {
+    "r": 18,
+    "n": "Cardano",
+    "s": "ADA",
+    "p": 0.137626,
+    "mc": 5169114522,
+    "d1": -1.85
+   },
+   {
+    "r": 19,
+    "n": "Ethena USDe",
+    "s": "USDE",
+    "p": 0.998897,
+    "mc": 4811768818,
+    "d1": -0.02,
+    "st": 1
+   },
+   {
+    "r": 20,
+    "n": "NEAR Protocol",
+    "s": "NEAR",
+    "p": 3.27,
+    "mc": 4286612270,
+    "d1": -4.62
+   },
+   {
+    "r": 21,
+    "n": "Dai",
+    "s": "DAI",
+    "p": 1.0,
+    "mc": 4266064670,
+    "d1": 0.02,
+    "st": 1
+   },
+   {
+    "r": 22,
+    "n": "Stellar",
+    "s": "XLM",
+    "p": 0.111851,
+    "mc": 3969700582,
+    "d1": -3.93
+   },
+   {
+    "r": 23,
+    "n": "Bitcoin Cash",
+    "s": "BCH",
+    "p": 196.77,
+    "mc": 3959625993,
+    "d1": -4.05
+   },
+   {
+    "r": 24,
+    "n": "Litecoin",
+    "s": "LTC",
+    "p": 38.95,
+    "mc": 3032044214,
+    "d1": -1.82
+   },
+   {
+    "r": 25,
+    "n": "Tether Gold",
+    "s": "XAUT",
+    "p": 3702.19,
+    "mc": 2993408817,
+    "d1": -1.14
+   },
+   {
+    "r": 26,
+    "n": "Ripple USD",
+    "s": "RLUSD",
+    "p": 0.999995,
+    "mc": 2801746260,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 27,
+    "n": "Canton",
+    "s": "CC",
+    "p": 0.069656,
+    "mc": 2797135354,
+    "d1": -2.14
+   },
+   {
+    "r": 28,
+    "n": "Avalanche",
+    "s": "AVAX",
+    "p": 6.03,
+    "mc": 2692998437,
+    "d1": -1.99
+   },
+   {
+    "r": 29,
+    "n": "Sui",
+    "s": "SUI",
+    "p": 0.625188,
+    "mc": 2597523549,
+    "d1": -1.29
+   },
+   {
+    "r": 30,
+    "n": "Uniswap",
+    "s": "UNI",
+    "p": 4.2,
+    "mc": 2543013824,
+    "d1": -7.48
+   },
+   {
+    "r": 31,
+    "n": "Bitway",
+    "s": "BTW",
+    "p": 2.53,
+    "mc": 2517870882,
+    "d1": 3.91
+   },
+   {
+    "r": 32,
+    "n": "Global Dollar",
+    "s": "USDG",
+    "p": 1.0,
+    "mc": 2508909052,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 33,
+    "n": "Gram (prev. Toncoin)",
+    "s": "GRAM",
+    "p": 0.829846,
+    "mc": 2408535068,
+    "d1": -5.67
+   },
+   {
+    "r": 34,
+    "n": "Ondo US Dollar Yield",
+    "s": "USDY",
+    "p": 1.16,
+    "mc": 2378948860,
+    "d1": 0.07,
+    "st": 1
+   },
+   {
+    "r": 35,
+    "n": "PayPal USD",
+    "s": "PYUSD",
+    "p": 1.0,
+    "mc": 2266261691,
+    "d1": 0.01,
+    "st": 1
+   },
+   {
+    "r": 36,
+    "n": "Circle USYC",
+    "s": "USYC",
+    "p": 1.15,
+    "mc": 2233908087,
+    "d1": 0.04,
+    "st": 1
+   },
+   {
+    "r": 37,
+    "n": "USD1",
+    "s": "USD1",
+    "p": 0.99875,
+    "mc": 2188014718,
+    "d1": 0.01,
+    "st": 1
+   },
+   {
+    "r": 38,
+    "n": "Spiko Amundi Overnight Swap Fund (EUR)",
+    "s": "EURSAFO",
+    "p": 1.1,
+    "mc": 2160541355,
+    "d1": 0.22,
+    "st": 1
+   },
+   {
+    "r": 39,
+    "n": "Hedera",
+    "s": "HBAR",
+    "p": 0.04789363,
+    "mc": 2120181441,
+    "d1": -6.38
+   },
+   {
+    "r": 40,
+    "n": "Shiba Inu",
+    "s": "SHIB",
+    "p": 3.39e-06,
+    "mc": 1998607906,
+    "d1": -3.02
+   },
+   {
+    "r": 41,
+    "n": "Bittensor",
+    "s": "TAO",
+    "p": 165.87,
+    "mc": 1944097508,
+    "d1": -5.17
+   },
+   {
+    "r": 42,
+    "n": "Quant",
+    "s": "QNT",
+    "p": 131.06,
+    "mc": 1904676959,
+    "d1": -6.76
+   },
+   {
+    "r": 43,
+    "n": "Cronos",
+    "s": "CRO",
+    "p": 0.03602043,
+    "mc": 1873110298,
+    "d1": 5.14
+   },
+   {
+    "r": 44,
+    "n": "Falcon USD",
+    "s": "USDF",
+    "p": 0.99537,
+    "mc": 1711744476,
+    "d1": -0.0,
+    "st": 1
+   },
+   {
+    "r": 45,
+    "n": "OKB",
+    "s": "OKB",
+    "p": 80.01,
+    "mc": 1679319105,
+    "d1": -2.2
+   },
+   {
+    "r": 46,
+    "n": "PAX Gold",
+    "s": "PAXG",
+    "p": 3701.26,
+    "mc": 1654476737,
+    "d1": -1.32
+   },
+   {
+    "r": 47,
+    "n": "United Stables",
+    "s": "U",
+    "p": 0.99833,
+    "mc": 1605415022,
+    "d1": -0.04,
+    "st": 1
+   },
+   {
+    "r": 48,
+    "n": "BlackRock USD Institutional Digital Liquidity Fund",
+    "s": "BUIDL",
+    "p": 1.0,
+    "mc": 1569695602,
+    "d1": 0.0,
+    "st": 1
+   },
+   {
+    "r": 49,
+    "n": "MemeCore",
+    "s": "M",
+    "p": 0.605584,
+    "mc": 1396774691,
+    "d1": -10.71
+   },
+   {
+    "r": 50,
+    "n": "USDD",
+    "s": "USDD",
+    "p": 0.99665,
+    "mc": 1391974883,
+    "d1": 0.02,
+    "st": 1
+   },
+   {
+    "r": 51,
+    "n": "Pepe",
+    "s": "PEPE",
+    "p": 3.22e-06,
+    "mc": 1353214482,
+    "d1": -4.47
+   },
+   {
+    "r": 52,
+    "n": "Aave",
+    "s": "AAVE",
+    "p": 87.65,
+    "mc": 1352215652,
+    "d1": -2.8
+   },
+   {
+    "r": 53,
+    "n": "BFUSD",
+    "s": "BFUSD",
+    "p": 0.998546,
+    "mc": 1318063113,
+    "d1": -0.03,
+    "st": 1
+   },
+   {
+    "r": 54,
+    "n": "Ethena",
+    "s": "ENA",
+    "p": 0.096149,
+    "mc": 1296289718,
+    "d1": -4.12
+   },
+   {
+    "r": 55,
+    "n": "Open USD",
+    "s": "OUSD",
+    "p": 1.0,
+    "mc": 1263509471,
+    "d1": 0.16,
+    "st": 1
+   },
+   {
+    "r": 56,
+    "n": "Ondo",
+    "s": "ONDO",
+    "p": 0.251164,
+    "mc": 1222313532,
+    "d1": -5.22
+   },
+   {
+    "r": 57,
+    "n": "Rain",
+    "s": "RAIN",
+    "p": 0.00168158,
+    "mc": 1201503200,
+    "d1": -13.3
+   },
+   {
+    "r": 58,
+    "n": "HTX DAO",
+    "s": "HTX",
+    "p": 1.35e-06,
+    "mc": 1198985548,
+    "d1": -1.14
+   },
+   {
+    "r": 59,
+    "n": "JUST",
+    "s": "JST",
+    "p": 0.149082,
+    "mc": 1194762072,
+    "d1": 2.93
+   },
+   {
+    "r": 60,
+    "n": "Mantle",
+    "s": "MNT",
+    "p": 0.357156,
+    "mc": 1182569628,
+    "d1": -0.35
+   },
+   {
+    "r": 61,
+    "n": "Morpho",
+    "s": "MORPHO",
+    "p": 1.59,
+    "mc": 1124440293,
+    "d1": -1.47
+   },
+   {
+    "r": 62,
+    "n": "Sky",
+    "s": "SKY",
+    "p": 0.04745074,
+    "mc": 1103369513,
+    "d1": 0.62
+   },
+   {
+    "r": 63,
+    "n": "Venice Token",
+    "s": "VVV",
+    "p": 22.28,
+    "mc": 1099297008,
+    "d1": 0.58
+   },
+   {
+    "r": 64,
+    "n": "Aster",
+    "s": "ASTER",
+    "p": 0.398908,
+    "mc": 1027460286,
+    "d1": 0.47
+   },
+   {
+    "r": 65,
+    "n": "Polkadot",
+    "s": "DOT",
+    "p": 0.590868,
+    "mc": 1012865303,
+    "d1": -4.85
+   },
+   {
+    "r": 66,
+    "n": "Internet Computer",
+    "s": "ICP",
+    "p": 1.78,
+    "mc": 995370247,
+    "d1": -6.08
+   },
+   {
+    "r": 67,
+    "n": "Bitget Token",
+    "s": "BGB",
+    "p": 1.41,
+    "mc": 982826700,
+    "d1": -2.08
+   },
+   {
+    "r": 68,
+    "n": "USDGO",
+    "s": "USDGO",
+    "p": 1.0,
+    "mc": 955822089,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 69,
+    "n": "Algorand",
+    "s": "ALGO",
+    "p": 0.100556,
+    "mc": 912355874,
+    "d1": -4.42
+   },
+   {
+    "r": 70,
+    "n": "Pump.fun",
+    "s": "PUMP",
+    "p": 0.00256707,
+    "mc": 900264145,
+    "d1": -3.64
+   },
+   {
+    "r": 71,
+    "n": "Worldcoin",
+    "s": "WLD",
+    "p": 0.224412,
+    "mc": 856415402,
+    "d1": -4.65
+   },
+   {
+    "r": 72,
+    "n": "Arbitrum",
+    "s": "ARB",
+    "p": 0.119853,
+    "mc": 837447646,
+    "d1": 1.61
+   },
+   {
+    "r": 73,
+    "n": "Ethereum Classic",
+    "s": "ETC",
+    "p": 5.08,
+    "mc": 809282554,
+    "d1": -3.95
+   },
+   {
+    "r": 74,
+    "n": "Midnight",
+    "s": "NIGHT",
+    "p": 0.04852137,
+    "mc": 804525758,
+    "d1": -1.66
+   },
+   {
+    "r": 75,
+    "n": "Gate",
+    "s": "GT",
+    "p": 6.52,
+    "mc": 762582671,
+    "d1": -3.06
+   },
+   {
+    "r": 76,
+    "n": "Pieverse",
+    "s": "PIEVERSE",
+    "p": 2.73,
+    "mc": 748969439,
+    "d1": 2.58
+   },
+   {
+    "r": 77,
+    "n": "Jupiter",
+    "s": "JUP",
+    "p": 0.225453,
+    "mc": 747663674,
+    "d1": 0.74
+   },
+   {
+    "r": 78,
+    "n": "KuCoin",
+    "s": "KCS",
+    "p": 5.21,
+    "mc": 726369188,
+    "d1": -1.73
+   },
+   {
+    "r": 79,
+    "n": "POL (ex-MATIC)",
+    "s": "POL",
+    "p": 0.066865,
+    "mc": 712802841,
+    "d1": -6.7
+   },
+   {
+    "r": 80,
+    "n": "GHO",
+    "s": "GHO",
+    "p": 0.998104,
+    "mc": 697667281,
+    "d1": -0.02,
+    "st": 1
+   },
+   {
+    "r": 81,
+    "n": "Kaspa",
+    "s": "KAS",
+    "p": 0.02391295,
+    "mc": 665528122,
+    "d1": -4.79
+   },
+   {
+    "r": 82,
+    "n": "Invesco Short Duration US Government Securities Fund",
+    "s": "USTB",
+    "p": 11.3,
+    "mc": 660703279,
+    "d1": 0.01,
+    "st": 1
+   },
+   {
+    "r": 83,
+    "n": "Render",
+    "s": "RENDER",
+    "p": 1.19,
+    "mc": 659963669,
+    "d1": -4.31
+   },
+   {
+    "r": 84,
+    "n": "Injective",
+    "s": "INJ",
+    "p": 6.22,
+    "mc": 621521882,
+    "d1": -1.35
+   },
+   {
+    "r": 85,
+    "n": "Pearl",
+    "s": "PEARL",
+    "p": 1.54,
+    "mc": 613466488,
+    "d1": 1.11
+   },
+   {
+    "r": 86,
+    "n": "Janus Henderson Anemoy AAA CLO Fund",
+    "s": "JAAA",
+    "p": 1.059,
+    "mc": 612990381,
+    "d1": 0.02,
+    "st": 1
+   },
+   {
+    "r": 87,
+    "n": "Lighter",
+    "s": "LIT",
+    "p": 2.41,
+    "mc": 600163359,
+    "d1": -1.77
+   },
+   {
+    "r": 88,
+    "n": "Cosmos Hub",
+    "s": "ATOM",
+    "p": 1.081,
+    "mc": 589628806,
+    "d1": -2.86
+   },
+   {
+    "r": 89,
+    "n": "Pi Network",
+    "s": "PI",
+    "p": 0.04938431,
+    "mc": 563479928,
+    "d1": -0.84
+   },
+   {
+    "r": 90,
+    "n": "Beldex",
+    "s": "BDX",
+    "p": 0.071274,
+    "mc": 560735843,
+    "d1": 2.86
+   },
+   {
+    "r": 91,
+    "n": "NEXO",
+    "s": "NEXO",
+    "p": 0.560919,
+    "mc": 560302284,
+    "d1": -1.5
+   },
+   {
+    "r": 92,
+    "n": "Usual USD",
+    "s": "USD0",
+    "p": 0.998595,
+    "mc": 536644143,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 93,
+    "n": "XDC Network",
+    "s": "XDC",
+    "p": 0.02637866,
+    "mc": 526061188,
+    "d1": 6.08
+   },
+   {
+    "r": 94,
+    "n": "EURC",
+    "s": "EURC",
+    "p": 1.083,
+    "mc": 504696625,
+    "d1": 0.16,
+    "st": 1
+   },
+   {
+    "r": 95,
+    "n": "TrueUSD",
+    "s": "TUSD",
+    "p": 0.998112,
+    "mc": 493574476,
+    "d1": -0.01,
+    "st": 1
+   },
+   {
+    "r": 96,
+    "n": "Spiko EU T-Bills Money Market Fund",
+    "s": "EUTBL",
+    "p": 1.15,
+    "mc": 479217450,
+    "d1": 0.22,
+    "st": 1
+   },
+   {
+    "r": 97,
+    "n": "PancakeSwap",
+    "s": "CAKE",
+    "p": 1.41,
+    "mc": 445833474,
+    "d1": -2.47
+   },
+   {
+    "r": 98,
+    "n": "币安人生 (BinanceLife)",
+    "s": "币安人生",
+    "p": 0.435082,
+    "mc": 434758010,
+    "d1": 0.11
+   },
+   {
+    "r": 99,
+    "n": "Stacks",
+    "s": "STX",
+    "p": 0.226599,
+    "mc": 427716403,
+    "d1": -4.15
+   },
+   {
+    "r": 100,
+    "n": "Ether.fi",
+    "s": "ETHFI",
+    "p": 0.41989,
+    "mc": 418939601,
+    "d1": -4.36
+   }
+  ],
+  "asof": "Dec 4, 2026, ≈16:08 CET (10:08 am ET)",
+  "asof_es": "4 dic 2026, ≈16:08 hora europea (10:08 am ET)",
+  "asof_fr": "Dec 4, 2026, ≈16:08 CET (10:08 am ET)",
+  "asof_it": "Dec 4, 2026, ≈16:08 CET (10:08 am ET)",
+  "asof_pt": "Dec 4, 2026, ≈16:08 CET (10:08 am ET)",
+  "asof_zh": "Dec 4, 2026, ≈16:08 CET (10:08 am ET)",
+  "asof_ko": "Dec 4, 2026, ≈16:08 CET (10:08 am ET)"
+ },
+ "stocks": {
+  "period": "Live · Fri Dec 4",
+  "period_es": "En directo · vie 4 dic",
+  "asof": "Dec 4, 2026, 16:08 European time (Wall Street open); change vs Thursday's close",
+  "asof_es": "4 dic 2026, 16:08 hora europea (Wall Street abierto); variación frente al cierre del jueves",
+  "source": "Google Finance",
+  "coins": [
+   {
+    "r": 1,
+    "s": "AAPL",
+    "n": "Apple",
+    "w": 8.049,
+    "p": 347.3552,
+    "d1": 0.15
+   },
+   {
+    "r": 2,
+    "s": "NVDA",
+    "n": "Nvidia",
+    "w": 5.963,
+    "p": 138.1219,
+    "d1": -8.27
+   },
+   {
+    "r": 3,
+    "s": "MSFT",
+    "n": "Microsoft",
+    "w": 5.546,
+    "p": 456.05,
+    "d1": -2.37
+   },
+   {
+    "r": 4,
+    "s": "AMZN",
+    "n": "Amazon",
+    "w": 4.033,
+    "p": 253.3,
+    "d1": -2.12
+   },
+   {
+    "r": 5,
+    "s": "GOOGL",
+    "n": "Alphabet Class A",
+    "w": 2.751,
+    "p": 286.66,
+    "d1": -1.73
+   },
+   {
+    "r": 6,
+    "s": "AVGO",
+    "n": "Broadcom",
+    "w": 2.556,
+    "p": 314.9799,
+    "d1": -8.46
+   },
+   {
+    "r": 7,
+    "s": "META",
+    "n": "Meta Platforms",
+    "w": 2.244,
+    "p": 629.5,
+    "d1": 0.32
+   },
+   {
+    "r": 8,
+    "s": "GOOG",
+    "n": "Alphabet Class C",
+    "w": 2.203,
+    "p": 282.8401,
+    "d1": -1.7
+   },
+   {
+    "r": 9,
+    "s": "TSLA",
+    "n": "Tesla",
+    "w": 1.873,
+    "p": 410.91,
+    "d1": -3.26
+   },
+   {
+    "r": 10,
+    "s": "LLY",
+    "n": "Eli Lilly & Co.",
+    "w": 1.734,
+    "p": 1410.08,
+    "d1": 1.38
+   },
+   {
+    "r": 11,
+    "s": "BRK.B",
+    "n": "Berkshire Hathaway",
+    "w": 1.678,
+    "p": 581.45,
+    "d1": 1.22
+   },
+   {
+    "r": 12,
+    "s": "JPM",
+    "n": "JPMorgan Chase & Co.",
+    "w": 1.356,
+    "p": 319.11,
+    "d1": -0.56
+   },
+   {
+    "r": 13,
+    "s": "MU",
+    "n": "Micron Technology",
+    "w": 1.291,
+    "p": 711.25,
+    "d1": -6.55
+   },
+   {
+    "r": 14,
+    "s": "AMD",
+    "n": "Advanced Micro Devices",
+    "w": 1.186,
+    "p": 444.2,
+    "d1": -9.43
+   },
+   {
+    "r": 15,
+    "s": "V",
+    "n": "Visa",
+    "w": 1.14,
+    "p": 433.9,
+    "d1": 0.83
+   },
+   {
+    "r": 16,
+    "s": "XOM",
+    "n": "ExxonMobil",
+    "w": 1.047,
+    "p": 161.57,
+    "d1": 0.12
+   },
+   {
+    "r": 17,
+    "s": "JNJ",
+    "n": "Johnson & Johnson",
+    "w": 1.004,
+    "p": 269.91,
+    "d1": 2.09
+   },
+   {
+    "r": 18,
+    "s": "WMT",
+    "n": "Walmart",
+    "w": 0.892,
+    "p": 128.15,
+    "d1": 1.67
+   },
+   {
+    "r": 19,
+    "s": "MA",
+    "n": "Mastercard",
+    "w": 0.841,
+    "p": 674.04,
+    "d1": 1.08
+   },
+   {
+    "r": 20,
+    "s": "ABBV",
+    "n": "Abbvie",
+    "w": 0.792,
+    "p": 288.19,
+    "d1": 0.91
+   },
+   {
+    "r": 21,
+    "s": "COST",
+    "n": "Costco Wholesale",
+    "w": 0.751,
+    "p": 1111.925,
+    "d1": 1.52
+   },
+   {
+    "r": 22,
+    "s": "CVX",
+    "n": "Chevron",
+    "w": 0.664,
+    "p": 211.2,
+    "d1": -0.53
+   },
+   {
+    "r": 23,
+    "s": "PLTR",
+    "n": "Palantir Technologies",
+    "w": 0.653,
+    "p": 177.47,
+    "d1": -2.37
+   },
+   {
+    "r": 24,
+    "s": "CSCO",
+    "n": "Cisco Systems",
+    "w": 0.627,
+    "p": 107.23,
+    "d1": -1.68
+   },
+   {
+    "r": 25,
+    "s": "PG",
+    "n": "Procter & Gamble",
+    "w": 0.626,
+    "p": 177.66,
+    "d1": 1.43
+   },
+   {
+    "r": 26,
+    "s": "KO",
+    "n": "Coca-Cola",
+    "w": 0.572,
+    "p": 95.57,
+    "d1": 0.76
+   },
+   {
+    "r": 27,
+    "s": "HD",
+    "n": "Home Depot",
+    "w": 0.557,
+    "p": 362.18,
+    "d1": 2.06
+   },
+   {
+    "r": 28,
+    "s": "MRK",
+    "n": "Merck & Co.",
+    "w": 0.548,
+    "p": 146.2,
+    "d1": 2.42
+   },
+   {
+    "r": 29,
+    "s": "GE",
+    "n": "GE Aerospace",
+    "w": 0.547,
+    "p": 337.07,
+    "d1": -0.73
+   },
+   {
+    "r": 30,
+    "s": "PANW",
+    "n": "Palo Alto Networks",
+    "w": 0.508,
+    "p": 461.11,
+    "d1": -0.17
+   }
+  ]
+ },
+ "metals": {
+  "source": "Trading Economics, Google Finance",
+  "coins": [
+   {
+    "s": "GOLD",
+    "n": "Gold",
+    "p": 3726.18,
+    "d1": -0.21,
+    "tv": "https://www.tradingview.com/symbols/COMEX-GC1!/",
+    "s_es": "ORO",
+    "n_es": "Oro",
+    "s_fr": "OR",
+    "n_fr": "Or",
+    "s_it": "ORO",
+    "n_it": "Oro",
+    "s_pt": "OURO",
+    "n_pt": "Ouro",
+    "s_zh": "黄金",
+    "n_zh": "黄金",
+    "note": "spot, Trading Economics",
+    "note_es": "contado, Trading Economics"
+   },
+   {
+    "s": "SILVER",
+    "n": "Silver",
+    "p": 45.33,
+    "d1": -0.51,
+    "tv": "https://www.tradingview.com/symbols/COMEX-SI1!/",
+    "s_es": "PLATA",
+    "n_es": "Plata",
+    "s_fr": "ARGENT",
+    "n_fr": "Argent",
+    "s_it": "ARGENTO",
+    "n_it": "Argento",
+    "s_pt": "PRATA",
+    "n_pt": "Prata",
+    "s_zh": "白银",
+    "n_zh": "白银",
+    "note": "spot, Trading Economics",
+    "note_es": "contado, Trading Economics"
+   },
+   {
+    "s": "PLATINUM",
+    "n": "Platinum",
+    "p": 1347.9,
+    "d1": -0.4,
+    "tv": "https://www.tradingview.com/symbols/NYMEX-PL1!/",
+    "s_es": "PLATINO",
+    "n_es": "Platino",
+    "s_fr": "PLATINE",
+    "n_fr": "Platine",
+    "s_it": "PLATINO",
+    "n_it": "Platino",
+    "s_pt": "PLATINA",
+    "n_pt": "Platina",
+    "s_zh": "铂金",
+    "n_zh": "铂金",
+    "note": "spot, Trading Economics",
+    "note_es": "contado, Trading Economics"
+   },
+   {
+    "s": "PALLADIUM",
+    "n": "Palladium",
+    "p": 968.5,
+    "d1": 1.57,
+    "tv": "https://www.tradingview.com/symbols/NYMEX-PA1!/",
+    "s_es": "PALADIO",
+    "n_es": "Paladio",
+    "s_fr": "PALLADIUM",
+    "n_fr": "Palladium",
+    "s_it": "PALLADIO",
+    "n_it": "Palladio",
+    "s_pt": "PALÁDIO",
+    "n_pt": "Paládio",
+    "s_zh": "钯金",
+    "n_zh": "钯金",
+    "note": "spot, Trading Economics",
+    "note_es": "contado, Trading Economics"
+   },
+   {
+    "s": "S&P 500",
+    "n": "S&P 500",
+    "p": 7302.86,
+    "d1": -1.39,
+    "tv": "https://www.tradingview.com/symbols/CME_MINI-ES1!/",
+    "s_es": "S&P 500",
+    "n_es": "S&P 500",
+    "s_fr": "S&P 500",
+    "n_fr": "S&P 500",
+    "s_it": "S&P 500",
+    "n_it": "S&P 500",
+    "s_pt": "S&P 500",
+    "n_pt": "S&P 500",
+    "s_zh": "S&P 500",
+    "n_zh": "S&P 500",
+    "note": "live, Fri 16:09 CET, Google Finance",
+    "note_es": "en directo, vie 16:09 CET, Google Finance"
+   },
+   {
+    "s": "NASDAQ",
+    "n": "Nasdaq Composite",
+    "p": 24124.354,
+    "d1": -2.62,
+    "tv": "https://www.tradingview.com/symbols/NASDAQ-IXIC/",
+    "s_es": "NASDAQ",
+    "n_es": "Nasdaq Composite",
+    "s_fr": "NASDAQ",
+    "n_fr": "Nasdaq Composite",
+    "s_it": "NASDAQ",
+    "n_it": "Nasdaq Composite",
+    "s_pt": "NASDAQ",
+    "n_pt": "Nasdaq Composite",
+    "s_zh": "纳指",
+    "n_zh": "纳斯达克综合指数",
+    "note": "Nasdaq Composite, live, Fri 16:09 CET, Google Finance",
+    "note_es": "Nasdaq Composite, en directo, vie 16:09 CET, Google Finance"
+   },
+   {
+    "s": "DOW",
+    "n": "Dow Jones",
+    "p": 51124.32,
+    "d1": -0.06,
+    "tv": "https://www.tradingview.com/symbols/CBOT_MINI-YM1!/",
+    "s_es": "DOW",
+    "n_es": "Dow Jones",
+    "s_fr": "DOW",
+    "n_fr": "Dow Jones",
+    "s_it": "DOW",
+    "n_it": "Dow Jones",
+    "s_pt": "DOW",
+    "n_pt": "Dow Jones",
+    "s_zh": "DOW",
+    "n_zh": "Dow Jones",
+    "note": "live, Fri 16:08 CET, Google Finance",
+    "note_es": "en directo, vie 16:08 CET, Google Finance"
+   }
+  ],
+  "period": "Metals: spot · Indices: close",
+  "period_es": "Metales: contado · Índices: cierre",
+  "period_fr": "Métaux : comptant · Indices : clôture",
+  "period_it": "Metalli: spot · Indici: chiusura",
+  "period_pt": "Metais: à vista · Índices: fecho",
+  "period_zh": "金属：现货 · 指数：收盘",
+  "asof": "Dec 4, 2026 · metals: spot, Trading Economics; indices: live at 16:08 CET",
+  "asof_es": "4 dic 2026 · metales: contado, Trading Economics; índices: en directo a las 16:08 (hora europea)"
+ },
+ "fearGreed": {
+  "value": 7,
+  "high": {
+   "value": 82,
+   "date": "2026-08-27"
+  },
+  "low": {
+   "value": 5,
+   "date": "2026-02-06"
+  },
+  "src": "Coinglass (Crypto Fear & Greed Index) · yearly high and low: CoinMarketCap",
+  "asof": "Dec 4, 2026",
+  "asof_es": "4 dic 2026"
+ },
+ "liquidity": {
+  "markets": []
+ },
+ "signup": {
+  "url": "",
+  "privacy": ""
+ },
+ "fedWatch": {
+  "meeting": "2026-12-09",
+  "target": "3.75–4.00",
+  "asof": "Dec 4, 2026, about 15:20 European time (9:20 am ET)",
+  "asof_es": "4 dic 2026, hacia las 15:20 hora europea (9:20 am ET)",
+  "prevLabel": "Nov 30",
+  "prevLabel_es": "30 nov",
+  "src": "CME FedWatch (Dec 4, 2026)",
+  "p": {
+   "hold": {
+    "r": "3.75–4.00",
+    "now": 0.0,
+    "prev": 0.0
+   },
+   "up25": {
+    "r": "4.00–4.25",
+    "now": 94.9,
+    "prev": 94.1
+   },
+   "up50": {
+    "r": "4.25–4.50",
+    "now": 5.1,
+    "prev": 5.9
+   }
+  },
+  "note": "Total probability of a rate hike at the December 9 meeting: 100.0% (CME FedWatch, December fed funds futures).",
+  "note_es": "Probabilidad total de una subida de tipos en la reunión del 9 de diciembre: 100,0 % (CME FedWatch, futuros de tipos de interés de diciembre).",
+  "decision": "2026-12-09T14:00:00-05:00"
+ }
+}
