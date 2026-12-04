@@ -132,3 +132,13 @@ rehacerlas con bocadillos por avatar (§2).
   (guía `lipsync-or-combine`), pero gasta muchos más créditos; no hacerlo sin avisarle antes del coste.
 - Las voces de Wallie, Bullish y Bearish siguen **sin confirmar**: proponer a Emilio una frase de prueba por avatar
   (1 versión cada una, unos 300 caracteres) para que elija, antes de generar ningún vídeo.
+
+## 10. Carpeta de voces y cuenta de ElevenLabs (4 dic 2026, tarde)
+
+- `video/voces/LEEME.md` explica cada archivo. Las voces de Bullish y Bearish solo existen, de momento, en los cortes de la intro
+  (`video/voces/avatares/`, con música de fondo). Las pistas limpias están en el historial de la cuenta de ElevenLabs con la
+  que se hicieron.
+- **Hipótesis fuerte:** el conector quedó enlazado a una cuenta de ElevenLabs **distinta** (gratuita y vacía) de la que Emilio
+  usó para las voces y para clonar la suya (él dice que tiene una clonación suya). Hay que **desconectar y volver a conectar**
+  ElevenLabs en https://claude.ai/customize/connectors entrando con la cuenta correcta (la que muestra «My Voices»).
+- El vídeo del equipo (`wallblock-equipo.mp4`, 8 s) tiene audio de ambiente, no una frase hablada de Emilio.
