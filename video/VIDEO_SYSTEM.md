@@ -148,3 +148,10 @@ rehacerlas con bocadillos por avatar (§2).
 Emilio subió `Voces_avatares_WallBlock.zip`: solo contiene `Voces avatares WallBlock News.md` (copia en `video/voces/`). No trae audios ni
 IDs de voz. Las voces exactas de Wallie y Bearish siguen sin identificar; ver `video/voces/LEEME.md` para lo que sí se sabe y las
 candidatas por probar.
+
+## 12. Voz clonada de Emilio: está en Fish Audio (4 dic 2026)
+
+Emilio subió `Emilio-voz-clonada.mp3` (copia en `video/voces/emilio/`). Metadatos: `fish.audio`. Su voz clonada vive en **Fish Audio**,
+no en ElevenLabs; para usarla se genera el audio allí y se sube aquí (o, opcionalmente, se guarda su clave de Fish Audio con el
+formulario seguro y se genera desde aquí). Las voces de los avatares siguen sin identificar (ver §10 y §11). Ejemplo hecho:
+`video/entregas/WallBlock_prueba-voz-Emilio_2026-12-04.mp4`.

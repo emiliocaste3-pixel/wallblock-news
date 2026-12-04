@@ -35,3 +35,14 @@ no con ElevenLabs: por eso no hay ningún ID de voz que recuperar de ahí.
 **Una mezcla 60/40 de dos voces no se puede hacer con el conector de ElevenLabs** (genera una voz por frase). Candidatas para
 probar por separado, sin confirmar: Alex (Colombian Neutral Narrator) `HQ5bXqNBmx4NxyFLSjCA`; Adam (Energetic, Dinamic and Fun, es)
 `eJiXLogOvRFCxGd83FGk`; Michael (en) `xFBlc0lDJLcnFIXXtMm2`.
+
+## Voz clonada de Emilio (4 dic 2026)
+`emilio/Emilio-voz-clonada.mp3`: 29,7 s, voz masculina (tono medio 161 Hz), banda ancha (15,6 kHz), **limpia, sin música**.
+Los metadatos del archivo dicen **`fish.audio`** (`task=17fc5f37cb34460196c59778fadbacd0`): **la clonación de Emilio está en Fish Audio,
+no en ElevenLabs.** Por eso no aparece en la cuenta de ElevenLabs conectada. No hay conector de Fish Audio en esta sesión; Emilio genera ahí
+el audio y lo sube aquí. Opcional, si quiere que se genere desde aquí: guardar su clave de Fish Audio con el formulario seguro (nunca en
+el chat) y pasar el ID de su voz clonada.
+No se pudo comprobar qué dice el audio (no hay reconocimiento de voz en español en el contenedor); por duración y ritmo (≈21,5 s de voz)
+encaja con el guion de prueba del 4 dic.
+`../entregas/WallBlock_prueba-voz-Emilio_2026-12-04.mp4`: ejemplo de extremo a extremo (foto del equipo con Emilio y los avatares, su voz sin
+tocar, sin música, onda de voz). Es una prueba, no un vídeo para publicar: la foto es de 540×960 y se amplía al doble.
