@@ -273,20 +273,11 @@
    "pin": true
   },
   {
-   "title": "WallBlock News · Meet the team",
-   "text": "Wallie, Bullish and Bearish in the WallBlock News studio.",
-   "title_es": "WallBlock News · Conoce al equipo",
-   "text_es": "Wallie, Bullish y Bearish en el estudio de WallBlock News.",
-   "title_fr": "WallBlock News · Découvrez l’équipe",
-   "text_fr": "Wallie, Bullish et Bearish dans le studio de WallBlock News.",
-   "title_it": "WallBlock News · Conosci il team",
-   "text_it": "Wallie, Bullish e Bearish nello studio di WallBlock News.",
-   "title_pt": "WallBlock News · Conheça a equipa",
-   "text_pt": "Wallie, Bullish e Bearish no estúdio da WallBlock News.",
-   "title_zh": "WallBlock News · 认识团队",
-   "text_zh": "Wallie、Bullish 和 Bearish 在 WallBlock News 演播室。",
-   "url": "assets/wallblock-equipo.mp4",
-   "portrait": true
+   "title": "Video of the day · Wall Street slides, Fri Dec 4 (silent preview with subtitles)",
+   "text": "Silent preview with subtitles: indices, chips, jobs and the Fed, and bitcoin, with Wallie, Bullish and Bearish. Data at 16:08 European time.",
+   "title_es": "Vídeo del día · Wall Street cae, vie 4 dic (previsualización sin voz, con subtítulos)",
+   "text_es": "Previsualización sin voz y con subtítulos: índices, chips, empleo y Fed, y bitcoin, con Wallie, Bullish y Bearish. Datos de las 16:08, hora europea.",
+   "url": "assets/wallblock-video-dia-2026-12-04.mp4"
   }
  ],
  "cal": [
@@ -3673,5 +3664,10 @@
   "note": "Total probability of a rate hike at the December 9 meeting: 100.0% (CME FedWatch, December fed funds futures).",
   "note_es": "Probabilidad total de una subida de tipos en la reunión del 9 de diciembre: 100,0 % (CME FedWatch, futuros de tipos de interés de diciembre).",
   "decision": "2026-12-09T14:00:00-05:00"
+ },
+ "videoDay": {
+  "url": "assets/wallblock-video-dia-2026-12-04.mp4",
+  "title": "Video of the day · Wall Street slides (Fri Dec 4)",
+  "title_es": "Vídeo del día · Wall Street cae (vie 4 dic)"
  }
 }

@@ -1013,6 +1013,14 @@ body{background:var(--bg)}
 @media(max-width:1023px){#topv{order:2}}
 @media(min-width:1024px){#topv{grid-column:1/-1;grid-row:3}.lead{grid-row:4}.dash{grid-row:5}.side,.feed{grid-row:6}#foot{grid-row:7}#sitefoot{grid-row:8}}
 html.wb-loading #topv{visibility:hidden}
+/* Video of the day: vertical 9:16 tile at the top, the other videos stay small beside it */
+.tvc.tvd{border-color:color-mix(in srgb,#d4af37 70%,var(--line))}
+.tvc.tvd video{aspect-ratio:9/16;object-fit:cover;max-height:560px}
+.tvc.tvd figcaption::before{content:"";width:8px;height:8px;border-radius:50%;background:#d4af37;flex:0 0 auto}
+@media(min-width:700px){.topv:has(> .tvd){grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}.tvc.tvd{grid-row:1 / span 2}}
+@media(min-width:700px){.topv:has(> .tvd) .tvc:not(.tvd) video{aspect-ratio:16/9}}
+@media(max-width:699px){.tvc.tvd{flex:0 0 58%}.tvc.tvd video{aspect-ratio:9/16}}
+
 
 /* ---- new logo, footer blocks and the QR row ---- */
 header.top img{width:62px!important;height:62px!important;border-radius:50%!important;box-shadow:0 6px 18px -8px rgba(0,0,0,.7)!important}
@@ -2415,6 +2423,8 @@ function tvt(k){var d=TVT[typeof LANG!=="undefined"?LANG:"en"]||TVT.en;return d[
 function topvSync(){var bk=$("bk2");if(!bk)return;var el=$("topv");
  if(!el){el=document.createElement("section");el.id="topv";el.className="topv";el.setAttribute("aria-label","Videos");var ld=document.querySelector(".lead");if(ld)ld.insertAdjacentElement("afterbegin",el);else bk.insertAdjacentElement("afterend",el)}
  var va=(S.videos||[]).filter(function(v){return safeUrl(v.url)}),Lv=va.filter(function(v){return v.pin})[0]||null,ru=safeUrl(S["heroVideo_"+LANG]||S.heroVideo),c=[];
+ var vd=S.videoDay&&safeUrl(S.videoDay.url)?S.videoDay:null;
+ if(vd)c.push([safeUrl(vd.url),LG(vd,"title"),"tvd"]);
  if(Lv)c.push([safeUrl(Lv.url),LG(Lv,"title"),"tbk"]);
  if(ru&&(!Lv||ru!==safeUrl(Lv.url)))c.push([ru,tvt("tm"),"tav"]);
  var sig=c.map(function(x){return x.join("|")}).join("~");if(el.dataset.sig===sig)return;el.dataset.sig=sig;el.hidden=!c.length;
