@@ -169,3 +169,18 @@ formulario seguro y se genera desde aquí). Las voces de los avatares siguen sin
 - El otro chat de Emilio (con búsqueda en chats anteriores) cita vídeos con las voces de siempre: cierre 12 nov
   (`WallBlock_cierre_2026-11-12_ES.mp4`), apertura 13 nov ES y EN (v3) y apertura 16 nov ES y EN. Están en **chats anteriores**, a los que esta
   sesión no llega; si Emilio los descarga y los sube aquí se pueden sacar las voces de cada avatar.
+
+### 13b. Resultado de la búsqueda en el almacén (4 dic 2026)
+
+Muestras descargadas (en `video/voces/almacen-web-viva/`, el nombre es el id del almacén):
+- `270be3c7…`, `28caa2e3…`, `8bdbc853…`: **solo audio** (mp4 sin imagen), 23,7 / 30,4 / 31,0 s, voz **masculina grave** (tono medio 118–120 Hz), sin
+  música. Del 6 y el 12 nov. Son pistas de voz de vídeos.
+- `16010792…`: vídeo vertical de **66 s** del 6 nov («Fri Nov 6 · Midday», en inglés, Wallie con el diseño antiguo del círculo dorado), voz masculina
+  (132 Hz) leyendo los bocadillos. Es la voz de Wallie «de siempre» en esa época.
+- **Los lotes**: el almacén guarda las pistas en tandas por fecha (30 el 12 nov a las 13:00, 18 el 12 nov a las 20:54, ~31 el 17 nov a las 13:05, 8 el 17 nov
+  a las 20:50, 10 el 17 nov a las 21:56…). Por tamaño (120–470 KB) y por ser de las fechas en que se fijaron las voces (17–19 nov) **es muy probable que ahí estén las
+  voces de Wallie, Bullish y Bearish**, una por frase. **Falta**: descargarlas (una llamada por archivo, ~700 en total), separar por tono quién habla en
+  cada una y copiarlas a `video/voces/avatares/`. No se pudo escuchar ninguna, así que no se sabe aún qué avatar es cada una.
+- Cursores útiles para listar (base64 de `<ns>.<id>`): 12 nov 00:00 UTC `MTc5NDQ0MTYwMDAwMDAwMDAwMC4wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA`;
+  17 nov 00:00 UTC `MTc5NDg3MzYwMDAwMDAwMDAwMC4wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA`.
+- **Emilio guardará la información de las voces en la skill** (4 dic): cuando lo haga, usarla como fuente principal y repetir esta búsqueda solo si falta algo.
