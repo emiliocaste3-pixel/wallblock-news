@@ -21,3 +21,17 @@ En ElevenLabs → Historial se pueden descargar y subirlas aquí.
 
 **Tu cara:** `../../versions/base-2026-12-04/assets/wallblock-equipo.jpg` y `wallblock-equipo.mp4` (8 s, sin voz tuya reconocible:
 el audio es ambiente).
+
+## Nota recibida de Emilio (4 dic 2026)
+`Voces avatares WallBlock News.md` (zip «Voces_avatares_WallBlock.zip»): contiene **solo texto** (reglas y mezcla de cada voz), **sin audios ni
+nombres/IDs de voz**. Resumen: Wallie = «voz de siempre» (ES/EN; en la web es la única voz activa; quizá una voz de chica en cada
+idioma más adelante); Bullish = ES 60 % Alex + 40 % Adam, EN Michael; Bearish = voz de siempre, más activa, rápida y con pegada.
+Orden Wallie → Bullish → Bearish, cortes de 3–4 s, sin música ni campana, pronunciación cuidada de Bullish, Bearish, Wall Street
+y WallBlock News.
+
+**En la web**, la voz de Wallie se genera en el propio navegador (`speechSynthesis` y la función `pickVoice` del `index.html`),
+no con ElevenLabs: por eso no hay ningún ID de voz que recuperar de ahí.
+
+**Una mezcla 60/40 de dos voces no se puede hacer con el conector de ElevenLabs** (genera una voz por frase). Candidatas para
+probar por separado, sin confirmar: Alex (Colombian Neutral Narrator) `HQ5bXqNBmx4NxyFLSjCA`; Adam (Energetic, Dinamic and Fun, es)
+`eJiXLogOvRFCxGd83FGk`; Michael (en) `xFBlc0lDJLcnFIXXtMm2`.

@@ -142,3 +142,9 @@ rehacerlas con bocadillos por avatar (§2).
   usó para las voces y para clonar la suya (él dice que tiene una clonación suya). Hay que **desconectar y volver a conectar**
   ElevenLabs en https://claude.ai/customize/connectors entrando con la cuenta correcta (la que muestra «My Voices»).
 - El vídeo del equipo (`wallblock-equipo.mp4`, 8 s) tiene audio de ambiente, no una frase hablada de Emilio.
+
+## 11. Zip de voces recibido (4 dic 2026)
+
+Emilio subió `Voces_avatares_WallBlock.zip`: solo contiene `Voces avatares WallBlock News.md` (copia en `video/voces/`). No trae audios ni
+IDs de voz. Las voces exactas de Wallie y Bearish siguen sin identificar; ver `video/voces/LEEME.md` para lo que sí se sabe y las
+candidatas por probar.
