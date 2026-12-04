@@ -155,3 +155,17 @@ Emilio subió `Emilio-voz-clonada.mp3` (copia en `video/voces/emilio/`). Metadat
 no en ElevenLabs; para usarla se genera el audio allí y se sube aquí (o, opcionalmente, se guarda su clave de Fish Audio con el
 formulario seguro y se genera desde aquí). Las voces de los avatares siguen sin identificar (ver §10 y §11). Ejemplo hecho:
 `video/entregas/WallBlock_prueba-voz-Emilio_2026-12-04.mp4`.
+
+## 13. Dónde pueden estar las voces de los avatares: almacén de la web viva (4 dic 2026, pendiente de revisar)
+
+- La web viva (https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs) tiene un **almacén de archivos con 717 ficheros (471 MB)**. Además de las intros,
+  hay **cientos de clips mp4 cortos (120–350 KB, unos 3–4 s)** subidos el 6 y el 12 nov (p. ej. 30 clips el 12 nov a las 13:00 y 18 a las 20:54).
+  Por tamaño y duración podrían ser **las frases sueltas de cada avatar**. **Sin comprobar** (no se descargó ninguno).
+- Cómo seguir: listar con `Artifact list scope=assets`; la paginación admite un cursor (`after`) que es base64 de `<nanosegundos>.<id>`, así se
+  salta a una fecha (12 nov 00:00 UTC = `1794441600000000000`). **Cada archivo se lee con una llamada** (`read` con el id de 32 caracteres como
+  `path`; en el primer intento con varios a la vez falló). Mirar si llevan voz (`volumedetect`), de quién es (subtítulos o tono) y copiar los
+  buenos a `video/voces/avatares/`.
+- La web base y el borrador (`GAdt8…`) tienen el almacén **vacío** (0 archivos): los archivos de allí están dentro de la propia página.
+- El otro chat de Emilio (con búsqueda en chats anteriores) cita vídeos con las voces de siempre: cierre 12 nov
+  (`WallBlock_cierre_2026-11-12_ES.mp4`), apertura 13 nov ES y EN (v3) y apertura 16 nov ES y EN. Están en **chats anteriores**, a los que esta
+  sesión no llega; si Emilio los descarga y los sube aquí se pueden sacar las voces de cada avatar.
