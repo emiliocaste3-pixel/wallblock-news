@@ -1,0 +1,14 @@
+WallBlock News · vídeo apertura vie 4 dic 2026 · GUION PARA LAS VOCES (español, 38 s)
+Orden: Wallie → Bullish → Bearish → Wallie → Bullish → Bearish → Wallie. Voces de siempre (Wallie; Bullish 60 % Alex + 40 % Adam; Bearish más rápido y con garra).
+Una frase = un clip de audio. Nómbralos 1.mp3 … 7.mp3. Sin música ni campana.
+
+1 · WALLIE (0,0–4,5 s)   "¿Por qué se hunde Wall Street? Los chips arrastran al Nasdaq."
+2 · BULLISH (4,5–9,0 s)  "Pero no todo cae: Meta, Eli Lilly, Visa y Walmart suben."
+3 · BEARISH (9,0–14,0 s) "Nvidia, AMD y Broadcom pierden entre un 8 y un 9 %. Un informe dice que OpenAI no cumple sus objetivos."
+4 · WALLIE (14,0–19,0 s) "El empleo cae en seis mil puestos y la Fed decide el nueve de diciembre."
+5 · BULLISH (19,0–23,5 s) "El Dow aguanta y el Russell 2000 sube. Hay vida fuera de los chips."
+6 · BEARISH (23,5–33,5 s) "Bitcoin se hunde hasta cincuenta y un mil dólares: casi un quince por ciento menos en la semana. ¿Habrá suelo?"
+7 · WALLIE (33,5–38,5 s) "Más noticias en nuestra web. Deja tu comentario, dale a me gusta si te ha gustado y compártelo."
+
+Pronunciación: Bullish, Bearish, Wall Street, WallBlock News. Cada clip debe durar como mucho su tramo (el 6 puede durar hasta 10 s).
+Cuando tengas los 7 clips, el montaje final (quitar la etiqueta "PREVISUALIZACIÓN · SIN VOZ" y poner el audio) se hace en un paso.

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:#0a1226;overflow:hidden;font-family:'Inter','DejaVu Sans',sans-serif}
+#st{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(1200px 900px at 50% 18%,#16264d 0%,#0a1226 62%,#070c1a 100%);color:#f3ead2}
+.abs{position:absolute}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none}
+.gold{color:#d4af37}
+.chip{position:absolute;border-radius:40px;font-weight:800;letter-spacing:1px;white-space:nowrap}
+.card{position:absolute;border-radius:28px;background:rgba(18,30,62,.92);border:2px solid rgba(212,175,55,.55)}
+.pill{display:inline-block;border-radius:30px;padding:6px 22px;font-weight:800}
+</style></head><body>
+<div id="st"></div>
+<script>
+const D = /*DATA*/;
+const FPS = 24, TOTAL = 38.5;
+const st = document.getElementById('st');
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const eb=x=>{x=clamp(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const GREEN='#2fd27a', RED='#ff4d57', GOLD='#d4af37', CREAM='#f3ead2', NAVY='#0a1226';
+const es=(x,d=1)=>{const s=Math.abs(x).toFixed(d).replace('.',',');return (x>0?'+':x<0?'−':'')+s+' %'};
+const esn=(x,d=0)=>x.toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d});
+function el(tag,css,parent,html){const e=document.createElement(tag);e.style.cssText=css||'';if(html!=null)e.innerHTML=html;(parent||st).appendChild(e);return e}
+function colorFor(p,k){const t=clamp(Math.abs(p)/k);const a=0.35+0.65*t;return p>=0?`rgba(47,210,122,${a})`:`rgba(255,77,87,${a})`}
+
+/* ---------- common layers ---------- */
+const topbar = el('div','position:absolute;left:0;top:0;width:1080px;height:150px;z-index:20');
+el('img','position:absolute;left:40px;top:34px;width:84px;height:84px;border-radius:50%;border:3px solid '+GOLD,topbar).src='img/logo-wallblock.png';
+el('div','position:absolute;left:142px;top:40px;font-weight:900;font-size:40px;letter-spacing:2px;color:'+CREAM,topbar,'WALLBLOCK <span class="gold">NEWS</span>');
+el('div','position:absolute;left:144px;top:88px;font-weight:700;font-size:22px;letter-spacing:6px;color:'+GOLD,topbar,'NETWORK');
+const dchip = el('div','position:absolute;right:40px;top:44px;border-radius:40px;padding:12px 26px;background:'+GOLD+';color:'+NAVY+';font-weight:900;font-size:28px;letter-spacing:1px',topbar,'VIE 4 DIC · '+D.time+' H');
+const foot = el('div','position:absolute;left:0;top:1842px;width:1080px;text-align:center;font-size:24px;color:rgba(243,234,210,.62);font-weight:600;z-index:20',null,'Solo informativo · No es asesoramiento financiero · Datos de las '+D.time+' (hora europea)');
+const capBox = el('div','position:absolute;left:36px;top:1560px;width:1008px;height:250px;border-radius:34px;background:rgba(7,12,26,.94);border:3px solid '+GOLD+';z-index:30;padding:28px 36px 20px 36px');
+const capTag = el('div','position:absolute;left:36px;top:-24px;border-radius:30px;padding:8px 26px;font-weight:900;font-size:30px;letter-spacing:3px;color:#fff',capBox,'WALLIE');
+const capTxt = el('div','font-size:50px;line-height:1.18;font-weight:800;color:'+CREAM+';margin-top:18px',capBox,'');
+const prev = el('div','position:absolute;right:40px;top:1522px;font-size:22px;font-weight:900;letter-spacing:3px;color:#fff;background:#b3261e;border-radius:10px;padding:6px 16px;z-index:40',null,'PREVISUALIZACIÓN · SIN VOZ');
+
+/* ---------- captions / speakers ---------- */
+const SPK={W:{n:'WALLIE',c:'#1fa3b8',img:'img/wallie.png',w:560,h:442},B:{n:'BULLISH',c:'#1f9d55',img:'img/bullish.png',w:400,h:598},R:{n:'BEARISH',c:'#c0392b',img:'img/bearish.png',w:440,h:596}};
+const gain = D.gain.map(g=>`${g.n} ${es(g.d1)}`);
+const CAPS=[
+ {t0:0,t1:4.5,s:'W',x:'¿Por qué se hunde Wall Street? Los chips arrastran al Nasdaq.'},
+ {t0:4.5,t1:9,s:'B',x:'Pero no todo cae: Meta, Eli Lilly, Visa y Walmart suben.'},
+ {t0:9,t1:14,s:'R',x:'Nvidia, AMD y Broadcom pierden entre un 8 y un 9 %. Un informe dice que OpenAI no cumple sus objetivos.'},
+ {t0:14,t1:19,s:'W',x:'El empleo cae en 6.000 puestos y la Fed decide el 9 de diciembre.'},
+ {t0:19,t1:23.5,s:'B',x:'El Dow aguanta y el Russell 2000 sube. Hay vida fuera de los chips.'},
+ {t0:23.5,t1:33.5,s:'R',x:'Bitcoin se hunde hasta 51.000 dólares: casi un 15 % menos en la semana. ¿Habrá suelo?'},
+ {t0:33.5,t1:38.5,s:'W',x:'Más noticias en nuestra web. Deja tu comentario, dale a me gusta y compártelo.'},
+];
+const avs={};
+for(const k in SPK){const a=el('img','position:absolute;display:none;z-index:25;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))');a.src=SPK[k].img;avs[k]=a}
+
+/* ---------- circle packing ---------- */
+function pack(items,W,H){
+  const P=[];const asp=W/H;
+  items.sort((a,b)=>b.r-a.r);
+  for(const it of items){
+    let best=null;
+    if(!P.length){it.x=0;it.y=0;P.push(it);continue}
+    for(let rho=0;rho<2000&&!best;rho+=3){
+      const n=Math.max(12,Math.floor(rho/6));
+      let cand=null,cd=1e9;
+      for(let i=0;i<n;i++){
+        const th=i/n*Math.PI*2+rho*0.07;
+        const x=Math.cos(th)*rho*asp, y=Math.sin(th)*rho;
+        let ok=true;
+        for(const p of P){const dx=x-p.x,dy=y-p.y;if(dx*dx+dy*dy<Math.pow(it.r+p.r+4,2)){ok=false;break}}
+        if(ok){const d=x*x/(asp*asp)+y*y;if(d<cd){cd=d;cand={x,y}}}
+      }
+      if(cand)best=cand;
+    }
+    it.x=best.x;it.y=best.y;P.push(it);
+  }
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(const p of P){x0=Math.min(x0,p.x-p.r);x1=Math.max(x1,p.x+p.r);y0=Math.min(y0,p.y-p.r);y1=Math.max(y1,p.y+p.r)}
+  const k=Math.min(W/(x1-x0),H/(y1-y0));
+  for(const p of P){p.x=(p.x-(x0+x1)/2)*k;p.y=(p.y-(y0+y1)/2)*k;p.r*=k}
+  return P;
+}
+function bubbleLayer(parent,items,cx,cy,W,H,scale,tag){
+  const P=pack(items,W,H);const out=[];
+  P.forEach((p,i)=>{
+    const d=el('div','position:absolute;border-radius:50%;text-align:center;font-weight:900;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;will-change:transform;',parent);
+    const R=p.r;d.style.width=d.style.height=(2*R)+'px';d.style.left=(cx+p.x-R)+'px';d.style.top=(cy+p.y-R)+'px';
+    d.style.background=`radial-gradient(circle at 35% 30%, rgba(255,255,255,.28), ${colorFor(p.d1,scale)} 62%)`;
+    d.style.border=`${Math.max(2,R*0.04)}px solid ${p.d1>=0?'rgba(120,255,180,.8)':'rgba(255,140,150,.8)'}`;
+    const fs=Math.max(14,Math.min(R*0.36,54));
+    d.innerHTML=R>26?`<div style="font-size:${fs}px;line-height:1">${p.s}</div><div style="font-size:${fs*0.72}px;font-weight:800;line-height:1.1">${p.d1>0?'+':p.d1<0?'−':''}${Math.abs(p.d1).toFixed(1).replace('.',',')}%</div>`:'';
+    out.push({d,p,i});
+  });
+  return out;
+}
+
+/* ---------- scene builders ---------- */
+const scenes=[];
+function scene(t0,t1,build,upd){const root=el('div','',null);root.className='scene';const st_=build(root)||{};scenes.push({t0,t1,root,st:st_,upd})}
+
+/* 1. CARTELERA / HOOK (0-4.5) */
+scene(0,4.5,root=>{
+  el('div','position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(900px 700px at 50% 55%,rgba(179,38,30,.38),rgba(10,18,38,0) 70%)',root);
+  const alert=el('div','position:absolute;left:40px;top:176px;border-radius:40px;padding:12px 30px;background:#b3261e;color:#fff;font-weight:900;font-size:34px;letter-spacing:3px',root,'ALERTA · MERCADOS');
+  const q=el('div','position:absolute;left:40px;top:262px;width:1000px;font-weight:900;font-size:98px;line-height:1.02;color:'+CREAM,root,'¿Por qué se <span style="color:#ff4d57">hunde</span> Wall Street… y hasta dónde puede caer <span class="gold">Bitcoin</span>?');
+  const pts=[['NASDAQ','−2,6 % · S&P 500 −1,4 %'],['CHIPS','hasta −9 % por dudas con OpenAI'],['EMPLEO EE. UU.','−6.000 puestos · Fed 9 dic'],['BITCOIN','51.136 $ · −14,7 % semanal']];
+  const cards=pts.map((p,i)=>{const x=40+(i%2)*506,y=760+Math.floor(i/2)*176;
+    return el('div',`position:absolute;left:${x}px;top:${y}px;width:494px;height:160px;border-radius:26px;background:rgba(18,30,62,.94);border:2px solid ${GOLD};padding:18px 24px`,root,`<div style="font-size:26px;letter-spacing:3px;font-weight:900;color:${GOLD}">${p[0]}</div><div style="font-size:35px;font-weight:800;line-height:1.12;margin-top:8px">${p[1]}</div>`)});
+  const tri=[['bullish',40,1050,330,494],['wallie',0,0,0,0],['bearish',0,0,0,0]];
+  const a=el('img','position:absolute;left:36px;top:1100px;height:520px;z-index:5',root);a.src='img/bullish.png';
+  const b=el('img','position:absolute;left:330px;top:1130px;width:430px;z-index:6',root);b.src='img/wallie.png';
+  const c=el('img','position:absolute;left:650px;top:1090px;height:520px;z-index:5',root);c.src='img/bearish.png';
+  // social icons
+  const ic=el('div','position:absolute;left:0;top:1690px;width:1080px;display:none',root);
+  return {cards,a,b,c,alert}
+},(lt,s)=>{
+  s.cards.forEach((c,i)=>{const k=clamp(1-Math.abs(lt-1.1-i*0.45)/0.25);c.style.transform=`scale(${1+0.045*k})`;c.style.borderColor=k>0.2?'#ffe08a':'#d4af37'});
+  const z=1+0.03*Math.sin(lt*3);s.b.style.transform=`translateY(${Math.sin(lt*4)*8}px) scale(${z})`;
+  s.a.style.transform=`translateY(${Math.sin(lt*4+1)*6}px)`;s.c.style.transform=`translateY(${Math.sin(lt*4+2)*6}px)`;
+  s.alert.style.opacity=0.65+0.35*Math.abs(Math.sin(lt*6));
+});
+
+/* 2. WALL STREET WINNERS BUBBLES (4.5-9) */
+scene(4.5,9,root=>{
+  el('div','position:absolute;left:40px;top:172px;font-weight:900;font-size:56px;color:'+CREAM,root,'WALL STREET · <span style="color:'+GREEN+'">LOS QUE SUBEN</span>');
+  el('div','position:absolute;left:40px;top:244px;font-size:28px;color:rgba(243,234,210,.7);font-weight:600',root,'Mapa de burbujas · variación en el día · '+D.time+' h');
+  const items=D.stocks.map(x=>({s:x.s,d1:x.d1,r:24+112*Math.sqrt(x.w/8.05)}));
+  const B=bubbleLayer(root,items,540,640,980,640,3,'st');
+  const names=new Set(['META','LLY','V','MA','WMT']);
+  B.forEach(b=>{b.hl=names.has(b.p.s)});
+  const L=D.gain.slice().sort((a,b)=>b.d1-a.d1).map((g,i)=>el('div',`position:absolute;left:40px;top:${1000+i*100}px;width:540px;height:86px;border-radius:22px;background:rgba(18,30,62,.94);border:3px solid ${GREEN};font-size:40px;font-weight:900;line-height:80px;padding:0 24px`,root,`${g.n} <span style="float:right;color:${GREEN}">${es(g.d1)}</span>`));
+  return {B,L}
+},(lt,s)=>{
+  s.B.forEach(b=>{const k=eb((lt-0.15-b.i*0.035)/0.45);b.d.style.transform=`scale(${clamp(k,0,1.15)}) translateY(${Math.sin(lt*2+b.i)*4}px)`;
+    if(b.hl){const g=clamp((lt-1.2)/0.6);b.d.style.boxShadow=`0 0 ${40*g}px ${12*g}px rgba(212,175,55,${0.85*g*(0.7+0.3*Math.sin(lt*7))})`;b.d.style.zIndex=5;b.d.style.outline=`${5*g}px solid ${GOLD}`}
+    else{b.d.style.opacity=1-0.45*clamp((lt-1.2)/0.6)}});
+  s.L.forEach((l,i)=>{const k=eb((lt-1.3-i*0.45)/0.4);l.style.opacity=clamp(k*3);l.style.transform=`translateX(${(1-clamp(k,0,1))*-200}px)`});
+});
+
+/* 3. CHIPS FALL (9-14) */
+scene(9,14,root=>{
+  el('div','position:absolute;left:40px;top:172px;font-weight:900;font-size:60px;color:'+CREAM,root,'CHIPS EN <span style="color:'+RED+'">CAÍDA LIBRE</span>');
+  el('div','position:absolute;left:40px;top:250px;width:1000px;font-size:30px;line-height:1.25;color:rgba(243,234,210,.78);font-weight:600',root,'Un informe dice que los ingresos de OpenAI no cumplen sus objetivos y reaviva el miedo al gasto en IA (Trading Economics).');
+  const rows=D.chips.map((c,i)=>{const y=400+i*108;
+    const lab=el('div',`position:absolute;left:40px;top:${y}px;width:230px;height:84px;font-size:38px;font-weight:900;line-height:84px`,root,c.n);
+    const bg=el('div',`position:absolute;left:280px;top:${y+8}px;width:560px;height:68px;border-radius:14px;background:rgba(255,255,255,.07)`,root);
+    const bar=el('div',`position:absolute;left:280px;top:${y+8}px;height:68px;border-radius:14px;background:linear-gradient(90deg,#8e1b22,${RED});width:0px`,root);
+    const val=el('div',`position:absolute;left:856px;top:${y}px;width:190px;height:84px;font-size:46px;font-weight:900;line-height:84px;color:${RED};text-align:right`,root,'');
+    return {lab,bg,bar,val,c}});
+  const big=el('div',`position:absolute;left:420px;top:960px;width:620px;text-align:right;white-space:nowrap;font-weight:900;font-size:128px;line-height:1;color:${RED};text-shadow:0 0 40px rgba(255,77,87,.55)`,root,'');
+  const bl=el('div','position:absolute;left:420px;top:1110px;width:620px;text-align:right;font-weight:800;font-size:36px;color:rgba(243,234,210,.85)',root,'AMD, la que más cae');
+  return {rows,big,bl}
+},(lt,s)=>{
+  {const k=eb((lt-2.7)/0.5);const mx=Math.min(...D.chips.map(c=>c.d1));s.big.textContent=es(mx);s.big.style.opacity=clamp(k*3);s.big.style.transform=`scale(${0.6+0.4*clamp(k,0,1.1)})`;s.bl.style.opacity=clamp(k*3)}
+  s.rows.forEach((r,i)=>{const k=eo((lt-0.4-i*0.42)/0.6);r.bar.style.width=(560*clamp(Math.abs(r.c.d1)/10)*k)+'px';
+    r.val.textContent=es(r.c.d1*k);r.lab.style.opacity=clamp(k*4);r.val.style.opacity=clamp(k*4);r.bg.style.opacity=clamp(k*4)});
+});
+
+/* 4. JOBS / FED (14-19) */
+scene(14,19,root=>{
+  el('div','position:absolute;left:40px;top:172px;font-weight:900;font-size:58px;color:'+CREAM,root,'EMPLEO Y <span class="gold">FED</span>');
+  const data=[['−6.000','puestos de trabajo menos en noviembre (EE. UU.)',RED],['4,0 %','tasa de paro, desde el 4,1 % de octubre',CREAM],['5,02 %','bono a 10 años de EE. UU.',CREAM],['100 %','prob. de subida de tipos el 9 dic: '+String(D.up25).replace('.',',')+' % de 0,25 · '+String(D.up50).replace('.',',')+' % de 0,50 (CME FedWatch)',GOLD]];
+  const cards=data.map((d,i)=>{const x=40+(i%2)*506,y=290+Math.floor(i/2)*330;
+    return el('div',`position:absolute;left:${x}px;top:${y}px;width:494px;height:310px;border-radius:30px;background:rgba(18,30,62,.94);border:3px solid ${GOLD};padding:26px 26px`,root,`<div style="font-size:84px;font-weight:900;color:${d[2]};line-height:1">${d[0]}</div><div style="font-size:30px;font-weight:700;line-height:1.22;margin-top:16px;color:rgba(243,234,210,.92)">${d[1]}</div>`)});
+  return {cards}
+},(lt,s)=>{s.cards.forEach((c,i)=>{const k=eb((lt-0.25-i*0.8)/0.45);c.style.opacity=clamp(k*3);c.style.transform=`scale(${0.6+0.4*clamp(k,0,1.1)})`})});
+
+/* 5. INDICES BOARD (19-23.5) */
+scene(19,23.5,root=>{
+  el('div','position:absolute;left:40px;top:172px;font-weight:900;font-size:58px;color:'+CREAM,root,'ÍNDICES · <span class="gold">'+D.time+' H</span>');
+  const rows=D.idx.map((x,i)=>{const y=290+i*158;const up=x.pct>=0;
+    const box=el('div',`position:absolute;left:40px;top:${y}px;width:1000px;height:140px;border-radius:28px;background:rgba(18,30,62,.94);border:3px solid ${x.n==='Dow Jones'||x.n==='Russell 2000'?GREEN:'rgba(212,175,55,.6)'}`,root);
+    el('div','position:absolute;left:34px;top:38px;font-size:48px;font-weight:900',box,x.n);
+    const pill=el('div',`position:absolute;right:30px;top:24px;border-radius:34px;padding:12px 32px;font-size:64px;font-weight:900;background:${up?'rgba(47,210,122,.22)':'rgba(255,77,87,.22)'};color:${up?GREEN:RED};border:3px solid ${up?GREEN:RED}`,box,es(x.pct,2));
+    return box});
+  return {rows}
+},(lt,s)=>{s.rows.forEach((r,i)=>{const k=eb((lt-0.15-i*0.4)/0.45);r.style.opacity=clamp(k*3);r.style.transform=`translateX(${(1-clamp(k,0,1))*-260}px)`})});
+
+/* 6a. BITCOIN + CRYPTO BUBBLES (23.5-29) */
+scene(23.5,29,root=>{
+  el('div','position:absolute;left:40px;top:172px;font-weight:900;font-size:56px;color:'+CREAM,root,'BITCOIN · <span style="color:#f7931a">'+esn(D.btc)+' $</span>');
+  const wk=el('div','position:absolute;left:40px;top:250px;border-radius:34px;padding:8px 26px;font-size:40px;font-weight:900;background:rgba(255,77,87,.22);color:'+RED+';border:3px solid '+RED,root,'−14,7 % en la semana');
+  el('div','position:absolute;left:560px;top:262px;font-size:26px;color:rgba(243,234,210,.7);font-weight:600',root,'Criptos hoy, variación en 24 h');
+  const items=D.crypto.map(x=>({s:x.s,d1:x.d1,r:22+120*Math.sqrt(x.mc/D.crypto[0].mc)}));
+  const B=bubbleLayer(root,items,540,650,980,560,5,'cr');
+  return {B,wk}
+},(lt,s)=>{
+  s.B.forEach(b=>{const k=eb((lt-0.1-b.i*0.07)/0.5);b.d.style.transform=`scale(${clamp(k,0,1.15)}) translateY(${Math.sin(lt*2.4+b.i)*5}px)`});
+  s.wk.style.transform=`scale(${1+0.04*Math.sin(lt*6)})`;
+});
+
+/* 6b. WEEKLY CHARTS (29-33.5) */
+scene(29,33.5,root=>{
+  el('div','position:absolute;left:40px;top:172px;font-weight:900;font-size:52px;color:'+CREAM,root,'GRÁFICOS SEMANALES');
+  const frame=el('div','position:absolute;left:40px;top:258px;width:1000px;height:600px;border-radius:26px;overflow:hidden;border:3px solid '+GOLD+';background:#0b0f1a',root);
+  const i1=el('img','position:absolute;left:0;top:0;width:1000px;height:auto;transform-origin:70% 60%',frame);i1.src='img/2026-12-04-btc-semanal-tradingview.webp';
+  const i2=el('img','position:absolute;left:0;top:0;width:1000px;height:auto;transform-origin:70% 60%;display:none',frame);i2.src='img/2026-12-04-altcoins-semanal.webp';
+  const tag=el('div','position:absolute;left:60px;top:880px;border-radius:34px;padding:10px 28px;font-size:36px;font-weight:900;background:#b3261e;color:#fff',root,'MACD EN NEGATIVO · −14,68 % SEMANAL');
+  const src=el('div','position:absolute;left:44px;top:942px;font-size:22px;color:rgba(243,234,210,.6);font-weight:600',root,'Gráficos de WallBlock News en TradingView');
+  return {i1,i2,tag}
+},(lt,s)=>{
+  const sw=lt>2.2;s.i1.style.display=sw?'none':'block';s.i2.style.display=sw?'block':'none';
+  const z=1+0.1*(sw?(lt-2.2):lt)/2.3;(sw?s.i2:s.i1).style.transform=`scale(${z})`;
+  s.tag.innerHTML=sw?'ETH · SOL · XRP · HYPE: IMPULSO A LA BAJA':'MACD EN NEGATIVO · −14,68 % SEMANAL';
+});
+
+/* 7. END CARD (33.5-38.5) */
+scene(33.5,38.5,root=>{
+  el('div','position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(900px 700px at 50% 38%,rgba(212,175,55,.2),rgba(10,18,38,0) 70%)',root);
+  el('div','position:absolute;left:40px;top:176px;width:1000px;text-align:center;font-weight:900;font-size:68px;line-height:1.05;color:'+GOLD,root,'MÁS NOTICIAS<br>EN NUESTRA WEB');
+  const q=el('div','position:absolute;left:300px;top:420px;width:480px;height:550px;border-radius:30px;background:#fff;padding:0;border:8px solid '+GOLD,root);
+  const qi=el('img','width:100%;height:100%;object-fit:contain',q);qi.src='img/qr-web.png';
+  el('div','position:absolute;left:40px;top:1004px;width:1000px;text-align:center;font-weight:900;font-size:46px;color:'+CREAM,root,'wallblocknews.netlify.app');
+  el('div','position:absolute;left:60px;top:1090px;width:960px;text-align:center;font-weight:700;font-size:36px;line-height:1.25;color:rgba(243,234,210,.9)',root,'Deja tu comentario, dale a me gusta si te ha gustado y compártelo');
+  // icons: X, YouTube, TikTok, Instagram (simple glyphs)
+  const icons=[['X','#000'],['▶','#ff0033'],['♪','#111'],['◎','#c13584']];
+  const wrap=el('div','position:absolute;left:0;top:1220px;width:1080px;display:flex;justify-content:center;gap:34px',root);
+  icons.forEach(ic=>{el('div',`width:110px;height:110px;border-radius:26px;background:${ic[1]};border:3px solid ${GOLD};color:#fff;font-size:60px;font-weight:900;text-align:center;line-height:104px`,wrap,ic[0])});
+  const w=el('img','position:absolute;left:20px;top:1330px;width:300px;z-index:3',root);w.src='img/wallie.png';
+  return {w}
+},(lt,s)=>{s.w.style.transform=`translateY(${Math.sin(lt*4)*8}px)`});
+
+/* ---------- render ---------- */
+function render(t){
+  scenes.forEach(sc=>{const on=t>=sc.t0&&t<sc.t1;sc.root.style.display=on?'block':'none';if(on)sc.upd(t-sc.t0,sc.st)});
+  const cap=CAPS.find(c=>t>=c.t0&&t<c.t1)||CAPS[CAPS.length-1];
+  const sp=SPK[cap.s];const lt=t-cap.t0,dur=cap.t1-cap.t0;
+  capTag.textContent=sp.n;capTag.style.background=sp.c;
+  const words=cap.x.split(' ');const shown=Math.max(Math.min(4,words.length),Math.ceil(words.length*clamp((lt+0.1)/(dur*0.82))));
+  capTxt.textContent=words.slice(0,shown).join(' ');
+  const hook=t<4.5, endc=t>=33.5;
+  for(const k in avs){avs[k].style.display='none'}
+  if(!hook&&!endc){
+    const a=avs[cap.s];a.style.display='block';
+    const idx=CAPS.indexOf(cap);const left=(cap.s!=='B');
+    const pun=1+0.14*(1-eo(lt/0.35));
+    const shake=cap.s==='R'&&lt<0.7?Math.sin(lt*60)*7:0;
+    const bob=Math.sin(lt*5)*7;
+    const h=cap.s==='W'?442:(cap.s==='B'?600:596);
+    a.style.height=h+'px';a.style.width='auto';
+    a.style.left=left?'30px':'650px';
+    a.style.top=(1540-h-10+bob)+'px';
+    a.style.transformOrigin='50% 100%';
+    a.style.transform=`translateX(${shake}px) scale(${pun})`;
+    // keep avatar off the content: only bottom portion overlaps nothing important (content ends ~960)
+  }
+  topbar.style.display='block';foot.style.display='block';
+  if(hook){}
+}
+window.render=render;window.FPS=FPS;window.TOTAL=TOTAL;
+</script></body></html>
