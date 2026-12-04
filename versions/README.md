@@ -8,7 +8,7 @@ Para no volver a hacer cambios ya hechos: cada versión está guardada aquí y t
 | Borrador del 4 dic (el original de la copia) | El mismo contenido, privado, que se sigue editando en otras sesiones | https://claude.ai/artifact/GAdt8M6x4GxnMXrfQ7sHmA |
 | Web viva del 2 dic | La web publicada con noticias hasta el 2 dic (solo `index.html` y `content.json`) | `versions/viva-2026-12-02/` · https://claude.ai/artifact/1N3fGgKfvNYYdRrZh14GGs |
 | Web del 3 dic | Versión intermedia | https://claude.ai/artifact/WawkmyRVm1AgJzimjqXLWn |
-| **Hostinger 13 nov** (estilo «terminal de noticias») | Mi rediseño para subir a Hostinger: menú, «Latest», próximos eventos, 7 idiomas, app instalable. Código en la raíz del repositorio. | commit `ad05b90`, etiqueta `v-hostinger-2026-11-13` · https://claude.ai/artifact/YLpyXCxivJ9yQUDCzFbzmQ |
+| **Hostinger 13 nov** (estilo «terminal de noticias») | Mi rediseño para subir a Hostinger: menú, «Latest», próximos eventos, 7 idiomas, app instalable. Código en la raíz del repositorio. | commit `ad05b90` de la rama `claude/hostinger-redesign` · https://claude.ai/artifact/YLpyXCxivJ9yQUDCzFbzmQ |
 | **Antigua original (3 nov)** | El primer prototipo (8 KB, una sola página en inglés) | `versions/antigua-2026-11-03/index.html` · https://claude.ai/artifact/RrrsMLgm2TNt23SdUSigdy |
 | Nueva Web (21 nov) | Prueba aparte con dirección de Netlify | https://claude.ai/artifact/X62dV86mM94XriFQQeuEhQ |
 
