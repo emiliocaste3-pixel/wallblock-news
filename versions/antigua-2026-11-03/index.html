@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WallBlock · Wall Street &amp; Crypto</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#14181f;--muted:#5d6675;--line:#e1e5eb;--accent:#0b6bcb;--up:#12804a;--down:#c62d3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1318;--card:#171c24;--text:#e8ecf2;--muted:#9aa5b5;--line:#262d38;--accent:#5aa5f5;--up:#3ecf8e;--down:#ff6b78;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1318;--card:#171c24;--text:#e8ecf2;--muted:#9aa5b5;--line:#262d38;--accent:#5aa5f5;--up:#3ecf8e;--down:#ff6b78;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+h1{font-size:1.25rem;margin:0}
+.sub{color:var(--muted);font-size:.8rem}
+.tick{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.t{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:112px}
+.t b{display:block;font-size:.78rem;color:var(--muted);font-weight:600}
+.t span{font-size:.95rem;font-weight:700}
+.up{color:var(--up)}.down{color:var(--down)}
+input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:.95rem;margin-bottom:10px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px;padding-bottom:4px}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 14px;border-radius:999px;font-size:.85rem;cursor:pointer}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.75rem;color:var(--muted);margin-bottom:6px}
+.badge{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 8px}
+.card h2{font-size:1rem;margin:0 0 4px}
+.card p{margin:0;color:var(--muted);font-size:.88rem}
+.star{background:none;border:0;font-size:1.1rem;cursor:pointer;color:var(--muted)}
+.star.on{color:#e8a30c}
+.note{font-size:.75rem;color:var(--muted);text-align:center;margin-top:16px}
+.empty{text-align:center;color:var(--muted);padding:30px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>WallBlock</h1><div class="sub">Wall Street · Crypto · Macro · Commodities</div></div>
+  <button class="tab" id="theme">Theme</button>
+</header>
+<div class="tick" id="tick"></div>
+<input id="q" type="search" placeholder="Search news…">
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
+<p class="note">Real summary for Tuesday, November 3, 2026, in the morning: indexes, oil and gold are Monday’s US closes; bitcoin is this morning’s price. Source on each story. Not financial advice.</p>
+</div>
+<script>
+var CATS=["All","Wall Street","Crypto","Macro","Commodities","Companies","Favorites"];
+var INDEX=[["S&P 500","7,541",-0.51],["Nasdaq","25,164",-1.07],["Dow Jones","51,984",0.41],["Bitcoin","$76,800",-2.0],["Gold","$3,947",1.84],["WTI Oil","$96.5",-7.4]];
+var NEWS=[
+["Wall Street","Nasdaq-100 enters correction as the Nasdaq falls 1.1%","On Monday the Nasdaq lost 1.07% to 25,164 and the S&P 500 fell 0.51% to 7,541, while the Dow rose 0.41% to 51,984. The Nasdaq-100 closed more than 10% below its October high.","Nov 2 · CNBC"],
+["Wall Street","Chips lead the drop: Marvell sheds 12.7% and Oracle 8.8%","The semiconductor index fell 3.4%, its lowest close since April. Lumentum sank 18.6% after its $115 billion deal with Marvell, and Oracle fell after announcing a $20 billion capital raise.","Nov 2 · TheStreet"],
+["Crypto","Bitcoin slips below $77,000 as fear grips the market","It trades between $76,500 and $77,000, down 2% in 24 hours. Bitcoin ETFs lost about $399 million on Monday and the fear and greed index fell to 26 from 37.","Nov 3 · Finwire and KuCoin"],
+["Crypto","Binance: $3.64 billion in net withdrawals on reopening day","It processed $4.65 billion in withdrawals and $1.01 billion in deposits, a little over 2% of its assets. It says it has covered about 95% of what was stolen in the hack.","Nov 2 · Dataconomy"],
+["Macro","ISM manufacturing rises to 55.5, above forecasts","October’s index beat the expected 54.7 and production reached 59.0, its highest since 2021. Prices paid fell to 75.2 but remain high.","Nov 2 · Investing.com"],
+["Macro","Markets see about 75% odds of a Fed hike in December","After the ISM, estimates range from 72% to 79%, depending on the source. The Fed held rates at 3.75%-4.00% on October 28. Today is US midterm election day and the jobs report comes out Friday.","Nov 2-3 · TheStreet and Investing.com"],
+["Commodities","Oil plunges 7% on hopes of talks with Iran","WTI settled at $96.46 (-7.4%), its biggest daily drop since May, and Brent at $104.77. This morning WTI is rebounding toward $96.8 and no deal has been confirmed.","Nov 2-3 · BigGo Finance and KuCoin"],
+["Commodities","Gold rebounds to $3,947 but stays below $4,000","Spot gold rose 1.84% on Monday on a weaker dollar, after hitting a one-year low on October 30. Today it hovers around $3,920.","Nov 2-3 · BigGo Finance and FinanceFeeds"],
+["Companies","Apple beats forecasts but slips on memory costs","Revenue of $114.48 billion and EPS of $2.10 versus $1.99 expected. It guides a gross margin of 45%-46%, below expectations, and fell as much as 3% after hours.","Nov 2 · Investing.com"],
+["Companies","IDEXX jumps 21.8% after earnings; AMD reports today","IDEXX was the S&P 500’s best performer after beating forecasts and raising its annual outlook. AMD publishes results today.","Nov 2-3 · TheStreet and Yahoo Finance"]
+];
+var cat="All",fav={};
+try{fav=JSON.parse(localStorage.getItem("fav")||"{}")}catch(e){fav={}}
+function tick(){var h="";INDEX.forEach(function(i){var c=i[2]>=0?"up":"down",s=i[2]>=0?"+":"";h+='<div class="t"><b>'+i[0]+'</b><span>'+i[1]+'</span> <span class="'+c+'" style="font-size:.78rem">'+s+i[2].toFixed(1)+'%</span></div>'});document.getElementById("tick").innerHTML=h}
+function tabs(){var h="";CATS.forEach(function(c){h+='<button class="tab'+(c===cat?" on":"")+'" data-c="'+c+'">'+c+'</button>'});var el=document.getElementById("tabs");el.innerHTML=h;el.querySelectorAll("button").forEach(function(b){b.onclick=function(){cat=b.dataset.c;tabs();list()}})}
+function list(){var q=document.getElementById("q").value.toLowerCase(),h="",n=0;
+NEWS.forEach(function(x,i){var ok=cat==="All"||x[0]===cat||(cat==="Favorites"&&fav[i]);if(!ok)return;if(q&&(x[1]+x[2]).toLowerCase().indexOf(q)<0)return;n++;
+h+='<div class="card"><div class="meta"><span><span class="badge">'+x[0]+'</span> · '+x[3]+'</span><button class="star'+(fav[i]?" on":"")+'" data-i="'+i+'" aria-label="Favorite">★</button></div><h2>'+x[1]+'</h2><p>'+x[2]+'</p></div>'});
+var el=document.getElementById("list");el.innerHTML=n?h:'<div class="empty">No news to show.</div>';
+el.querySelectorAll(".star").forEach(function(b){b.onclick=function(){var i=b.dataset.i;if(fav[i])delete fav[i];else fav[i]=1;try{localStorage.setItem("fav",JSON.stringify(fav))}catch(e){}list()}})}
+document.getElementById("q").oninput=list;
+document.getElementById("theme").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches);r.setAttribute("data-theme",d?"light":"dark")};
+tick();tabs();list();
+</script>
+</body>
+</html>

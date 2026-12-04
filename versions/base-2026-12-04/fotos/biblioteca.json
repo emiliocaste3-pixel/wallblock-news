@@ -1,0 +1,47 @@
+{
+ "_info": "Biblioteca de fotos de Wallblock News para reutilizar en noticias sin imagen. Rutas relativas a la web. Elegir por categoría y alternar para no repetir la misma foto seguida.",
+ "Wall Street": [
+  "fotos/n/wallst-banderas.webp",
+  "fotos/n/pantalla-calle.webp",
+  "fotos/n/pantalla-graficos.webp"
+ ],
+ "Indices": [
+  "fotos/n/pantalla-graficos.webp",
+  "fotos/n/wallst-banderas.webp"
+ ],
+ "Companies": [
+  "fotos/n/pantalla-calle.webp",
+  "fotos/n/pantalla-graficos.webp"
+ ],
+ "Macro": [
+  "fotos/n/oficina-pantalla.webp",
+  "fotos/n/pantalla-graficos.webp"
+ ],
+ "Fed": [
+  "fotos/n/oficina-pantalla.webp"
+ ],
+ "Crypto": [
+  "fotos/n/btc-oro.webp",
+  "fotos/n/btc-moneda.webp",
+  "fotos/n/btc-logo.webp"
+ ],
+ "ETFs": [
+  "fotos/n/btc-oro.webp",
+  "fotos/n/pantalla-graficos.webp"
+ ],
+ "WLFI": [
+  "fotos/n/wlfi-logo.webp"
+ ],
+ "Commodities": [
+  "fotos/n/pantalla-graficos.webp"
+ ],
+ "US Politics": [
+  "fotos/n/mapa-geopolitica.webp"
+ ],
+ "Geopolitics": [
+  "fotos/n/mapa-geopolitica.webp"
+ ],
+ "Asia": [
+  "fotos/n/pantalla-calle.webp"
+ ]
+}

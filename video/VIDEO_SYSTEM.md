@@ -35,27 +35,38 @@ Es un **diálogo de los tres avatares en bocadillos**, no una voz en off:
 **Esa pista de audio está vacía** (−91 dB): el vídeo del 11 nov y el de presentación del equipo
 (`cb31f64a…mp4`) no llevan voz. Los diálogos son solo texto en bocadillos.
 
-## 3. Voces: lo que se sabe y lo que NO
+## 3. Voces (resuelto el 4 dic 2026: sí existen y están guardadas)
 
-- La **única locución real de los avatares** está en `assets/wallblock-intro-es.mp4` (24,7 s, español, subtítulos).
-  Contactos en `video/ref/intro_es_contactos.png`. Textos:
-  - Wallie: «Hola, soy Wallie, tu guía en WallBlock News.»
-  - Bullish: «Soy Bullish. Te enseño las oportunidades del mercado.»
-  - Bearish: «Y yo soy Bearish. Te aviso de los riesgos.»
-  - Los tres: «Breaking News, Wall Street, cripto, materias primas y vídeos. Cada día, claro y al momento.»
-- Esa locución es de **banda ancha (≈16,6 kHz)**: voz de IA de un servicio externo. **No consta en ningún sitio con qué
-  herramienta se hizo** (ni en la skill, ni en el repo, ni en las sesiones). Desde el contenedor no se puede
-  reproducir: Hugging Face, Google y Bing están bloqueados por la red del entorno, y Emilio rechazó ampliar permisos.
-- **PENDIENTE:** que Emilio diga con qué herramienta hizo las voces (o que suba los audios de cada avatar). Mientras
-  tanto, el montaje del vídeo se puede hacer completo y la voz se mezcla después (ver §5).
-- Motores que sí hay en el contenedor: `espeak-ng` + MBROLA (es1, us2…) y SVOX Pico (`libttspico-utils`, es-ES y
-  en-US). Son voces básicas; **Emilio las rechazó** el 13 nov («entrecortada, no se entiende»). No usarlas como
-  «la voz de los avatares».
+Carpeta `video/voces/`:
+- `voz-wallie-es.mp3` y `voz-wallie-en.mp3`: la voz de Wallie (ES y EN).
+- `wallblock-intro-es.mp4`: Wallie, Bullish y Bearish presentándose en español (las tres voces).
+- `wallblock-video-dia-2026-12-04.mp4`: vídeo del día 4 dic con los tres avatares hablando.
 
-## 4. Qué NO repetir (error del 13 nov)
+Según la skill `wallblock-videos` (copia en `skills-backup/wallblock-videos.md`) son **voces naturales de un conector de
+voz (ElevenLabs)**: Wallie = su voz establecida (ES y EN); Bearish = voz establecida, más activa y con gancho
+(sobre todo en español); Bullish = español: mezcla 60 % «Alex» + 40 % «Adam», inglés: «Michael». Nunca robóticas.
 
-Se hizo un vídeo con **una sola voz en off sintética y sin bocadillos**: no es el formato, ni son las voces.
-Antes de producir un vídeo hay que partir de §2 y §3, y enseñar a Emilio el guion **por avatar** para que lo apruebe.
+Antes de cada vídeo se comprueba que hay herramienta de voz en la sesión (conector o audios de Emilio). Si no la hay:
+**parar y avisarle en una línea** y ofrecer (a) reconectar el conector, (b) que envíe los audios por línea, (c) hacerlo
+desde su ordenador con la app de escritorio. Nunca entregar un vídeo mudo ni con voz sintética básica.
+
+Emilio pidió también que se abriera una carpeta de su ordenador con las voces de los avatares. El 4 dic no había
+ningún ordenador conectado (`list_computer_folders` vacío); hay que conectarlo desde la app de escritorio
+(Ajustes → Claude Code → Remote Control) y compartir esa carpeta.
+
+Los motores del contenedor (`espeak-ng`, MBROLA, SVOX Pico) son voces básicas: **Emilio las rechazó**. No usarlas.
+
+## 4. Qué NO repetir (error del 13 nov) y reglas vigentes de la skill
+
+- El 13 nov se entregó un vídeo con **una sola voz sintética en off, sin los avatares hablando, con música de fondo y
+  efectos**: contra la skill (avatares con su propia voz, sin música, sin campana) y contra el formato.
+- Reglas vigentes (resumen; texto completo en `skills-backup/wallblock-videos.md`): solo **español** desde el 26 nov
+  (salvo que pida inglés); 30–40 s (explicativos 20 s); los avatares cambian cada 3–4 s en orden
+  Wallie → Bullish → Bearish con cortes secos; el primer fotograma es el cartel 1 con la voz de Wallie desde el
+  segundo 0 (nunca en blanco); **sin música ni campana**; pie «Deja tu comentario, dale a me gusta si te ha gustado y
+  compártelo» + iconos de X, YouTube, TikTok e Instagram; **proponer primero el texto y la estructura y construir solo
+  tras el sí de Emilio**; archivos `WallBlock_<tipo>_<YYYY-MM-DD>_ES.mp4`.
+- El formato del 11 nov (bocadillos) sigue siendo referencia visual (§2).
 
 ## 5. Guion por avatar (plantilla)
 
@@ -78,3 +89,13 @@ ffmpeg -i silent_es.mp4 -i audio_es.m4a -c copy -movflags +faststart salida_ES.m
 
 Las escenas (`scene.html`) hoy son el vídeo de voz en off del 13 nov. Para el formato diario correcto hay que
 rehacerlas con bocadillos por avatar (§2).
+
+## 7. Qué hay guardado en este repositorio (4 dic 2026)
+
+| Carpeta | Contenido |
+|---|---|
+| `video/voces/` | voces de Wallie (mp3) y los dos vídeos con los tres avatares hablando |
+| `video/entregas/` | mis 4 vídeos del 13 nov (v1 y v2, ES y EN); **ninguno aprobado** |
+| `video/tools/`, `video/ref/` | herramientas de montaje y contactos de referencia |
+| `skills-backup/` | copia del texto de las skills `wallblock-news`, `wallblock-videos` y `noticias-financieras` |
+| `versions/` | las versiones de la web (ver `versions/README.md`) |
