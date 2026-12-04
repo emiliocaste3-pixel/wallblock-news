@@ -99,3 +99,20 @@ rehacerlas con bocadillos por avatar (§2).
 | `video/tools/`, `video/ref/` | herramientas de montaje y contactos de referencia |
 | `skills-backup/` | copia del texto de las skills `wallblock-news`, `wallblock-videos` y `noticias-financieras` |
 | `versions/` | las versiones de la web (ver `versions/README.md`) |
+
+## 8. ElevenLabs conectado (4 dic 2026) y lo que se encontró
+
+- El conector ya funciona en la sesión: `creative_generate_speech` (voz), `creative_list_voices`, `creative_design_voice` +
+  `creative_save_designed_voice` (diseñar una voz nueva), `creative_transcribe_audio`, `creative_generate_video`, etc.
+- **La cuenta conectada es de nivel gratuito**: 10.000 caracteres al mes (8.701 sin gastar el 4 dic), límite de 3 voces
+  propias y **0 voces guardadas**. Tampoco tiene **ningún flujo** previo. Es decir: **aquí no están guardadas las voces de
+  Wallie, Bullish y Bearish**. Si se hicieron con otra cuenta de ElevenLabs, hay que conectar esa o pasar los nombres/IDs.
+- Los nombres de la skill son ambiguos: en la biblioteca hay decenas de voces llamadas «Alex», «Adam» o «Michael». IDs
+  candidatos, **sin confirmar con Emilio**: Adam (voz predefinida de ElevenLabs) `pNInz6obpgDQGcFmaJgB`; Michael
+  «Calm and helpful» (inglés) `xFBlc0lDJLcnFIXXtMm2`. Para Alex en español hay varias (p. ej. `HQ5bXqNBmx4NxyFLSjCA`,
+  `7ilYbYb99yBZGMUUKSaf`); no se sabe cuál.
+- Referencia de cómo suena Wallie: `video/voces/voz-wallie-es.mp3` y `voz-wallie-en.mp3`.
+- Gasto: un vídeo de 30–40 s son unos 600–800 caracteres. Usar **`generations_count: 1`** (por defecto genera 2 versiones y
+  gasta el doble) y **nunca reintentar** una generación (cobra otra). Antes de generar, comprobar los créditos con
+  `account_get_usage` y, si es largo, `estimate_only`.
+- Regla de la skill: **proponer el guion por avatar y esperar el sí de Emilio antes de generar nada.**
