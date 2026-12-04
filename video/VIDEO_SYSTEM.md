@@ -40,7 +40,9 @@ Es un **diálogo de los tres avatares en bocadillos**, no una voz en off:
 Carpeta `video/voces/`:
 - `voz-wallie-es.mp3` y `voz-wallie-en.mp3`: la voz de Wallie (ES y EN).
 - `wallblock-intro-es.mp4`: Wallie, Bullish y Bearish presentándose en español (las tres voces).
-- `wallblock-video-dia-2026-12-04.mp4`: vídeo del día 4 dic con los tres avatares hablando.
+- `wallblock-video-dia-2026-12-04.mp4`: **previsualización SIN voz** (lleva la etiqueta «PREVISUALIZACIÓN · SIN VOZ» y el
+  audio está vacío, −91 dB). No es una referencia de voz, sí de estructura y diseño: cartel 1 con gancho en pregunta,
+  mapa de burbujas, Bullish con lo que sube y Bearish con lo que cae, en 38,5 s.
 
 Según la skill `wallblock-videos` (copia en `skills-backup/wallblock-videos.md`) son **voces naturales de un conector de
 voz (ElevenLabs)**: Wallie = su voz establecida (ES y EN); Bearish = voz establecida, más activa y con gancho
@@ -94,7 +96,7 @@ rehacerlas con bocadillos por avatar (§2).
 
 | Carpeta | Contenido |
 |---|---|
-| `video/voces/` | voces de Wallie (mp3) y los dos vídeos con los tres avatares hablando |
+| `video/voces/` | voces de Wallie (mp3), la intro con los tres avatares hablando y la previsualización SIN voz del 4 dic |
 | `video/entregas/` | mis 4 vídeos del 13 nov (v1 y v2, ES y EN); **ninguno aprobado** |
 | `video/tools/`, `video/ref/` | herramientas de montaje y contactos de referencia |
 | `skills-backup/` | copia del texto de las skills `wallblock-news`, `wallblock-videos` y `noticias-financieras` |
@@ -116,3 +118,17 @@ rehacerlas con bocadillos por avatar (§2).
   gasta el doble) y **nunca reintentar** una generación (cobra otra). Antes de generar, comprobar los créditos con
   `account_get_usage` y, si es largo, `estimate_only`.
 - Regla de la skill: **proponer el guion por avatar y esperar el sí de Emilio antes de generar nada.**
+
+## 9. Emilio: su cara y su voz (4 dic 2026)
+
+- **Su cara:** sale en la imagen del equipo, `versions/base-2026-12-04/assets/wallblock-equipo.jpg` (y `wallblock-equipo.mp4`):
+  traje azul marino, camisa blanca y gafas, entre Bullish, Wallie y Bearish en un estudio. Es la base del cartel 3. Emilio
+  dijo que se puede coger la cara de ahí, que puede dar una foto suya o que se puede crear un avatar suyo.
+- **Su voz:** Emilio confirma que **no ha clonado su voz** y que nadie más ha usado su cuenta. La cuenta de ElevenLabs
+  conectada no tiene ninguna voz guardada. Opciones: (a) crear una clonación de voz en ElevenLabs con una grabación limpia de
+  1–3 minutos (puede exigir plan de pago; la cuenta es gratuita) y luego usarla desde el conector; (b) pasar un vídeo o
+  audio suyo y usar su grabación real (sin clonar), p. ej. para el gancho que él mismo añade al principio.
+- Un avatar suyo hablando con los labios sincronizados es posible con las herramientas de vídeo del conector
+  (guía `lipsync-or-combine`), pero gasta muchos más créditos; no hacerlo sin avisarle antes del coste.
+- Las voces de Wallie, Bullish y Bearish siguen **sin confirmar**: proponer a Emilio una frase de prueba por avatar
+  (1 versión cada una, unos 300 caracteres) para que elija, antes de generar ningún vídeo.
