@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WallBlock News Premium · Suscripción</title>
+<meta name="description" content="Wall Street, Asia y cripto claros cada mañana. Hazte Premium en WallBlock News y recibe tu briefing diario con IA.">
+<meta property="og:title" content="WallBlock News Premium">
+<meta property="og:description" content="Wall Street, Asia y cripto claros cada mañana, con briefing diario de WallBlock AI.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#1b2229;--card:#242d36;--text:#f1eee6;--muted:#a4adb5;--line:#36424d;--accent:#e3b341;--up:#5ccb8f;--down:#f0766b;--on:#14161a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:10;background:rgba(27,34,41,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;height:56px}
+.logo{font-weight:800;font-size:1.05rem;text-decoration:none;letter-spacing:.2px}
+.logo b{color:var(--accent)}
+.bar nav{display:flex;align-items:center;gap:8px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 14px;border-radius:999px;font-size:.85rem;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
+.chip:hover{border-color:var(--accent)}
+.btn{display:inline-block;border:0;background:var(--accent);color:var(--on);font-weight:700;font-size:1rem;padding:13px 22px;border-radius:12px;cursor:pointer;font-family:inherit;text-decoration:none;text-align:center}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);font-weight:600}
+.btn.ghost:hover{border-color:var(--accent)}
+.btn.block{display:block;width:100%}
+/* hero */
+.hero{padding:56px 0 40px;text-align:center}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 auto 16px;max-width:16em;letter-spacing:-.5px}
+.lead{color:var(--muted);font-size:1.1rem;max-width:36em;margin:0 auto 26px}
+.cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.markets{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:var(--muted);font-size:.85rem}
+.markets span{border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+/* sections */
+section{padding:40px 0}
+h2{font-size:clamp(1.4rem,4vw,1.9rem);margin:0 0 6px;letter-spacing:-.3px}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.ico{font-size:1.6rem;margin-bottom:8px}
+/* plans */
+.plan{display:flex;flex-direction:column;position:relative}
+.plan.hot{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.tag{position:absolute;top:-11px;right:16px;background:var(--accent);color:var(--on);font-size:.75rem;font-weight:700;padding:3px 12px;border-radius:999px}
+.plan .name{font-size:1.2rem;font-weight:800}
+.plan .price{font-size:2.4rem;font-weight:800;margin:6px 0 0;line-height:1.1}
+.plan .price small{font-size:.9rem;font-weight:400;color:var(--muted)}
+.plan .intro{color:var(--muted);margin:6px 0 14px;font-size:.95rem}
+.plan ul{list-style:none;padding:0;margin:0 0 20px;flex:1}
+.plan li{padding:6px 0 6px 26px;position:relative;font-size:.95rem;border-top:1px solid var(--line)}
+.plan li:first-child{border-top:0}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--up);font-weight:700}
+.soon{margin-left:8px;font-size:.7rem;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.note{color:var(--muted);font-size:.82rem;margin:16px 0 0;text-align:center}
+/* steps */
+.steps{counter-reset:s}
+.step{position:relative;padding-left:56px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--on);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted);font-size:.95rem}
+/* waitlist */
+.wl{text-align:center;max-width:560px;margin:0 auto}
+.wl form{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.wl input[type=email]{flex:1 1 220px;min-width:0;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:1rem;font-family:inherit}
+.wl input[type=email]::placeholder{color:var(--muted)}
+.wl .msg{min-height:1.4em;margin:12px 0 0;font-size:.92rem}
+.msg.ok{color:var(--up)}.msg.err{color:var(--down)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:.82rem;text-align:center}
+footer a{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:520px){.hero{padding-top:36px}.bar .chip.hide-sm{display:none}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="index.html">Wall<b>Block</b> News</a>
+    <nav>
+      <a class="chip hide-sm" href="index.html" data-i="navSite"></a>
+      <button class="chip" id="lang" type="button" aria-label="Español / English">EN</button>
+      <a class="chip" href="#planes" data-i="navPlans"></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="eyebrow" data-i="eyebrow"></span>
+    <h1 data-i="h1"></h1>
+    <p class="lead" data-i="lead"></p>
+    <div class="cta-row">
+      <a class="btn" href="#planes" id="heroCta"></a>
+      <a class="btn ghost" href="index.html" data-i="seeSite"></a>
+    </div>
+    <div class="markets" aria-hidden="true"><span>Wall Street</span><span>Asia</span><span>Crypto</span><span data-i="mkCom"></span><span data-i="mkCal"></span></div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2 data-i="whyH"></h2>
+      <p class="sub" data-i="whyS"></p>
+      <div class="grid g4" id="feat"></div>
+    </div>
+  </section>
+
+  <section id="planes">
+    <div class="wrap">
+      <h2 data-i="plansH"></h2>
+      <p class="sub" data-i="plansS"></p>
+      <div class="grid g2" id="plans"></div>
+      <p class="note" data-i="plansNote"></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 data-i="howH"></h2>
+      <p class="sub" data-i="howS"></p>
+      <div class="grid g4 steps" id="steps"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="max-width:720px">
+      <h2 data-i="faqH" style="margin-bottom:20px"></h2>
+      <div id="faq"></div>
+    </div>
+  </section>
+
+  <section id="aviso">
+    <div class="wrap">
+      <div class="card wl">
+        <h2 data-i="wlH"></h2>
+        <p class="sub" style="margin-bottom:0" data-i="wlS"></p>
+        <form name="premium-waitlist" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="wlForm">
+          <input type="hidden" name="form-name" value="premium-waitlist">
+          <input type="hidden" name="lang" id="wlLang" value="es">
+          <p class="hp"><label>No rellenar <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label class="hp" for="wlEmail">Email</label>
+          <input type="email" id="wlEmail" name="email" required autocomplete="email" inputmode="email">
+          <button class="btn" type="submit" id="wlBtn"></button>
+        </form>
+        <p class="msg" id="wlMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p data-i="legal"></p>
+    <p><a href="index.html">WallBlock News</a> · wallblocknews.com</p>
+  </div>
+</footer>
+
+<script>
+/* ============ CONFIGURACIÓN (lo único que hay que tocar para vender) ============
+   checkoutUrl: enlace de pago del proveedor (p. ej. un "Payment Link" de Stripe, o
+   el de PayPal). Mientras esté vacío, el botón Premium lleva al formulario de aviso
+   y NO se cobra nada. Los precios son los que ya figuran en index.html.            */
+var CONFIG={
+  checkoutUrl:"",
+  premiumPrice:"$49.99"
+};
+
+var T={
+es:{
+ navSite:"Ver la web",navPlans:"Planes",
+ eyebrow:"Suscripción Premium",
+ h1:"Los mercados del mundo, claros cada mañana",
+ lead:"Wall Street, Asia, cripto, materias primas y calendario económico en un solo sitio. Con Premium recibes además tu briefing diario de WallBlock AI.",
+ seeSite:"Ver la web",mkCom:"Materias primas",mkCal:"Calendario",
+ whyH:"Todo lo que necesitas para seguir el mercado",
+ whyS:"Información diaria, ordenada y sin publicidad molesta.",
+ feat:[
+  ["📰","Noticias de 3 mercados","EE. UU., Asia y cripto, actualizadas cada día con fuente en cada noticia."],
+  ["🤖","Briefing diario con IA","Con Premium, el resumen de WallBlock AI cada mañana: qué pasó y qué importa."],
+  ["📅","Calendario económico","Los próximos 6 meses de datos y decisiones clave, siempre a mano."],
+  ["🕐","Reloj mundial","Horarios de apertura y cierre de las principales bolsas en un vistazo."]
+ ],
+ plansH:"Elige tu plan",plansS:"Empieza gratis. Pásate a Premium cuando quieras más.",
+ perMonth:"/mes",popular:"Recomendado",
+ plans:[
+  {id:"free",name:"Free",price:"$0",intro:"Para empezar",cta:"Seguir gratis",
+   items:["Noticias de EE. UU., Asia y cripto, actualizadas cada día","Barra de precios y gráficos de cierre diario","Calendario económico a 6 meses","Reloj mundial con horario de mercados","Búsqueda y favoritos","Sin publicidad molesta"]},
+  {id:"premium",name:"Premium",price:null,intro:"Todo lo de Free, y además:",cta:"Suscribirme a Premium",ctaWait:"Avísame cuando abra",
+   items:["Briefing diario de WallBlock AI cada mañana","Chat para preguntar sobre las noticias del día","Noticias en el momento en que ocurren|1","Alertas por WhatsApp o email|1","Lista personal de acciones y monedas|1","Archivo de noticias anteriores|1","Gráficos en vivo|1","Análisis y contexto más profundo de cada noticia|1","Alertas prioritarias de noticias importantes|1"]}
+ ],
+ soon:"Próximamente",
+ plansNote:"Precio mensual. Las funciones marcadas «Próximamente» están en preparación.",
+ howH:"Cómo funciona",howS:"Tres pasos, sin complicaciones.",
+ steps:[
+  ["Elige Premium","Pulsa en «Suscribirme» desde esta página."],
+  ["Paga online","Pago seguro a través de la pasarela de pago. WallBlock News no guarda los datos de tu tarjeta."],
+  ["Accede","Recibes el acceso a las funciones Premium en tu email."]
+ ],
+ faqH:"Preguntas frecuentes",
+ faq:[
+  ["¿Qué incluye el plan Free?","Las noticias diarias de EE. UU., Asia y cripto, la barra de precios, el calendario económico, el reloj mundial, búsqueda y favoritos, sin publicidad molesta."],
+  ["¿Qué ofrece Premium que no tenga Free?","El briefing diario de WallBlock AI y el chat sobre las noticias del día desde el primer momento. Las demás funciones Premium (alertas, lista personal, archivo, gráficos en vivo…) están marcadas como «Próximamente» y se irán activando."],
+  ["¿Cómo se paga?","Online, con un pago seguro a través de una pasarela externa. Los métodos disponibles (tarjeta y PayPal) se muestran en el momento del pago."],
+  ["¿WallBlock News es asesoramiento financiero?","No. WallBlock News solo informa y no da recomendaciones de inversión."]
+ ],
+ wlH:"¿Aún no está abierto el pago?",
+ wlS:"Déjanos tu email y te avisamos en cuanto puedas suscribirte a Premium.",
+ wlBtn:"Avisarme",wlSending:"Enviando…",
+ wlOk:"¡Listo! Te avisaremos en cuanto abramos las suscripciones.",
+ wlErr:"No se pudo enviar. Inténtalo de nuevo en unos minutos.",
+ heroCta:"Hazte Premium",heroCtaWait:"Ver planes",
+ legal:"WallBlock News informa y no da asesoramiento de inversión. Los mercados conllevan riesgo. Los precios y funciones pueden cambiar."
+},
+en:{
+ navSite:"See the site",navPlans:"Plans",
+ eyebrow:"Premium subscription",
+ h1:"The world’s markets, clear every morning",
+ lead:"Wall Street, Asia, crypto, commodities and the economic calendar in one place. With Premium you also get your daily WallBlock AI briefing.",
+ seeSite:"See the site",mkCom:"Commodities",mkCal:"Calendar",
+ whyH:"Everything you need to follow the market",
+ whyS:"Daily, organized information with no annoying ads.",
+ feat:[
+  ["📰","News from 3 markets","US, Asia and crypto, updated every day with a source on every story."],
+  ["🤖","Daily AI briefing","With Premium, the WallBlock AI summary every morning: what happened and what matters."],
+  ["📅","Economic calendar","The next 6 months of key data and decisions, always at hand."],
+  ["🕐","World clock","Opening and closing hours of the main exchanges at a glance."]
+ ],
+ plansH:"Choose your plan",plansS:"Start free. Move to Premium when you want more.",
+ perMonth:"/month",popular:"Recommended",
+ plans:[
+  {id:"free",name:"Free",price:"$0",intro:"To get started",cta:"Stay on Free",
+   items:["News on US, Asian and crypto markets, updated daily","Price bar and daily-close charts","Economic calendar 6 months ahead","World clock with market hours","Search and favorites","No annoying ads"]},
+  {id:"premium",name:"Premium",price:null,intro:"Everything in Free, plus:",cta:"Subscribe to Premium",ctaWait:"Notify me when it opens",
+   items:["Daily WallBlock AI briefing every morning","Chat to ask about the day’s news","News the moment it breaks|1","WhatsApp or email alerts|1","Personal watchlist of stocks and coins|1","Archive of past news|1","Live charts|1","Deeper analysis and context on each story|1","Priority alerts for major news|1"]}
+ ],
+ soon:"Coming soon",
+ plansNote:"Prices per month. Features marked “Coming soon” are in preparation.",
+ howH:"How it works",howS:"Three simple steps.",
+ steps:[
+  ["Pick Premium","Tap “Subscribe” on this page."],
+  ["Pay online","Secure payment through the payment gateway. WallBlock News does not store your card details."],
+  ["Get access","You receive access to the Premium features by email."]
+ ],
+ faqH:"Frequently asked questions",
+ faq:[
+  ["What does the Free plan include?","Daily US, Asian and crypto news, the price bar, the economic calendar, the world clock, search and favorites, with no annoying ads."],
+  ["What does Premium offer that Free doesn’t?","The daily WallBlock AI briefing and the chat about the day’s news from day one. The other Premium features (alerts, watchlist, archive, live charts…) are marked “Coming soon” and will be switched on over time."],
+  ["How do I pay?","Online, with a secure payment through an external gateway. The available methods (card and PayPal) are shown at checkout."],
+  ["Is WallBlock News financial advice?","No. WallBlock News only informs and gives no investment advice."]
+ ],
+ wlH:"Payment not open yet?",
+ wlS:"Leave your email and we’ll let you know as soon as you can subscribe to Premium.",
+ wlBtn:"Notify me",wlSending:"Sending…",
+ wlOk:"Done! We’ll let you know as soon as subscriptions open.",
+ wlErr:"Could not send. Please try again in a few minutes.",
+ heroCta:"Go Premium",heroCtaWait:"See plans",
+ legal:"WallBlock News informs only and gives no investment advice. Markets involve risk. Prices and features may change."
+}};
+
+var lang=(function(){try{var s=localStorage.getItem("wb-lang");if(s==="es"||s==="en")return s}catch(e){}
+  return (navigator.language||"es").slice(0,2)==="en"?"en":"es"})();
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+function render(){
+  var t=T[lang],live=!!CONFIG.checkoutUrl;
+  document.documentElement.lang=lang;
+  try{localStorage.setItem("wb-lang",lang)}catch(e){}
+  $("lang").textContent=lang==="es"?"EN":"ES";
+  document.querySelectorAll("[data-i]").forEach(function(el){var v=t[el.getAttribute("data-i")];if(typeof v==="string")el.textContent=v});
+  var h=$("heroCta");h.textContent=live?t.heroCta+" · "+CONFIG.premiumPrice+t.perMonth:t.heroCtaWait;
+
+  $("feat").innerHTML=t.feat.map(function(f){return '<div class="card"><div class="ico" aria-hidden="true">'+f[0]+'</div><h3>'+esc(f[1])+'</h3><p>'+esc(f[2])+'</p></div>'}).join("");
+
+  $("plans").innerHTML=t.plans.map(function(p){
+    var prem=p.id==="premium",price=prem?CONFIG.premiumPrice:p.price;
+    var li=p.items.map(function(x){var a=x.split("|");return '<li>'+esc(a[0])+(a[1]?'<span class="soon">'+esc(t.soon)+'</span>':'')+'</li>'}).join("");
+    var cta;
+    if(prem&&live)cta='<a class="btn block" href="'+esc(CONFIG.checkoutUrl)+'" target="_blank" rel="noopener">'+esc(p.cta)+'</a>';
+    else if(prem)cta='<a class="btn block" href="#aviso">'+esc(p.ctaWait)+'</a>';
+    else cta='<a class="btn ghost block" href="index.html">'+esc(p.cta)+'</a>';
+    return '<div class="card plan'+(prem?' hot':'')+'">'+(prem?'<span class="tag">'+esc(t.popular)+'</span>':'')+
+      '<div class="name">'+esc(p.name)+'</div><div class="price">'+esc(price)+'<small> '+esc(t.perMonth)+'</small></div>'+
+      '<div class="intro">'+esc(p.intro)+'</div><ul>'+li+'</ul>'+cta+'</div>';
+  }).join("");
+
+  $("steps").innerHTML=t.steps.map(function(s){return '<div class="card step"><h3>'+esc(s[0])+'</h3><p>'+esc(s[1])+'</p></div>'}).join("");
+  $("faq").innerHTML=t.faq.map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join("");
+  $("wlBtn").textContent=t.wlBtn;
+  $("wlEmail").placeholder="email@ejemplo.com";
+  $("wlLang").value=lang;
+  // el bloque de aviso solo se muestra mientras el pago no esté configurado
+  $("aviso").hidden=live;
+}
+
+$("lang").onclick=function(){lang=lang==="es"?"en":"es";render()};
+
+$("wlForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=this,t=T[lang],m=$("wlMsg"),b=$("wlBtn");
+  m.className="msg";m.textContent="";b.disabled=true;b.textContent=t.wlSending;
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},
+    body:new URLSearchParams(new FormData(f)).toString()})
+  .then(function(r){if(!r.ok)throw 0;f.reset();m.className="msg ok";m.textContent=t.wlOk})
+  .catch(function(){m.className="msg err";m.textContent=t.wlErr})
+  .then(function(){b.disabled=false;b.textContent=t.wlBtn;$("wlLang").value=lang});
+});
+
+render();
+</script>
+</body>
+</html>
