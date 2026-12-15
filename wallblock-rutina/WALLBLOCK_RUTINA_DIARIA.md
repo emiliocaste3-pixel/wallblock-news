@@ -69,3 +69,4 @@ Después de que Emilio diga "súbela", Claude publica en Netlify y verifica que 
 - Una subida a Netlify **sustituye el sitio entero**: sin `netlify/functions` y `netlify.toml` se rompen los precios y Wallie.
 - Los vídeos de días anteriores (8-11 dic) no están en la copia de trabajo: si `content.json` los cita, hay que tenerlos en la carpeta.
 - La función `prices.mjs` de `despliegue/` es la del 3 dic; la que estaba en producción el 14 dic se había modificado el 10 dic. Conviene guardar la versión de producción como la buena.
+- **La noticia abierta no repite el cartel.** La tarjeta = foto (cartel horizontal) + "Ver la noticia" + texto debajo. El 15 dic se añadió un 2º cartel vertical (`image_full`) dentro del texto y la noticia se veía doble. No usar `image_full` / `image_full_es` ni `<img class="wbfull">`; el comprobador lo marca como error.

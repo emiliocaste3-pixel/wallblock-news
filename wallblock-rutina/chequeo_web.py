@@ -55,6 +55,14 @@ falta = sorted(r for r in rutas if not os.path.isfile(os.path.join(web, r)))
 if falta: E("FICHEROS citados en content.json que NO existen (%d): %s" % (len(falta), ", ".join(falta[:12])))
 else: ok.append("Todos los ficheros citados en content.json existen (%d)" % len(rutas))
 
+# ---------- 2b. Noticia abierta NO debe repetir el cartel (error del 15 dic: se veia doble) ----------
+# La tarjeta lleva el cartel horizontal + "Ver la noticia"; al abrirla solo sale el texto. Sin image_full ni <img class="wbfull">.
+_idx = os.path.join(web, "index.html")
+if os.path.isfile(_idx) and "wbfull" in open(_idx, encoding="utf-8", errors="ignore").read():
+    E("NOTICIA DOBLE: index.html pinta un 2o cartel al abrir la noticia (img.wbfull). Usar el render del 14 dic: foto + leer mas + solo texto")
+_conf = [i for i, n in enumerate(c.get("news", []), 1) if n.get("image_full") or n.get("image_full_es")]
+if _conf: W("content.json: las noticias %s llevan image_full/image_full_es (cartel vertical). No se usan: quitarlos" % _conf)
+
 # ---------- 3. Carteles: cada noticia con su cartel EN y ES (horizontal) + verticales para redes ----------
 # Convencion: <fecha>-cartel-<tema>[-es|-en][-h].webp   (-h = horizontal; sin -h = vertical)
 # En la web: news[i].image = cartel EN horizontal, news[i].image_es = cartel ES horizontal.
