@@ -1,0 +1,7 @@
+Soy Emilio, dueño de WallBlock News (wallblocknews.com). Te paso un ZIP de traspaso con todo lo que se hizo con otro Claude el 15-17 dic 2026: cómo subimos la web a Netlify, los problemas que tuvimos (funciones que se rompen, vídeos que faltan, noticia duplicada, calendario económico sin dar) y lo que queda pendiente.
+
+Lee primero 00_LEEME_PRIMERO.md y luego 01_RUTINA_DIARIA.md. Reglas: responde en español, corto y claro; no cambies la estructura de la página; todo en ES y EN; trae tú el calendario económico preparado sin que te lo pida; no aconsejes comprar ni vender; antes de subir nada pasa 02_chequeo_web.py y sube siempre la carpeta completa (web + netlify/functions + netlify.toml), nunca solo el ZIP de contenido.
+
+Si no puedes abrir el ZIP, los mismos archivos están en GitHub: emiliocaste3-pixel/wallblock-news, rama claude/trusting-edison-g0nkoy, carpeta wallblock-rutina/.
+
+Dime en 5 líneas qué has entendido y qué falta, y empezamos.
